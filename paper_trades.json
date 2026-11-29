@@ -151,32 +151,12 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "SOXLBUSDT",
-      "side": "BUY",
-      "entry": 36.28,
-      "stopLoss": 35.7358,
-      "takeProfit": 37.3684,
-      "entryTime": "2026-11-28T03:41:01.863435+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "ETHUSDT",
       "side": "SELL",
       "entry": 1645.05,
       "stopLoss": 1669.72575,
       "takeProfit": 1595.6985,
       "entryTime": "2026-11-28T20:22:39.000554+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "WLFIUSDT",
-      "side": "SELL",
-      "entry": 0.0169,
-      "stopLoss": 0.0171535,
-      "takeProfit": 0.016393,
-      "entryTime": "2026-11-29T01:25:44.294580+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     },
@@ -191,12 +171,62 @@
       "mode": "PAPER ONLY"
     },
     {
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "entry": 59195.03,
+      "stopLoss": 60082.95545,
+      "takeProfit": 57419.1791,
+      "entryTime": "2026-11-29T23:19:26.883205+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry": 70.2,
+      "stopLoss": 71.253,
+      "takeProfit": 68.094,
+      "entryTime": "2026-11-29T23:19:26.883205+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
       "symbol": "ZECUSDT",
-      "side": "BUY",
-      "entry": 744.16,
-      "stopLoss": 732.9976,
-      "takeProfit": 766.4848,
-      "entryTime": "2026-11-29T17:38:35.249508+00:00",
+      "side": "SELL",
+      "entry": 723.8,
+      "stopLoss": 734.657,
+      "takeProfit": 702.086,
+      "entryTime": "2026-11-29T23:19:26.883205+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "SELL",
+      "entry": 0.9276,
+      "stopLoss": 0.941514,
+      "takeProfit": 0.899772,
+      "entryTime": "2026-11-29T23:19:26.883205+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SELL",
+      "entry": 2.891,
+      "stopLoss": 2.934365,
+      "takeProfit": 2.80427,
+      "entryTime": "2026-11-29T23:19:26.883205+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "side": "SELL",
+      "entry": 37.82,
+      "stopLoss": 38.3873,
+      "takeProfit": 36.6854,
+      "entryTime": "2026-11-29T23:19:26.883205+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -3490,6 +3520,45 @@
       "exitPrice": 0.9448,
       "exitTime": "2026-11-29T17:38:35.249508+00:00",
       "pnlPercent": -2.573
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "side": "BUY",
+      "entry": 36.28,
+      "stopLoss": 35.7358,
+      "takeProfit": 37.3684,
+      "entryTime": "2026-11-28T03:41:01.863435+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 37.82,
+      "exitTime": "2026-11-29T23:19:26.883205+00:00",
+      "pnlPercent": 4.245
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "side": "SELL",
+      "entry": 0.0169,
+      "stopLoss": 0.0171535,
+      "takeProfit": 0.016393,
+      "entryTime": "2026-11-29T01:25:44.294580+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.0159,
+      "exitTime": "2026-11-29T23:19:26.883205+00:00",
+      "pnlPercent": 5.917
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "BUY",
+      "entry": 744.16,
+      "stopLoss": 732.9976,
+      "takeProfit": 766.4848,
+      "entryTime": "2026-11-29T17:38:35.249508+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 723.8,
+      "exitTime": "2026-11-29T23:19:26.883205+00:00",
+      "pnlPercent": -2.736
     }
   ]
 }
