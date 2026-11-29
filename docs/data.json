@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29 01:25:44 UTC",
+  "generatedAt": "2026-11-29 09:00:41 UTC",
   "interval": "15m candles",
-  "marketSentiment": -45,
-  "overallNewsScore": 17,
+  "marketSentiment": -43,
+  "overallNewsScore": 23,
   "fearGreed": {
     "value": 11,
     "label": "Extreme Fear",
@@ -12,17 +12,17 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 59136.88,
-      "change24h": -1.652,
-      "volume24h": 550851682.0445385,
+      "price": 58696.0,
+      "change24h": -1.467,
+      "volume24h": 580280229.66348,
       "technical": {
-        "rsi": 39.9,
-        "ema9": 59268.04577703541,
-        "ema21": 59306.95288970617,
+        "rsi": 23.1,
+        "ema9": 59120.7997172482,
+        "ema21": 59266.08601471225,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.39,
-        "score": 11
+        "volumeRatio": 1.08,
+        "score": 28
       },
       "newsScore": -10,
       "newsCount": 5,
@@ -63,48 +63,25 @@
           "text": "Binance completes withdrawal recovery four weeks after $6.3B hack The announcement concludes a phased withdrawal recovery that began on Nov. 1, when Binance restored Bitcoin withdrawals following the record crypto theft."
         }
       ],
-      "marketSentiment": -45,
-      "combinedScore": 24,
+      "marketSentiment": -43,
+      "combinedScore": 33,
       "signal": "SELL",
-      "reason": "Technical 11/100; News -10; Market sentiment -45."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 0.99864,
-      "change24h": -0.216,
-      "volume24h": 494210223.77885,
-      "technical": {
-        "rsi": 46.0,
-        "ema9": 0.9988064184436007,
-        "ema21": 0.9988542488217743,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 2.28,
-        "score": 18
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -45,
-      "combinedScore": 30,
-      "signal": "SELL",
-      "reason": "Technical 18/100; News +0; Market sentiment -45."
+      "reason": "Technical 28/100; News -10; Market sentiment -43."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1639.55,
-      "change24h": -1.733,
-      "volume24h": 299842019.069268,
+      "price": 1624.97,
+      "change24h": -1.682,
+      "volume24h": 265474452.698636,
       "technical": {
-        "rsi": 40.9,
-        "ema9": 1643.3894126818238,
-        "ema21": 1644.6868581816564,
+        "rsi": 26.4,
+        "ema9": 1638.6766816817346,
+        "ema21": 1643.013940849642,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.33,
-        "score": 11
+        "volumeRatio": 1.24,
+        "score": 28
       },
       "newsScore": 22,
       "newsCount": 3,
@@ -131,25 +108,94 @@
           "text": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know Developers have agreed to keep the planned storage charges despite concerns about some existing smart contracts, ending seven weeks of delays to the next major test."
         }
       ],
-      "marketSentiment": -45,
-      "combinedScore": 29,
+      "marketSentiment": -43,
+      "combinedScore": 38,
+      "signal": "WAIT",
+      "reason": "Technical 28/100; News +22; Market sentiment -43."
+    },
+    {
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 0.99903,
+      "change24h": 0.227,
+      "volume24h": 183714283.51968,
+      "technical": {
+        "rsi": 51.9,
+        "ema9": 0.9989858353530927,
+        "ema21": 0.9990001623904029,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 2.21,
+        "score": 18
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 30,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +22; Market sentiment -45."
+      "reason": "Technical 18/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "SOLUSDT",
+      "coin": "SOL",
+      "price": 69.77,
+      "change24h": -1.76,
+      "volume24h": 97591906.06707,
+      "technical": {
+        "rsi": 31.3,
+        "ema9": 70.37444596056416,
+        "ema21": 70.50770265375198,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.02,
+        "score": 11
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 704.3,
+      "change24h": -4.091,
+      "volume24h": 67729793.4658,
+      "technical": {
+        "rsi": 23.9,
+        "ema9": 712.7242078803374,
+        "ema21": 717.7679070677141,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.63,
+        "score": 28
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 35,
+      "signal": "SELL",
+      "reason": "Technical 28/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "WLFIUSDT",
       "coin": "WLFI",
-      "price": 0.0169,
-      "change24h": -51.852,
-      "volume24h": 159068438.74173,
+      "price": 0.0171,
+      "change24h": -16.585,
+      "volume24h": 59000417.3455,
       "technical": {
-        "rsi": 44.1,
-        "ema9": 0.016325523846085696,
-        "ema21": 0.01664893502695397,
+        "rsi": 48.7,
+        "ema9": 0.01722227463091475,
+        "ema21": 0.01720134943720926,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.78,
-        "score": 16
+        "emaBull": true,
+        "volumeRatio": 0.35,
+        "score": 53
       },
       "newsScore": -16,
       "newsCount": 2,
@@ -169,148 +215,56 @@
           "text": "Trump-linked crypto token WLFI plunges 50% to record lows As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial."
         }
       ],
-      "marketSentiment": -45,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 16/100; News -16; Market sentiment -45."
+      "marketSentiment": -43,
+      "combinedScore": 45,
+      "signal": "WAIT",
+      "reason": "Technical 53/100; News -16; Market sentiment -43."
     },
     {
-      "symbol": "SOLUSDT",
-      "coin": "SOL",
-      "price": 70.34,
-      "change24h": -2.414,
-      "volume24h": 88238055.01826,
+      "symbol": "XRPUSDT",
+      "coin": "XRP",
+      "price": 0.9211,
+      "change24h": -2.021,
+      "volume24h": 40806739.68387,
       "technical": {
-        "rsi": 43.5,
-        "ema9": 70.35797256871199,
-        "ema21": 70.41490669827952,
+        "rsi": 21.5,
+        "ema9": 0.9274270641133664,
+        "ema21": 0.9310459666191552,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.6,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -45,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -45."
-    },
-    {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 721.27,
-      "change24h": -4.328,
-      "volume24h": 68401523.01558,
-      "technical": {
-        "rsi": 57.2,
-        "ema9": 719.131895732764,
-        "ema21": 718.5675867110746,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.24,
-        "score": 89
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -45,
-      "combinedScore": 65,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -45."
-    },
-    {
-      "symbol": "RLUSDUSDT",
-      "coin": "RLUSD",
-      "price": 1.0008,
-      "change24h": -0.02,
-      "volume24h": 52013478.7016,
-      "technical": {
-        "rsi": 50.6,
-        "ema9": 1.0008164668107202,
-        "ema21": 1.000792673270282,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.05,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -45,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -45."
-    },
-    {
-      "symbol": "UUSDT",
-      "coin": "U",
-      "price": 1.0001,
-      "change24h": -0.06,
-      "volume24h": 50473607.5829,
-      "technical": {
-        "rsi": 55.6,
-        "ema9": 1.0000437266340074,
-        "ema21": 1.000006109608266,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 2.38,
-        "score": 94
+        "volumeRatio": 1.05,
+        "score": 28
       },
       "newsScore": 0,
       "newsCount": 1,
       "news": [
         {
-          "title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
-          "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
-          "published": "Fri, 27 Nov 2026 09:49:55 +0000",
+          "title": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins",
+          "link": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
+          "published": "Fri, 27 Nov 2026 05:06:32 +0000",
           "source": "CoinDesk",
-          "text": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound U.S. equity futures extended Wednesday’s rebound after markets closed for Thanksgiving, with AI infrastructure stocks leading premarket gains."
+          "text": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins The vaults that would hold lenders' money are on track to switch on Dec. 9. The loan system that draws from them still needs one more validator to start its own two-week clock."
         }
       ],
-      "marketSentiment": -45,
-      "combinedScore": 68,
-      "signal": "BUY",
-      "reason": "Technical 94/100; News +0; Market sentiment -45."
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "coin": "PORTAL",
-      "price": 0.01507,
-      "change24h": -61.848,
-      "volume24h": 42775948.342987,
-      "technical": {
-        "rsi": 45.3,
-        "ema9": 0.01500186035446806,
-        "ema21": 0.015012833450187628,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 1.88,
-        "score": 42
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -45,
-      "combinedScore": 42,
-      "signal": "WAIT",
-      "reason": "Technical 42/100; News +0; Market sentiment -45."
+      "marketSentiment": -43,
+      "combinedScore": 35,
+      "signal": "SELL",
+      "reason": "Technical 28/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 550.5,
-      "change24h": -1.101,
-      "volume24h": 41414496.11968,
+      "price": 545.94,
+      "change24h": -0.785,
+      "volume24h": 39478681.26143,
       "technical": {
-        "rsi": 47.1,
-        "ema9": 551.2539419388723,
-        "ema21": 551.3072329997582,
+        "rsi": 23.0,
+        "ema9": 549.3676531337358,
+        "ema21": 550.4897231973395,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 1.8,
-        "score": 18
+        "volumeRatio": 0.82,
+        "score": 28
       },
       "newsScore": 0,
       "newsCount": 1,
@@ -323,13 +277,74 @@
           "text": "BNB Chain details new layer-1 for trading, private finance and AI The proposed network will operate alongside BNB Smart Chain and retain BNB as its native token, with a public testnet targeted for the first quarter of 2027."
         }
       ],
-      "marketSentiment": -45,
-      "combinedScore": 30,
+      "marketSentiment": -43,
+      "combinedScore": 35,
       "signal": "SELL",
-      "reason": "Technical 18/100; News +0; Market sentiment -45."
+      "reason": "Technical 28/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "coin": "RLUSD",
+      "price": 1.0009,
+      "change24h": 0.0,
+      "volume24h": 35363918.1292,
+      "technical": {
+        "rsi": 55.9,
+        "ema9": 1.0008277338927352,
+        "ema21": 1.0008259231539594,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.04,
+        "score": 89
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "UUSDT",
+      "coin": "U",
+      "price": 1.0001,
+      "change24h": 0.0,
+      "volume24h": 21732934.6245,
+      "technical": {
+        "rsi": 42.8,
+        "ema9": 1.0000813604791812,
+        "ema21": 1.000089335295256,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.8,
+        "score": 11
+      },
+      "newsScore": 0,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
+          "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
+          "published": "Fri, 27 Nov 2026 09:49:55 +0000",
+          "source": "CoinDesk",
+          "text": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound U.S. equity futures extended Wednesday’s rebound after markets closed for Thanksgiving, with AI infrastructure stocks leading premarket gains."
+        }
+      ],
+      "marketSentiment": -43,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -43."
     }
   ],
   "news": [
+    {
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 29 Nov 2026 07:55:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Musk says Google is interested in renting more computing capacity from SpaceX Demand has ​increased with the growth of AI companies, spurring massive investment in data centers."
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -462,13 +477,6 @@
       "published": "Fri, 27 Nov 2026 01:47:38 +0000",
       "source": "Cointelegraph",
       "text": "AI is driving a flood of crypto bug reports. Now it’s helping sort them Bug bounty platform HackerOne said it’s increasing its triage throughput with AI agents after a record quarter of reports in the third quarter."
-    },
-    {
-      "title": "Privacy coins face diverging fortunes as KuCoin moves to drop Monero",
-      "link": "https://cointelegraph.com/news/privacy-coins-kucoin-drop-monero-grayscale-zcash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 27 Nov 2026 00:35:39 +0000",
-      "source": "Cointelegraph",
-      "text": "Privacy coins face diverging fortunes as KuCoin moves to drop Monero As KuCoin joins exchanges dropping Monero ahead of new EU restrictions, Grayscale argues that Zcash’s privacy design sets it apart."
     }
   ],
   "paper": {
@@ -624,26 +632,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "BTCUSDT",
-        "side": "SELL",
-        "entry": 60842.05,
-        "stopLoss": 61754.68075,
-        "takeProfit": 59016.7885,
-        "entryTime": "2026-11-26T12:06:24.237996+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "BNBUSDT",
-        "side": "SELL",
-        "entry": 563.18,
-        "stopLoss": 571.6277,
-        "takeProfit": 546.2846,
-        "entryTime": "2026-11-27T13:08:22.441262+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "SOXLBUSDT",
         "side": "BUY",
         "entry": 36.28,
@@ -690,6 +678,36 @@
         "stopLoss": 71.3951,
         "takeProfit": 68.2298,
         "entryTime": "2026-11-29T01:25:44.294580+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "side": "SELL",
+        "entry": 58696.0,
+        "stopLoss": 59576.44,
+        "takeProfit": 56935.12,
+        "entryTime": "2026-11-29T09:00:41.978935+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "side": "SELL",
+        "entry": 0.9211,
+        "stopLoss": 0.9349165,
+        "takeProfit": 0.893467,
+        "entryTime": "2026-11-29T09:00:41.978935+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "SELL",
+        "entry": 545.94,
+        "stopLoss": 554.1291,
+        "takeProfit": 529.5618,
+        "entryTime": "2026-11-29T09:00:41.978935+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -3905,6 +3923,32 @@
         "exitPrice": 0.0172,
         "exitTime": "2026-11-28T20:22:39.000554+00:00",
         "pnlPercent": 13.131
+      },
+      {
+        "symbol": "BTCUSDT",
+        "side": "SELL",
+        "entry": 60842.05,
+        "stopLoss": 61754.68075,
+        "takeProfit": 59016.7885,
+        "entryTime": "2026-11-26T12:06:24.237996+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 58696.0,
+        "exitTime": "2026-11-29T09:00:41.978935+00:00",
+        "pnlPercent": 3.527
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "SELL",
+        "entry": 563.18,
+        "stopLoss": 571.6277,
+        "takeProfit": 546.2846,
+        "entryTime": "2026-11-27T13:08:22.441262+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 545.94,
+        "exitTime": "2026-11-29T09:00:41.978935+00:00",
+        "pnlPercent": 3.061
       }
     ]
   },
