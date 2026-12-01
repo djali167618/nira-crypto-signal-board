@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30 15:45:09 UTC",
+  "generatedAt": "2026-12-01 06:10:32 UTC",
   "interval": "15m candles",
-  "marketSentiment": -40,
+  "marketSentiment": -49,
   "overallNewsScore": 0,
   "fearGreed": {
-    "value": 19,
+    "value": 12,
     "label": "Extreme Fear",
     "source": "Alternative.me"
   },
@@ -12,78 +12,78 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 58898.84,
-      "change24h": -1.86,
-      "volume24h": 1195542803.9209654,
+      "price": 60437.39,
+      "change24h": 0.685,
+      "volume24h": 1536446972.424626,
       "technical": {
-        "rsi": 39.4,
-        "ema9": 59055.937516695754,
-        "ema21": 59269.654717298574,
+        "rsi": 62.2,
+        "ema9": 60478.02700955112,
+        "ema21": 60207.53446351693,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.34,
-        "score": 11
+        "emaBull": true,
+        "volumeRatio": 0.5,
+        "score": 65
       },
-      "newsScore": 20,
+      "newsScore": 10,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 01 Dec 2026 06:00:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
+          "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+          "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 01 Dec 2026 04:30:35 +0000",
+          "source": "Cointelegraph",
+          "text": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant Crypto exchanges have been moving an increasing portion of their digital assets to cold storage since 2020, but there are still billions in crypto exposed in hot wallets today."
+        },
+        {
+          "title": "Mercado Bitcoin restores more trading services after $49M hack",
+          "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 30 Nov 2026 22:37:43 +0000",
+          "source": "Cointelegraph",
+          "text": "Mercado Bitcoin restores more trading services after $49M hack The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended."
+        },
+        {
+          "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+          "link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 30 Nov 2026 17:12:32 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin misses tech rally as Anthropic reclaims $100 Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday."
+        },
         {
           "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
           "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "published": "Mon, 30 Nov 2026 13:21:58 +0000",
           "source": "Cointelegraph",
           "text": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase."
-        },
-        {
-          "title": "Worst November since 2018: Three things to know in Bitcoin this week",
-          "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 30 Nov 2026 10:19:57 +0000",
-          "source": "Cointelegraph",
-          "text": "Worst November since 2018: Three things to know in Bitcoin this week Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week."
-        },
-        {
-          "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
-          "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 30 Nov 2026 09:09:56 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin ETFs near $6B in outflows before November’s final session Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion."
-        },
-        {
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 30 Nov 2026 06:00:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-        },
-        {
-          "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-          "link": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 27 Nov 2026 19:23:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin whales pile into BTC despite shrinking profit cushion CryptoQuant data shows Bitcoin whales are breaking with historical fourth-quarter selling patterns despite a market downturn."
         }
       ],
-      "marketSentiment": -40,
-      "combinedScore": 30,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +20; Market sentiment -40."
+      "marketSentiment": -49,
+      "combinedScore": 54,
+      "signal": "WAIT",
+      "reason": "Technical 65/100; News +10; Market sentiment -49."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1635.74,
-      "change24h": -1.559,
-      "volume24h": 480378881.27189,
+      "price": 1698.53,
+      "change24h": 1.593,
+      "volume24h": 702140490.183083,
       "technical": {
-        "rsi": 39.1,
-        "ema9": 1640.133270497737,
-        "ema21": 1647.4815266773603,
+        "rsi": 64.1,
+        "ema9": 1698.223841277498,
+        "ema21": 1688.9861859141783,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.65,
-        "score": 16
+        "emaBull": true,
+        "volumeRatio": 1.2,
+        "score": 65
       },
-      "newsScore": 34,
+      "newsScore": 100,
       "newsCount": 2,
       "news": [
         {
@@ -94,36 +94,43 @@
           "text": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority."
         },
         {
-          "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-          "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-          "published": "Sat, 28 Nov 2026 09:32:51 +0000",
+          "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+          "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+          "published": "Mon, 30 Nov 2026 20:38:01 +0000",
           "source": "CoinDesk",
-          "text": "Trump-linked crypto token WLFI plunges 50% to record lows As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial."
+          "text": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said."
         }
       ],
-      "marketSentiment": -40,
-      "combinedScore": 34,
-      "signal": "SELL",
-      "reason": "Technical 16/100; News +34; Market sentiment -40."
+      "marketSentiment": -49,
+      "combinedScore": 68,
+      "signal": "BUY",
+      "reason": "Technical 65/100; News +100; Market sentiment -49."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.9998,
-      "change24h": 0.055,
-      "volume24h": 148136447.65716,
+      "price": 0.99984,
+      "change24h": 0.037,
+      "volume24h": 193711561.88488,
       "technical": {
-        "rsi": 50.5,
-        "ema9": 0.9998387547426241,
-        "ema21": 0.9998200889832143,
+        "rsi": 42.8,
+        "ema9": 0.9997744661414966,
+        "ema21": 0.9998090826653366,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.36,
-        "score": 53
+        "emaBull": false,
+        "volumeRatio": 0.81,
+        "score": 11
       },
       "newsScore": 0,
-      "newsCount": 1,
+      "newsCount": 2,
       "news": [
+        {
+          "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+          "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 30 Nov 2026 22:42:35 +0000",
+          "source": "Cointelegraph",
+          "text": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time? Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw."
+        },
         {
           "title": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny",
           "link": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -132,71 +139,79 @@
           "text": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny World Liberty owed $31.2 million to a Dolomite USD1 pool with almost no funds available for withdrawals on Sunday, according to Bitquery."
         }
       ],
-      "marketSentiment": -40,
-      "combinedScore": 48,
-      "signal": "WAIT",
-      "reason": "Technical 53/100; News +0; Market sentiment -40."
+      "marketSentiment": -49,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -49."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 766.59,
-      "change24h": 3.114,
-      "volume24h": 145974734.01206,
+      "price": 844.16,
+      "change24h": 11.23,
+      "volume24h": 186648514.8871,
       "technical": {
-        "rsi": 54.4,
-        "ema9": 759.5403101165912,
-        "ema21": 760.7250908463658,
+        "rsi": 57.0,
+        "ema9": 844.793437020044,
+        "ema21": 840.1425323738607,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.44,
-        "score": 23
+        "emaBull": true,
+        "volumeRatio": 0.57,
+        "score": 65
       },
       "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -40,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -40."
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+          "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
+          "published": "Tue, 01 Dec 2026 05:41:39 +0000",
+          "source": "CoinDesk",
+          "text": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first Nearly 99% of voting ZEC backed reducing block times from 25 seconds to 20, while Foundry said it could reconsider its opposition once developers make progress on reducing discarded blocks."
+        }
+      ],
+      "marketSentiment": -49,
+      "combinedScore": 53,
+      "signal": "WAIT",
+      "reason": "Technical 65/100; News +0; Market sentiment -49."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 70.74,
-      "change24h": -1.981,
-      "volume24h": 136133759.80957,
+      "price": 73.34,
+      "change24h": 2.173,
+      "volume24h": 154266064.01738,
       "technical": {
-        "rsi": 42.8,
-        "ema9": 70.79849729792552,
-        "ema21": 71.03161521392353,
+        "rsi": 60.5,
+        "ema9": 73.51157287758389,
+        "ema21": 73.22561921188962,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.96,
-        "score": 11
+        "emaBull": true,
+        "volumeRatio": 0.54,
+        "score": 65
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -40,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -40."
+      "marketSentiment": -49,
+      "combinedScore": 53,
+      "signal": "WAIT",
+      "reason": "Technical 65/100; News +0; Market sentiment -49."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 551.29,
-      "change24h": -0.232,
-      "volume24h": 70239798.04159,
+      "price": 562.52,
+      "change24h": 1.362,
+      "volume24h": 77212867.94704,
       "technical": {
-        "rsi": 46.3,
-        "ema9": 551.4902734621937,
-        "ema21": 552.0425514581609,
+        "rsi": 60.4,
+        "ema9": 563.3586835878378,
+        "ema21": 561.1442947968702,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.57,
-        "score": 23
+        "emaBull": true,
+        "volumeRatio": 0.88,
+        "score": 65
       },
       "newsScore": -33,
       "newsCount": 1,
@@ -209,82 +224,66 @@
           "text": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%."
         }
       ],
-      "marketSentiment": -40,
-      "combinedScore": 28,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News -33; Market sentiment -40."
+      "marketSentiment": -49,
+      "combinedScore": 48,
+      "signal": "WAIT",
+      "reason": "Technical 65/100; News -33; Market sentiment -49."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.9286,
-      "change24h": -1.829,
-      "volume24h": 67029314.86612,
+      "price": 0.952,
+      "change24h": 1.062,
+      "volume24h": 75356638.27888,
       "technical": {
-        "rsi": 38.3,
-        "ema9": 0.9315590902313604,
-        "ema21": 0.9349228416204421,
+        "rsi": 58.4,
+        "ema9": 0.9526687261589908,
+        "ema21": 0.949776183678861,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.85,
-        "score": 16
+        "emaBull": true,
+        "volumeRatio": 0.67,
+        "score": 65
       },
       "newsScore": 100,
-      "newsCount": 1,
+      "newsCount": 2,
       "news": [
         {
-          "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+          "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+          "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 30 Nov 2026 19:26:45 +0000",
+          "source": "Cointelegraph",
+          "text": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds The value of tokenized funds on XRP Ledger has grown more than tenfold over the past year, with Brazilian funds among the largest on the network."
+        },
+        {
+          "title": "Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger",
           "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
           "published": "Mon, 30 Nov 2026 05:13:26 +0000",
           "source": "CoinDesk",
-          "text": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up."
+          "text": "Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up."
         }
       ],
-      "marketSentiment": -40,
-      "combinedScore": 44,
-      "signal": "WAIT",
-      "reason": "Technical 16/100; News +100; Market sentiment -40."
-    },
-    {
-      "symbol": "SOXLBUSDT",
-      "coin": "SOXLB",
-      "price": 39.31,
-      "change24h": 2.933,
-      "volume24h": 48966951.4719,
-      "technical": {
-        "rsi": 52.0,
-        "ema9": 39.09459294547128,
-        "ema21": 39.147191746998686,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 1.33,
-        "score": 47
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -40,
-      "combinedScore": 44,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -40."
+      "marketSentiment": -49,
+      "combinedScore": 68,
+      "signal": "BUY",
+      "reason": "Technical 65/100; News +100; Market sentiment -49."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.94,
-      "change24h": -0.743,
-      "volume24h": 44058048.6398,
+      "price": 3.265,
+      "change24h": 9.454,
+      "volume24h": 65336969.035,
       "technical": {
-        "rsi": 43.6,
-        "ema9": 2.9425727130562604,
-        "ema21": 2.9585279885832825,
+        "rsi": 62.4,
+        "ema9": 3.276634104878045,
+        "ema21": 3.2353028877579093,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 3.52,
-        "score": 16
+        "emaBull": true,
+        "volumeRatio": 0.2,
+        "score": 65
       },
-      "newsScore": -25,
-      "newsCount": 4,
+      "newsScore": -33,
+      "newsCount": 3,
       "news": [
         {
           "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
@@ -294,11 +293,11 @@
           "text": "Bitcoin ETFs near $6B in outflows before November’s final session Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion."
         },
         {
-          "title": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
-          "link": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 27 Nov 2026 11:14:28 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives The seven-day moving average of Bitcoin’s supply profit/loss ratio hit an 11-year low as BTC price losses month-to-date remain near 20%."
+          "title": "Live updates: Bitcoin closes out November near the lows, losing nearly 25%",
+          "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+          "published": "Mon, 30 Nov 2026 12:10:44 +0000",
+          "source": "CoinDesk",
+          "text": "Live updates: Bitcoin closes out November near the lows, losing nearly 25% Stocks continue in recovery mode, the Nasdaq gaining nearly 1.5% Monday and trimming its loss for the month to less than 3%."
         },
         {
           "title": "Bitcoin on course to close worst month since June 2022",
@@ -306,34 +305,50 @@
           "published": "Mon, 30 Nov 2026 11:30:00 +0000",
           "source": "CoinDesk",
           "text": "Bitcoin on course to close worst month since June 2022 Stocks continue to rebound from their plunge earlier in November, but crypto remains near its lows."
-        },
-        {
-          "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-          "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-          "published": "Fri, 27 Nov 2026 11:34:37 +0000",
-          "source": "CoinDesk",
-          "text": "Live updates: Bitcoin's Thanksgiving gains prove fleeting Stocks are broadly higher, but bitcoin has slipped back near $60,000, reversing a turkey day advance."
         }
       ],
-      "marketSentiment": -40,
-      "combinedScore": 25,
-      "signal": "SELL",
-      "reason": "Technical 16/100; News -25; Market sentiment -40."
+      "marketSentiment": -49,
+      "combinedScore": 48,
+      "signal": "WAIT",
+      "reason": "Technical 65/100; News -33; Market sentiment -49."
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "coin": "RLUSD",
+      "price": 1.0012,
+      "change24h": 0.02,
+      "volume24h": 60555155.6342,
+      "technical": {
+        "rsi": 53.7,
+        "ema9": 1.001145542197354,
+        "ema21": 1.001143406676779,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.21,
+        "score": 77
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -49,
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -49."
     },
     {
       "symbol": "HYPEUSDT",
       "coin": "HYPE",
-      "price": 64.52,
-      "change24h": -0.447,
-      "volume24h": 43166838.05723,
+      "price": 69.42,
+      "change24h": 3.969,
+      "volume24h": 46190797.23238,
       "technical": {
-        "rsi": 41.4,
-        "ema9": 64.47983808760617,
-        "ema21": 64.9703842775394,
+        "rsi": 70.5,
+        "ema9": 69.32483677505117,
+        "ema21": 68.70235644432468,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.66,
-        "score": 11
+        "emaBull": true,
+        "volumeRatio": 1.7,
+        "score": 70
       },
       "newsScore": 0,
       "newsCount": 1,
@@ -346,13 +361,83 @@
           "text": "Franklin Templeton makes room for HYPE in crypto index ETF The addition comes as US spot investment products tracking Hyperliquid’s native token reach $266.5 million in assets under management."
         }
       ],
-      "marketSentiment": -40,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -40."
+      "marketSentiment": -49,
+      "combinedScore": 55,
+      "signal": "WAIT",
+      "reason": "Technical 70/100; News +0; Market sentiment -49."
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+      "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 01 Dec 2026 04:30:35 +0000",
+      "source": "Cointelegraph",
+      "text": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant Crypto exchanges have been moving an increasing portion of their digital assets to cold storage since 2020, but there are still billions in crypto exposed in hot wallets today."
+    },
+    {
+      "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+      "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 01 Dec 2026 00:37:27 +0000",
+      "source": "Cointelegraph",
+      "text": "Anthropic tests 14-day ‘speed limit’ on AI models building successors Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security."
+    },
+    {
+      "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
+      "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 23:54:05 +0000",
+      "source": "Cointelegraph",
+      "text": "Cosmos Hub eyes restart after 12-hour emergency shutdown The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain."
+    },
+    {
+      "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+      "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 22:42:35 +0000",
+      "source": "Cointelegraph",
+      "text": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time? Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw."
+    },
+    {
+      "title": "Mercado Bitcoin restores more trading services after $49M hack",
+      "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 22:37:43 +0000",
+      "source": "Cointelegraph",
+      "text": "Mercado Bitcoin restores more trading services after $49M hack The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended."
+    },
+    {
+      "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+      "link": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 22:16:24 +0000",
+      "source": "Cointelegraph",
+      "text": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by Sky co-founder Rune Christensen’s company to the stUSDS lending pool."
+    },
+    {
+      "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+      "link": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 21:08:37 +0000",
+      "source": "Cointelegraph",
+      "text": "Anthropic plans announcement on post-quantum encryption security: Reuters Anthropic is reportedly preparing to disclose findings on post-quantum cryptography as the company delays training its next AI model."
+    },
+    {
+      "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+      "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 19:26:45 +0000",
+      "source": "Cointelegraph",
+      "text": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds The value of tokenized funds on XRP Ledger has grown more than tenfold over the past year, with Brazilian funds among the largest on the network."
+    },
+    {
+      "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+      "link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 17:12:32 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin misses tech rally as Anthropic reclaims $100 Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday."
+    },
     {
       "title": "Core Scientific secures $1.125B loan for AI data center expansion",
       "link": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -410,13 +495,6 @@
       "text": "Bitcoin ETFs near $6B in outflows before November’s final session Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion."
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 30 Nov 2026 06:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
       "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
       "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Mon, 30 Nov 2026 04:44:54 +0000",
@@ -429,69 +507,6 @@
       "published": "Mon, 30 Nov 2026 03:00:46 +0000",
       "source": "Cointelegraph",
       "text": "SpaceX, Tesla merger could come as early as year-end: WSJ The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history."
-    },
-    {
-      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
-      "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 29 Nov 2026 23:10:47 +0000",
-      "source": "Cointelegraph",
-      "text": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority."
-    },
-    {
-      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
-      "link": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 29 Nov 2026 13:18:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers."
-    },
-    {
-      "title": "AI agents can already move money — who is accountable when they get it wrong?",
-      "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 29 Nov 2026 11:30:00 +0000",
-      "source": "Cointelegraph",
-      "text": "AI agents can already move money — who is accountable when they get it wrong? As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create."
-    },
-    {
-      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-      "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 29 Nov 2026 10:38:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%."
-    },
-    {
-      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-      "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 29 Nov 2026 07:55:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Musk says Google is interested in renting more computing capacity from SpaceX Demand has ​increased with the growth of AI companies, spurring massive investment in data centers."
-    },
-    {
-      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-      "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 28 Nov 2026 13:28:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Justin Sun calls for Trump family-linked WLFI token to be delisted Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone."
-    },
-    {
-      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-      "link": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 28 Nov 2026 10:31:00 +0000",
-      "source": "Cointelegraph",
-      "text": "ASEAN+3 agrees on initiative to explore crypto payments cooperation A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment."
-    },
-    {
-      "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
-      "link": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 28 Nov 2026 07:43:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Binance plans Asia hub in Bhutan, receives preliminary approval The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025."
-    },
-    {
-      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-      "link": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 27 Nov 2026 21:15:29 +0000",
-      "source": "Cointelegraph",
-      "text": "Franklin Templeton makes room for HYPE in crypto index ETF The addition comes as US spot investment products tracking Hyperliquid’s native token reach $266.5 million in assets under management."
     }
   ],
   "paper": {
@@ -647,16 +662,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "ZECUSDT",
-        "side": "BUY",
-        "entry": 767.1,
-        "stopLoss": 755.5935,
-        "takeProfit": 790.113,
-        "entryTime": "2026-11-30T04:19:09.037722+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "SOXLBUSDT",
         "side": "BUY",
         "entry": 39.1,
@@ -667,62 +672,22 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "BTCUSDT",
-        "side": "SELL",
-        "entry": 58898.84,
-        "stopLoss": 59782.3226,
-        "takeProfit": 57131.8748,
-        "entryTime": "2026-11-30T15:45:09.443966+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "ETHUSDT",
-        "side": "SELL",
-        "entry": 1635.74,
-        "stopLoss": 1660.2761,
-        "takeProfit": 1586.6678,
-        "entryTime": "2026-11-30T15:45:09.443966+00:00",
+        "side": "BUY",
+        "entry": 1698.53,
+        "stopLoss": 1673.05205,
+        "takeProfit": 1749.4859,
+        "entryTime": "2026-12-01T06:10:32.935287+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "SOLUSDT",
-        "side": "SELL",
-        "entry": 70.74,
-        "stopLoss": 71.8011,
-        "takeProfit": 68.6178,
-        "entryTime": "2026-11-30T15:45:09.443966+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "BNBUSDT",
-        "side": "SELL",
-        "entry": 551.29,
-        "stopLoss": 559.55935,
-        "takeProfit": 534.7513,
-        "entryTime": "2026-11-30T15:45:09.443966+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "NEARUSDT",
-        "side": "SELL",
-        "entry": 2.94,
-        "stopLoss": 2.9841,
-        "takeProfit": 2.8518,
-        "entryTime": "2026-11-30T15:45:09.443966+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "HYPEUSDT",
-        "side": "SELL",
-        "entry": 64.52,
-        "stopLoss": 65.4878,
-        "takeProfit": 62.5844,
-        "entryTime": "2026-11-30T15:45:09.443966+00:00",
+        "symbol": "XRPUSDT",
+        "side": "BUY",
+        "entry": 0.952,
+        "stopLoss": 0.93772,
+        "takeProfit": 0.98056,
+        "entryTime": "2026-12-01T06:10:32.935287+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -4224,6 +4189,97 @@
         "exitPrice": 64.52,
         "exitTime": "2026-11-30T15:45:09.443966+00:00",
         "pnlPercent": -3.917
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "BUY",
+        "entry": 767.1,
+        "stopLoss": 755.5935,
+        "takeProfit": 790.113,
+        "entryTime": "2026-11-30T04:19:09.037722+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 844.16,
+        "exitTime": "2026-12-01T06:10:32.935287+00:00",
+        "pnlPercent": 10.046
+      },
+      {
+        "symbol": "BTCUSDT",
+        "side": "SELL",
+        "entry": 58898.84,
+        "stopLoss": 59782.3226,
+        "takeProfit": 57131.8748,
+        "entryTime": "2026-11-30T15:45:09.443966+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 60437.39,
+        "exitTime": "2026-12-01T06:10:32.935287+00:00",
+        "pnlPercent": -2.612
+      },
+      {
+        "symbol": "ETHUSDT",
+        "side": "SELL",
+        "entry": 1635.74,
+        "stopLoss": 1660.2761,
+        "takeProfit": 1586.6678,
+        "entryTime": "2026-11-30T15:45:09.443966+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 1698.53,
+        "exitTime": "2026-12-01T06:10:32.935287+00:00",
+        "pnlPercent": -3.839
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "SELL",
+        "entry": 70.74,
+        "stopLoss": 71.8011,
+        "takeProfit": 68.6178,
+        "entryTime": "2026-11-30T15:45:09.443966+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 73.34,
+        "exitTime": "2026-12-01T06:10:32.935287+00:00",
+        "pnlPercent": -3.675
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "SELL",
+        "entry": 551.29,
+        "stopLoss": 559.55935,
+        "takeProfit": 534.7513,
+        "entryTime": "2026-11-30T15:45:09.443966+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 562.52,
+        "exitTime": "2026-12-01T06:10:32.935287+00:00",
+        "pnlPercent": -2.037
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "SELL",
+        "entry": 2.94,
+        "stopLoss": 2.9841,
+        "takeProfit": 2.8518,
+        "entryTime": "2026-11-30T15:45:09.443966+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 3.265,
+        "exitTime": "2026-12-01T06:10:32.935287+00:00",
+        "pnlPercent": -11.054
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "side": "SELL",
+        "entry": 64.52,
+        "stopLoss": 65.4878,
+        "takeProfit": 62.5844,
+        "entryTime": "2026-11-30T15:45:09.443966+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 69.42,
+        "exitTime": "2026-12-01T06:10:32.935287+00:00",
+        "pnlPercent": -7.595
       }
     ]
   },
