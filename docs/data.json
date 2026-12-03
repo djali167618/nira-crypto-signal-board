@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02 02:15:21 UTC",
+  "generatedAt": "2026-12-03 00:34:41 UTC",
   "interval": "15m candles",
-  "marketSentiment": -49,
-  "overallNewsScore": 0,
+  "marketSentiment": -51,
+  "overallNewsScore": -8,
   "fearGreed": {
-    "value": 12,
+    "value": 13,
     "label": "Extreme Fear",
     "source": "Alternative.me"
   },
@@ -12,192 +12,154 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 59702.19,
-      "change24h": -0.066,
-      "volume24h": 1421613669.1528678,
+      "price": 59233.12,
+      "change24h": -0.838,
+      "volume24h": 1108363577.2271192,
       "technical": {
-        "rsi": 38.5,
-        "ema9": 59766.22628184352,
-        "ema21": 59931.399752232275,
-        "macdBull": true,
+        "rsi": 44.4,
+        "ema9": 59140.32752112461,
+        "ema21": 59289.01315743314,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 1.44,
-        "score": 35
+        "volumeRatio": 0.95,
+        "score": 11
       },
-      "newsScore": 10,
+      "newsScore": 23,
       "newsCount": 5,
       "news": [
         {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 01 Dec 2026 22:48:37 +0000",
+          "published": "Wed, 02 Dec 2026 22:18:54 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
         },
         {
-          "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-          "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 01 Dec 2026 17:09:16 +0000",
+          "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+          "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 02 Dec 2026 22:04:48 +0000",
           "source": "Cointelegraph",
-          "text": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran."
+          "text": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding."
         },
         {
-          "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-          "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 01 Dec 2026 13:30:00 +0000",
+          "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
+          "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 02 Dec 2026 19:54:42 +0000",
           "source": "Cointelegraph",
-          "text": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?"
+          "text": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings."
         },
         {
-          "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-          "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 01 Dec 2026 12:47:02 +0000",
+          "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+          "link": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 02 Dec 2026 17:10:07 +0000",
           "source": "Cointelegraph",
-          "text": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors."
+          "text": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia."
         },
         {
-          "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-          "link": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 01 Dec 2026 11:51:15 +0000",
+          "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+          "link": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 02 Dec 2026 13:30:00 +0000",
           "source": "Cointelegraph",
-          "text": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027 AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype."
+          "text": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle."
         }
       ],
-      "marketSentiment": -49,
-      "combinedScore": 39,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +10; Market sentiment -49."
+      "marketSentiment": -51,
+      "combinedScore": 29,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +23; Market sentiment -51."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1659.93,
-      "change24h": -0.724,
-      "volume24h": 666751578.717437,
+      "price": 1657.36,
+      "change24h": -0.377,
+      "volume24h": 432092343.075202,
       "technical": {
-        "rsi": 37.1,
-        "ema9": 1662.4827241443245,
-        "ema21": 1667.6249418087018,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 1.08,
-        "score": 35
-      },
-      "newsScore": 33,
-      "newsCount": 3,
-      "news": [
-        {
-          "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-          "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 01 Dec 2026 12:47:02 +0000",
-          "source": "Cointelegraph",
-          "text": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors."
-        },
-        {
-          "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-          "link": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-          "published": "Tue, 01 Dec 2026 12:55:42 +0000",
-          "source": "CoinDesk",
-          "text": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes Researcher Justin Drake says Bitcoin and Ethereum picked the right shield against future quantum computers and wants other blockchains to copy it, while Ethereum cofounder Vitalik Buterin says the tools crypto uses to keep data private are now on shakier ground."
-        },
-        {
-          "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-          "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-          "published": "Mon, 30 Nov 2026 20:38:01 +0000",
-          "source": "CoinDesk",
-          "text": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said."
-        }
-      ],
-      "marketSentiment": -49,
-      "combinedScore": 43,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +33; Market sentiment -49."
-    },
-    {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 806.36,
-      "change24h": -3.141,
-      "volume24h": 164375841.38248,
-      "technical": {
-        "rsi": 25.9,
-        "ema9": 812.5560235818884,
-        "ema21": 823.8978980289203,
+        "rsi": 44.1,
+        "ema9": 1654.0275932055079,
+        "ema21": 1659.593111780152,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.43,
-        "score": 28
+        "volumeRatio": 0.6,
+        "score": 11
       },
-      "newsScore": 0,
-      "newsCount": 2,
+      "newsScore": -33,
+      "newsCount": 1,
       "news": [
         {
-          "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-          "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-          "published": "Tue, 01 Dec 2026 06:35:42 +0000",
-          "source": "CoinDesk",
-          "text": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical Bitcoin bounced from an overnight low near $57,800 after researchers said Claude's cryptography finding would need a quantum computer that doesn't exist. ZEC jumped 10% to lead gains among majors."
-        },
-        {
-          "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
-          "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
-          "published": "Tue, 01 Dec 2026 05:41:39 +0000",
-          "source": "CoinDesk",
-          "text": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first Nearly 99% of voting ZEC backed reducing block times from 25 seconds to 20, while Foundry said it could reconsider its opposition once developers make progress on reducing discarded blocks."
+          "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+          "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 02 Dec 2026 15:00:00 +0000",
+          "source": "Cointelegraph",
+          "text": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford."
         }
       ],
-      "marketSentiment": -49,
-      "combinedScore": 34,
+      "marketSentiment": -51,
+      "combinedScore": 20,
       "signal": "SELL",
-      "reason": "Technical 28/100; News +0; Market sentiment -49."
+      "reason": "Technical 11/100; News -33; Market sentiment -51."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 72.23,
-      "change24h": -0.919,
-      "volume24h": 149245961.16228,
+      "price": 70.78,
+      "change24h": -2.278,
+      "volume24h": 147156322.25207,
       "technical": {
-        "rsi": 36.4,
-        "ema9": 72.37898714491283,
-        "ema21": 72.63106104397413,
+        "rsi": 34.3,
+        "ema9": 70.95983912593326,
+        "ema21": 71.44363918574275,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.96,
+        "volumeRatio": 1.1,
         "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -49,
-      "combinedScore": 26,
+      "marketSentiment": -51,
+      "combinedScore": 25,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -49."
+      "reason": "Technical 11/100; News +0; Market sentiment -51."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99976,
-      "change24h": 0.003,
-      "volume24h": 119430813.754,
+      "price": 0.99982,
+      "change24h": -0.008,
+      "volume24h": 103282339.57548,
       "technical": {
-        "rsi": 41.3,
-        "ema9": 0.9998234699241504,
-        "ema21": 0.9998433218298238,
+        "rsi": 42.3,
+        "ema9": 0.9998254819688563,
+        "ema21": 0.9998341202961869,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.51,
-        "score": 11
+        "volumeRatio": 2.5,
+        "score": 6
       },
-      "newsScore": 0,
-      "newsCount": 2,
+      "newsScore": -50,
+      "newsCount": 4,
       "news": [
         {
-          "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
-          "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 30 Nov 2026 22:42:35 +0000",
+          "title": "Frozen USD1 from Binance hack returned to exchange",
+          "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 02 Dec 2026 17:41:57 +0000",
           "source": "Cointelegraph",
-          "text": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time? Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw."
+          "text": "Frozen USD1 from Binance hack returned to exchange Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange."
+        },
+        {
+          "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+          "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 02 Dec 2026 10:32:23 +0000",
+          "source": "Cointelegraph",
+          "text": "Trump-backed World Liberty faces OCC review over USD1 depeg The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo."
+        },
+        {
+          "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+          "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+          "published": "Wed, 02 Dec 2026 13:45:23 +0000",
+          "source": "CoinDesk",
+          "text": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet The frozen stablecoins moved to a Binance-labeled address through controls that bypass the wallet holder’s key."
         },
         {
           "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
@@ -207,96 +169,89 @@
           "text": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day."
         }
       ],
-      "marketSentiment": -49,
-      "combinedScore": 26,
+      "marketSentiment": -51,
+      "combinedScore": 15,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -49."
+      "reason": "Technical 6/100; News -50; Market sentiment -51."
     },
     {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 564.96,
-      "change24h": 1.721,
-      "volume24h": 92387581.3102,
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 774.09,
+      "change24h": -5.031,
+      "volume24h": 98319694.58967,
       "technical": {
-        "rsi": 47.9,
-        "ema9": 565.8057627527447,
-        "ema21": 565.9329947252102,
+        "rsi": 40.4,
+        "ema9": 774.499338041679,
+        "ema21": 779.7446720042136,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.61,
-        "score": 23
+        "volumeRatio": 1.28,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -49,
-      "combinedScore": 32,
+      "marketSentiment": -51,
+      "combinedScore": 25,
       "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -49."
+      "reason": "Technical 11/100; News +0; Market sentiment -51."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 3.104,
-      "change24h": -2.02,
-      "volume24h": 75976737.8312,
+      "price": 3.172,
+      "change24h": 1.602,
+      "volume24h": 89310870.8246,
       "technical": {
-        "rsi": 28.9,
-        "ema9": 3.123929566189542,
-        "ema21": 3.16311516452798,
+        "rsi": 48.3,
+        "ema9": 3.1832456659004476,
+        "ema21": 3.19199822002768,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.64,
-        "score": 11
+        "volumeRatio": 0.43,
+        "score": 23
       },
-      "newsScore": -50,
-      "newsCount": 2,
+      "newsScore": -100,
+      "newsCount": 1,
       "news": [
         {
-          "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
-          "link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
-          "published": "Tue, 01 Dec 2026 11:43:15 +0000",
+          "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+          "link": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+          "published": "Wed, 02 Dec 2026 13:09:40 +0000",
           "source": "CoinDesk",
-          "text": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day Bitcoin (BTC) advanced 2.6% since midnight UTC, rebounding from an overnight low near $57,800 as leverage returns and stocks barely move."
-        },
-        {
-          "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-          "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-          "published": "Tue, 01 Dec 2026 06:35:42 +0000",
-          "source": "CoinDesk",
-          "text": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical Bitcoin bounced from an overnight low near $57,800 after researchers said Claude's cryptography finding would need a quantum computer that doesn't exist. ZEC jumped 10% to lead gains among majors."
+          "text": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise Panic in equity markets appears to have subsided, giving Western central banks the go-ahead to continue tightening monetary policy."
         }
       ],
-      "marketSentiment": -49,
-      "combinedScore": 18,
+      "marketSentiment": -51,
+      "combinedScore": 16,
       "signal": "SELL",
-      "reason": "Technical 11/100; News -50; Market sentiment -49."
+      "reason": "Technical 23/100; News -100; Market sentiment -51."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.9431,
-      "change24h": -0.19,
-      "volume24h": 68301200.66991,
+      "price": 0.9307,
+      "change24h": -1.825,
+      "volume24h": 57342939.81557,
       "technical": {
-        "rsi": 36.6,
-        "ema9": 0.9454125164479232,
-        "ema21": 0.9483656894559017,
+        "rsi": 43.5,
+        "ema9": 0.9305855869916031,
+        "ema21": 0.933353700849338,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.69,
-        "score": 11
+        "volumeRatio": 2.29,
+        "score": 16
       },
       "newsScore": 50,
       "newsCount": 2,
       "news": [
         {
-          "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
-          "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 30 Nov 2026 19:26:45 +0000",
-          "source": "Cointelegraph",
-          "text": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds The value of tokenized funds on XRP Ledger has grown more than tenfold over the past year, with Brazilian funds among the largest on the network."
+          "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+          "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+          "published": "Wed, 02 Dec 2026 04:39:13 +0000",
+          "source": "CoinDesk",
+          "text": "Ripple and XRP Ledger validators pause lending launch after last-minute checks The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete."
         },
         {
           "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
@@ -306,234 +261,229 @@
           "text": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day."
         }
       ],
-      "marketSentiment": -49,
-      "combinedScore": 33,
+      "marketSentiment": -51,
+      "combinedScore": 35,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +50; Market sentiment -49."
+      "reason": "Technical 16/100; News +50; Market sentiment -51."
     },
     {
-      "symbol": "TRUMPUSDT",
-      "coin": "TRUMP",
-      "price": 0.818,
-      "change24h": 6.372,
-      "volume24h": 61942475.289575,
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 561.08,
+      "change24h": -0.66,
+      "volume24h": 53152933.02635,
       "technical": {
-        "rsi": 38.0,
-        "ema9": 0.8281471527400766,
-        "ema21": 0.8372139755232649,
-        "macdBull": true,
+        "rsi": 43.5,
+        "ema9": 560.6435887034925,
+        "ema21": 561.9390628629203,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.87,
-        "score": 35
-      },
-      "newsScore": 50,
-      "newsCount": 5,
-      "news": [
-        {
-          "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-          "link": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 01 Dec 2026 08:25:07 +0000",
-          "source": "Cointelegraph",
-          "text": "Trump Media borrows $450M against Bitcoin to repay convertible debt Trump Media repurchased $883.5 million in convertible notes and signaled more potential Bitcoin sales to fund operations."
-        },
-        {
-          "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-          "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-          "published": "Tue, 01 Dec 2026 22:21:42 +0000",
-          "source": "CoinDesk",
-          "text": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission."
-        },
-        {
-          "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-          "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-          "published": "Tue, 01 Dec 2026 16:50:53 +0000",
-          "source": "CoinDesk",
-          "text": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool World Liberty Financial said it repaid all debt secured by its WLFI token and withdrew all WLFI collateral from the Dolomite lending pool without selling any of the tokens."
-        },
-        {
-          "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-          "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-          "published": "Tue, 01 Dec 2026 15:06:18 +0000",
-          "source": "CoinDesk",
-          "text": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day."
-        },
-        {
-          "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-          "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-          "published": "Tue, 01 Dec 2026 04:24:06 +0000",
-          "source": "CoinDesk",
-          "text": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operations."
-        }
-      ],
-      "marketSentiment": -49,
-      "combinedScore": 45,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +50; Market sentiment -49."
-    },
-    {
-      "symbol": "NVDABUSDT",
-      "coin": "NVDAB",
-      "price": 156.25,
-      "change24h": 2.499,
-      "volume24h": 59843596.16994,
-      "technical": {
-        "rsi": 47.3,
-        "ema9": 156.3723917692277,
-        "ema21": 156.47883678051807,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.55,
-        "score": 47
+        "volumeRatio": 0.62,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -49,
-      "combinedScore": 44,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -49."
+      "marketSentiment": -51,
+      "combinedScore": 25,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -51."
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "coin": "RLUSD",
+      "price": 1.0012,
+      "change24h": 0.02,
+      "volume24h": 44270322.9383,
+      "technical": {
+        "rsi": 58.8,
+        "ema9": 1.0012600836562127,
+        "ema21": 1.00122297452933,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 4.11,
+        "score": 94
+      },
+      "newsScore": 0,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+          "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+          "published": "Tue, 01 Dec 2026 15:06:18 +0000",
+          "source": "CoinDesk",
+          "text": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day."
+        }
+      ],
+      "marketSentiment": -51,
+      "combinedScore": 67,
+      "signal": "BUY",
+      "reason": "Technical 94/100; News +0; Market sentiment -51."
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "coin": "SOXLB",
+      "price": 41.15,
+      "change24h": -7.153,
+      "volume24h": 37442634.77486,
+      "technical": {
+        "rsi": 43.0,
+        "ema9": 41.1098750959687,
+        "ema21": 41.66177835788587,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 3.51,
+        "score": 16
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -51,
+      "combinedScore": 28,
+      "signal": "SELL",
+      "reason": "Technical 16/100; News +0; Market sentiment -51."
     }
   ],
   "news": [
+    {
+      "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+      "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 23:19:29 +0000",
+      "source": "Cointelegraph",
+      "text": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M Yuga Labs CEO Michael Figge said the attack has pushed the amount of ApeCoin in circulation past its permanent fixed supply."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 22:18:54 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+      "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 22:04:48 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding."
+    },
+    {
+      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+      "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 21:46:10 +0000",
+      "source": "Cointelegraph",
+      "text": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs The NSA is calling for immediate security upgrades after AI companies made new discoveries that could put existing cryptographic systems at risk."
+    },
+    {
+      "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+      "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 21:33:40 +0000",
+      "source": "Cointelegraph",
+      "text": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering."
+    },
+    {
+      "title": "Why Coinbase took its stablecoin rewards case to the Fed",
+      "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 20:18:37 +0000",
+      "source": "Cointelegraph",
+      "text": "Why Coinbase took its stablecoin rewards case to the Fed Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes."
+    },
+    {
+      "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
+      "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 19:54:42 +0000",
+      "source": "Cointelegraph",
+      "text": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings."
+    },
+    {
+      "title": "South Korean parliament passes bill delaying crypto tax until 2029",
+      "link": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 19:13:27 +0000",
+      "source": "Cointelegraph",
+      "text": "South Korean parliament passes bill delaying crypto tax until 2029 The legislation marks the fourth postponement of South Korea’s planned 22% crypto tax and introduces a three-year loss carryforward provision for investors."
+    },
+    {
+      "title": "Frozen USD1 from Binance hack returned to exchange",
+      "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 17:41:57 +0000",
+      "source": "Cointelegraph",
+      "text": "Frozen USD1 from Binance hack returned to exchange Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange."
+    },
+    {
+      "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+      "link": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 17:10:07 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia."
+    },
+    {
+      "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+      "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 15:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford."
+    },
+    {
+      "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+      "link": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 13:30:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle."
+    },
+    {
+      "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
+      "link": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 12:38:26 +0000",
+      "source": "Cointelegraph",
+      "text": "At least a fifth of French adults have dabbled in crypto assets, AMF finds Current crypto ownership in France has risen to 12%, while nearly a quarter of owners report falling victim to fraud, according to the AMF."
+    },
+    {
+      "title": "Dutch cop jailed for stealing crypto using police records",
+      "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 12:13:07 +0000",
+      "source": "Cointelegraph",
+      "text": "Dutch cop jailed for stealing crypto using police records The former military police officer used recovery phrases found in police records to steal more than 6,000 euros from a traveler’s wallets."
+    },
+    {
+      "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+      "link": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 11:05:55 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data."
+    },
+    {
+      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+      "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 10:32:23 +0000",
+      "source": "Cointelegraph",
+      "text": "Trump-backed World Liberty faces OCC review over USD1 depeg The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo."
+    },
+    {
+      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+      "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 09:51:47 +0000",
+      "source": "Cointelegraph",
+      "text": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner."
+    },
+    {
+      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+      "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 08:32:09 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin ETF outflow streak nears record as holders face 25% losses US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits."
+    },
+    {
+      "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+      "link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 02 Dec 2026 04:57:34 +0000",
+      "source": "Cointelegraph",
+      "text": "New York judge bars Kalshi from offering sports contracts to under-21s The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions."
+    },
     {
       "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
       "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Wed, 02 Dec 2026 01:42:59 +0000",
       "source": "Cointelegraph",
-      "text": "Amazon enters open-weight AI race with first frontier model, Ergo Amazon is entering an open-weight AI market that are being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba."
-    },
-    {
-      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-      "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 23:23:33 +0000",
-      "source": "Cointelegraph",
-      "text": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96 Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 22:48:37 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
-      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 22:25:41 +0000",
-      "source": "Cointelegraph",
-      "text": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date."
-    },
-    {
-      "title": "Binance admits delay in firing executive over suspicious transfers",
-      "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 22:13:01 +0000",
-      "source": "Cointelegraph",
-      "text": "Binance admits delay in firing executive over suspicious transfers The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement."
-    },
-    {
-      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-      "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 20:23:20 +0000",
-      "source": "Cointelegraph",
-      "text": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto? Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC, but the agency still faces regulatory and staffing challenges."
-    },
-    {
-      "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-      "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 19:26:48 +0000",
-      "source": "Cointelegraph",
-      "text": "Cypherpunk brings Zcash mining home with $8M data center deal The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate."
-    },
-    {
-      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-      "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 17:19:37 +0000",
-      "source": "Cointelegraph",
-      "text": "Nvidia CEO faces closed-door congressional panel over China security concerns Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset."
-    },
-    {
-      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-      "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 17:09:16 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran."
-    },
-    {
-      "title": "ECB digital euro initiative draws interest from 130 institutions",
-      "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 13:53:35 +0000",
-      "source": "Cointelegraph",
-      "text": "ECB digital euro initiative draws interest from 130 institutions ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays."
-    },
-    {
-      "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-      "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 13:30:00 +0000",
-      "source": "Cointelegraph",
-      "text": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?"
-    },
-    {
-      "title": "Judge backs six-week deadline to return crypto from Binance hack",
-      "link": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 13:05:43 +0000",
-      "source": "Cointelegraph",
-      "text": "Judge backs six-week deadline to return crypto from Binance hack Binance’s lawyers reported progress on asset-return agreements and said tens of thousands of wallet addresses have been served onchain."
-    },
-    {
-      "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-      "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 12:47:02 +0000",
-      "source": "Cointelegraph",
-      "text": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors."
-    },
-    {
-      "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-      "link": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 11:51:15 +0000",
-      "source": "Cointelegraph",
-      "text": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027 AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype."
-    },
-    {
-      "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 10:40:06 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022 Bitcoin price rose 2.5% on Tuesday as traders awaited Nvidia CEO Jensen Huang’s congressional testimony following a rebound in tech stocks."
-    },
-    {
-      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-      "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 09:49:59 +0000",
-      "source": "Cointelegraph",
-      "text": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield Attackers converted $133 million stolen from Crédit Mutuel Arkéa into crypto, making the bank hack November’s largest crypto-linked theft."
-    },
-    {
-      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 08:49:40 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin ETFs post worst month on record with $6.2B in outflows Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end."
-    },
-    {
-      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-      "link": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 08:25:07 +0000",
-      "source": "Cointelegraph",
-      "text": "Trump Media borrows $450M against Bitcoin to repay convertible debt Trump Media repurchased $883.5 million in convertible notes and signaled more potential Bitcoin sales to fund operations."
-    },
-    {
-      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-      "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 04:30:35 +0000",
-      "source": "Cointelegraph",
-      "text": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant Crypto exchanges have been moving an increasing portion of their digital assets to cold storage since 2020, but there are still billions in crypto exposed in hot wallets today."
-    },
-    {
-      "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-      "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 01 Dec 2026 00:37:27 +0000",
-      "source": "Cointelegraph",
-      "text": "Anthropic tests 14-day ‘speed limit’ on AI models building successors Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security."
+      "text": "Amazon enters open-weight AI race with first frontier model, Ergo Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba."
     }
   ],
   "paper": {
@@ -679,36 +629,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "SOXLBUSDT",
-        "side": "BUY",
-        "entry": 39.1,
-        "stopLoss": 38.5135,
-        "takeProfit": 40.273,
-        "entryTime": "2026-11-30T04:19:09.037722+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "XRPUSDT",
-        "side": "BUY",
-        "entry": 0.952,
-        "stopLoss": 0.93772,
-        "takeProfit": 0.98056,
-        "entryTime": "2026-12-01T06:10:32.935287+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "ZECUSDT",
-        "side": "SELL",
-        "entry": 806.36,
-        "stopLoss": 818.4554,
-        "takeProfit": 782.1692,
-        "entryTime": "2026-12-02T02:15:21.391410+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "SOLUSDT",
         "side": "SELL",
         "entry": 72.23,
@@ -729,12 +649,62 @@
         "mode": "PAPER ONLY"
       },
       {
+        "symbol": "BTCUSDT",
+        "side": "SELL",
+        "entry": 59233.12,
+        "stopLoss": 60121.6168,
+        "takeProfit": 57456.1264,
+        "entryTime": "2026-12-03T00:34:41.120274+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "ETHUSDT",
+        "side": "SELL",
+        "entry": 1657.36,
+        "stopLoss": 1682.2204,
+        "takeProfit": 1607.6392,
+        "entryTime": "2026-12-03T00:34:41.120274+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "SELL",
+        "entry": 774.09,
+        "stopLoss": 785.70135,
+        "takeProfit": 750.8673,
+        "entryTime": "2026-12-03T00:34:41.120274+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
         "symbol": "NEARUSDT",
         "side": "SELL",
-        "entry": 3.104,
-        "stopLoss": 3.15056,
-        "takeProfit": 3.01088,
-        "entryTime": "2026-12-02T02:15:21.391410+00:00",
+        "entry": 3.172,
+        "stopLoss": 3.21958,
+        "takeProfit": 3.07684,
+        "entryTime": "2026-12-03T00:34:41.120274+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "side": "SELL",
+        "entry": 0.9307,
+        "stopLoss": 0.9446605,
+        "takeProfit": 0.902779,
+        "entryTime": "2026-12-03T00:34:41.120274+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "SOXLBUSDT",
+        "side": "SELL",
+        "entry": 41.15,
+        "stopLoss": 41.76725,
+        "takeProfit": 39.9155,
+        "entryTime": "2026-12-03T00:34:41.120274+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -4353,6 +4323,58 @@
         "exitPrice": 1659.93,
         "exitTime": "2026-12-02T02:15:21.391410+00:00",
         "pnlPercent": -2.273
+      },
+      {
+        "symbol": "SOXLBUSDT",
+        "side": "BUY",
+        "entry": 39.1,
+        "stopLoss": 38.5135,
+        "takeProfit": 40.273,
+        "entryTime": "2026-11-30T04:19:09.037722+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 41.15,
+        "exitTime": "2026-12-03T00:34:41.120274+00:00",
+        "pnlPercent": 5.243
+      },
+      {
+        "symbol": "XRPUSDT",
+        "side": "BUY",
+        "entry": 0.952,
+        "stopLoss": 0.93772,
+        "takeProfit": 0.98056,
+        "entryTime": "2026-12-01T06:10:32.935287+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 0.9307,
+        "exitTime": "2026-12-03T00:34:41.120274+00:00",
+        "pnlPercent": -2.237
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "SELL",
+        "entry": 806.36,
+        "stopLoss": 818.4554,
+        "takeProfit": 782.1692,
+        "entryTime": "2026-12-02T02:15:21.391410+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 774.09,
+        "exitTime": "2026-12-03T00:34:41.120274+00:00",
+        "pnlPercent": 4.002
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "SELL",
+        "entry": 3.104,
+        "stopLoss": 3.15056,
+        "takeProfit": 3.01088,
+        "entryTime": "2026-12-02T02:15:21.391410+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 3.172,
+        "exitTime": "2026-12-03T00:34:41.120274+00:00",
+        "pnlPercent": -2.191
       }
     ]
   },
