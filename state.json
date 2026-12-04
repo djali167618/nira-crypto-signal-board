@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-03T00:34:41.130472+00:00",
+  "updatedAt": "2026-12-04T01:25:53.899523+00:00",
   "signals": {
-    "BTCUSDT": "SELL",
-    "ETHUSDT": "SELL",
-    "SOLUSDT": "SELL",
+    "BTCUSDT": "WAIT",
+    "ETHUSDT": "WAIT",
+    "SOLUSDT": "WAIT",
+    "ZECUSDT": "WAIT",
+    "XRPUSDT": "WAIT",
     "USD1USDT": "SELL",
-    "ZECUSDT": "SELL",
-    "NEARUSDT": "SELL",
-    "XRPUSDT": "SELL",
-    "BNBUSDT": "SELL",
-    "RLUSDUSDT": "BUY",
-    "SOXLBUSDT": "SELL"
+    "NEARUSDT": "WAIT",
+    "BNBUSDT": "WAIT",
+    "RWUSDUSDT": "WAIT",
+    "HYPEUSDT": "WAIT"
   }
 }
