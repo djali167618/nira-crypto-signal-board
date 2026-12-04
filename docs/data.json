@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04 01:25:53 UTC",
+  "generatedAt": "2026-12-04 13:35:08 UTC",
   "interval": "15m candles",
-  "marketSentiment": -61,
-  "overallNewsScore": -12,
+  "marketSentiment": -57,
+  "overallNewsScore": 0,
   "fearGreed": {
     "value": 6,
     "label": "Extreme Fear",
@@ -12,114 +12,137 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 53037.68,
-      "change24h": -10.611,
-      "volume24h": 6972874379.703556,
+      "price": 52460.83,
+      "change24h": 1.003,
+      "volume24h": 5430705431.916045,
       "technical": {
-        "rsi": 51.7,
-        "ema9": 53152.32484465644,
-        "ema21": 53131.672568484864,
-        "macdBull": false,
+        "rsi": 56.7,
+        "ema9": 51809.27404228919,
+        "ema21": 51571.30380374073,
+        "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.83,
-        "score": 53
+        "volumeRatio": 0.69,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 5,
       "news": [
         {
-          "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-          "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 03 Dec 2026 22:27:13 +0000",
-          "source": "Cointelegraph",
-          "text": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China."
-        },
-        {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 03 Dec 2026 22:21:25 +0000",
+          "published": "Fri, 04 Dec 2026 13:27:41 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
         },
         {
-          "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-          "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 03 Dec 2026 18:06:57 +0000",
+          "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+          "link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 04 Dec 2026 12:38:40 +0000",
           "source": "Cointelegraph",
-          "text": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure."
+          "text": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions."
         },
         {
-          "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-          "link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 03 Dec 2026 16:54:43 +0000",
+          "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+          "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 04 Dec 2026 10:54:21 +0000",
           "source": "Cointelegraph",
-          "text": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows."
+          "text": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’ Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday."
         },
         {
-          "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-          "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 03 Dec 2026 12:02:13 +0000",
+          "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+          "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 04 Dec 2026 07:52:32 +0000",
           "source": "Cointelegraph",
-          "text": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security."
+          "text": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares."
+        },
+        {
+          "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+          "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 04 Dec 2026 04:52:59 +0000",
+          "source": "Cointelegraph",
+          "text": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’ Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years."
         }
       ],
-      "marketSentiment": -61,
-      "combinedScore": 45,
+      "marketSentiment": -57,
+      "combinedScore": 64,
       "signal": "WAIT",
-      "reason": "Technical 53/100; News +0; Market sentiment -61."
+      "reason": "Technical 89/100; News +0; Market sentiment -57."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1610.87,
-      "change24h": -3.048,
-      "volume24h": 1781610527.364849,
+      "price": 1592.62,
+      "change24h": 4.039,
+      "volume24h": 1448915074.158652,
       "technical": {
-        "rsi": 51.1,
-        "ema9": 1618.971485391093,
-        "ema21": 1616.9375447284965,
-        "macdBull": false,
+        "rsi": 55.7,
+        "ema9": 1577.2435947469519,
+        "ema21": 1571.4641456995585,
+        "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.94,
-        "score": 53
+        "volumeRatio": 1.28,
+        "score": 89
       },
-      "newsScore": 34,
+      "newsScore": 100,
       "newsCount": 2,
       "news": [
         {
-          "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-          "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 02 Dec 2026 15:00:00 +0000",
+          "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+          "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 04 Dec 2026 13:01:00 +0000",
           "source": "Cointelegraph",
-          "text": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford."
+          "text": "BlackRock says L2 fee sharing may improve Ether value accrual BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet."
         },
         {
-          "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
-          "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-          "published": "Thu, 03 Dec 2026 07:28:07 +0000",
-          "source": "CoinDesk",
-          "text": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here's what the warning means for Bitcoin and Ethereum, and why researchers disagree over the risks."
+          "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+          "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 04 Dec 2026 07:17:55 +0000",
+          "source": "Cointelegraph",
+          "text": "Ethereum’s next post-quantum test puts 65,536 validators on the clock Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys."
         }
       ],
-      "marketSentiment": -61,
-      "combinedScore": 50,
+      "marketSentiment": -57,
+      "combinedScore": 79,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +100; Market sentiment -57."
+    },
+    {
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 938.49,
+      "change24h": 27.048,
+      "volume24h": 549718400.18043,
+      "technical": {
+        "rsi": 56.6,
+        "ema9": 926.3389983446888,
+        "ema21": 919.689922866545,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.47,
+        "score": 89
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -57,
+      "combinedScore": 64,
       "signal": "WAIT",
-      "reason": "Technical 53/100; News +34; Market sentiment -61."
+      "reason": "Technical 89/100; News +0; Market sentiment -57."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 69.16,
-      "change24h": -2.742,
-      "volume24h": 622070797.62697,
+      "price": 66.28,
+      "change24h": 3.563,
+      "volume24h": 538224714.67733,
       "technical": {
-        "rsi": 57.1,
-        "ema9": 69.3094838710837,
-        "ema21": 68.980144211227,
+        "rsi": 38.8,
+        "ema9": 66.4059266464934,
+        "ema21": 66.76283515520521,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.73,
-        "score": 65
+        "emaBull": false,
+        "volumeRatio": 1.91,
+        "score": 16
       },
       "newsScore": 0,
       "newsCount": 1,
@@ -132,182 +155,215 @@
           "text": "Crypto teams set timelines for quantum defenses after NSA warning Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography."
         }
       ],
-      "marketSentiment": -61,
-      "combinedScore": 51,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -61."
-    },
-    {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 958.68,
-      "change24h": 24.038,
-      "volume24h": 554604955.07902,
-      "technical": {
-        "rsi": 61.2,
-        "ema9": 952.003079978379,
-        "ema21": 939.6892689306762,
-        "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.78,
-        "score": 65
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -61,
-      "combinedScore": 51,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -61."
-    },
-    {
-      "symbol": "XRPUSDT",
-      "coin": "XRP",
-      "price": 0.8634,
-      "change24h": -7.221,
-      "volume24h": 361559666.65519,
-      "technical": {
-        "rsi": 54.6,
-        "ema9": 0.8615597668993648,
-        "ema21": 0.8612327055809897,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.44,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -61,
-      "combinedScore": 57,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -61."
+      "marketSentiment": -57,
+      "combinedScore": 27,
+      "signal": "SELL",
+      "reason": "Technical 16/100; News +0; Market sentiment -57."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99972,
-      "change24h": -0.009,
-      "volume24h": 318242542.49186,
+      "price": 1.0001,
+      "change24h": 0.02,
+      "volume24h": 307837339.21857,
       "technical": {
-        "rsi": 37.8,
-        "ema9": 0.9999470570241246,
-        "ema21": 1.0000401163322896,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 9.55,
-        "score": 16
+        "rsi": 57.7,
+        "ema9": 0.9999786459267749,
+        "ema21": 0.9999436711428364,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.44,
+        "score": 89
       },
-      "newsScore": -100,
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -57,
+      "combinedScore": 64,
+      "signal": "WAIT",
+      "reason": "Technical 89/100; News +0; Market sentiment -57."
+    },
+    {
+      "symbol": "XRPUSDT",
+      "coin": "XRP",
+      "price": 0.8301,
+      "change24h": -3.544,
+      "volume24h": 289317692.76115,
+      "technical": {
+        "rsi": 48.6,
+        "ema9": 0.8234657950952438,
+        "ema21": 0.8247482799180935,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 1.61,
+        "score": 52
+      },
+      "newsScore": 0,
       "newsCount": 1,
       "news": [
         {
-          "title": "Frozen USD1 from Binance hack returned to exchange",
-          "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 02 Dec 2026 17:41:57 +0000",
-          "source": "Cointelegraph",
-          "text": "Frozen USD1 from Binance hack returned to exchange Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange."
+          "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+          "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+          "published": "Fri, 04 Dec 2026 04:53:55 +0000",
+          "source": "CoinDesk",
+          "text": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography."
         }
       ],
-      "marketSentiment": -61,
-      "combinedScore": 12,
-      "signal": "SELL",
-      "reason": "Technical 16/100; News -100; Market sentiment -61."
+      "marketSentiment": -57,
+      "combinedScore": 45,
+      "signal": "WAIT",
+      "reason": "Technical 52/100; News +0; Market sentiment -57."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 3.472,
-      "change24h": 10.222,
-      "volume24h": 284587373.3142,
+      "price": 3.343,
+      "change24h": 3.37,
+      "volume24h": 217932660.4629,
       "technical": {
-        "rsi": 55.6,
-        "ema9": 3.4886467563703842,
-        "ema21": 3.464412291350481,
-        "macdBull": false,
+        "rsi": 52.9,
+        "ema9": 3.3022156536804066,
+        "ema21": 3.2976316582857117,
+        "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.54,
-        "score": 65
+        "volumeRatio": 0.7,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -61,
-      "combinedScore": 51,
+      "marketSentiment": -57,
+      "combinedScore": 58,
       "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -61."
+      "reason": "Technical 77/100; News +0; Market sentiment -57."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 521.36,
-      "change24h": -7.183,
-      "volume24h": 219195804.64098,
+      "price": 511.17,
+      "change24h": 0.672,
+      "volume24h": 170787445.69152,
       "technical": {
-        "rsi": 54.7,
-        "ema9": 521.9398626439813,
-        "ema21": 520.4598093378494,
+        "rsi": 56.7,
+        "ema9": 505.1827767317989,
+        "ema21": 503.8736517894212,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.73,
-        "score": 77
+        "volumeRatio": 0.62,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -61,
-      "combinedScore": 57,
+      "marketSentiment": -57,
+      "combinedScore": 64,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -61."
+      "reason": "Technical 89/100; News +0; Market sentiment -57."
     },
     {
       "symbol": "RWUSDUSDT",
       "coin": "RWUSD",
-      "price": 1.0001,
-      "change24h": 0.0,
-      "volume24h": 147844057.4198,
+      "price": 1.0,
+      "change24h": -0.01,
+      "volume24h": 114746847.6258,
       "technical": {
-        "rsi": 52.4,
-        "ema9": 1.000086521516874,
-        "ema21": 1.0000794028284885,
+        "rsi": 53.1,
+        "ema9": 1.0000961544978841,
+        "ema21": 1.0000872920788306,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.65,
-        "score": 77
+        "volumeRatio": 2.0,
+        "score": 82
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -61,
-      "combinedScore": 57,
+      "marketSentiment": -57,
+      "combinedScore": 60,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -61."
+      "reason": "Technical 82/100; News +0; Market sentiment -57."
     },
     {
       "symbol": "HYPEUSDT",
       "coin": "HYPE",
-      "price": 65.51,
-      "change24h": 2.487,
-      "volume24h": 137276800.1832,
+      "price": 64.63,
+      "change24h": 8.24,
+      "volume24h": 112825772.62836,
       "technical": {
-        "rsi": 56.3,
-        "ema9": 65.53839169395364,
-        "ema21": 65.25906893691673,
-        "macdBull": false,
+        "rsi": 58.7,
+        "ema9": 63.67249878914061,
+        "ema21": 63.25531255141851,
+        "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.41,
-        "score": 65
+        "volumeRatio": 0.81,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -61,
-      "combinedScore": 51,
+      "marketSentiment": -57,
+      "combinedScore": 64,
       "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -61."
+      "reason": "Technical 89/100; News +0; Market sentiment -57."
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 13:27:41 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+      "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 13:01:00 +0000",
+      "source": "Cointelegraph",
+      "text": "BlackRock says L2 fee sharing may improve Ether value accrual BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet."
+    },
+    {
+      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+      "link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 12:38:40 +0000",
+      "source": "Cointelegraph",
+      "text": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions."
+    },
+    {
+      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 10:54:21 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’ Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday."
+    },
+    {
+      "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+      "link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 09:40:24 +0000",
+      "source": "Cointelegraph",
+      "text": "Hardware wallet implants may share a source, Mark Karpelès says Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said."
+    },
+    {
+      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 07:52:32 +0000",
+      "source": "Cointelegraph",
+      "text": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares."
+    },
+    {
+      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+      "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 07:17:55 +0000",
+      "source": "Cointelegraph",
+      "text": "Ethereum’s next post-quantum test puts 65,536 validators on the clock Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys."
+    },
+    {
+      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+      "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 04:52:59 +0000",
+      "source": "Cointelegraph",
+      "text": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’ Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years."
+    },
     {
       "title": "Trump signs law making data centers pay their own grid costs",
       "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -321,13 +377,6 @@
       "published": "Thu, 03 Dec 2026 22:27:13 +0000",
       "source": "Cointelegraph",
       "text": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 22:21:25 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
@@ -398,55 +447,6 @@
       "published": "Thu, 03 Dec 2026 13:46:01 +0000",
       "source": "Cointelegraph",
       "text": "Crypto teams set timelines for quantum defenses after NSA warning Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography."
-    },
-    {
-      "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-      "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 12:02:13 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security."
-    },
-    {
-      "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
-      "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 11:23:21 +0000",
-      "source": "Cointelegraph",
-      "text": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks."
-    },
-    {
-      "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-      "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 09:13:18 +0000",
-      "source": "Cointelegraph",
-      "text": "Anthropic, Google, Microsoft join US push for post-quantum cryptography Eight tech companies backed a faster rollout of US cryptography standards after federal agencies said AI discoveries affect some systems in use."
-    },
-    {
-      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 08:21:03 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin breaks below $56K after NSA urges quantum security upgrade Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday."
-    },
-    {
-      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-      "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 05:46:06 +0000",
-      "source": "Cointelegraph",
-      "text": "Ex-White House crypto adviser leaves door open to partial CLARITY revival Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are “less likely than not” but not zero."
-    },
-    {
-      "title": "California becomes 14th state to sue Kalshi over sports contracts",
-      "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 01:41:54 +0000",
-      "source": "Cointelegraph",
-      "text": "California becomes 14th state to sue Kalshi over sports contracts California is seeking to block Kalshi’s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against the company."
-    },
-    {
-      "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
-      "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 23:19:29 +0000",
-      "source": "Cointelegraph",
-      "text": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M Yuga Labs CEO Michael Figge said the attack has pushed the amount of ApeCoin in circulation past its permanent fixed supply."
     }
   ],
   "paper": {
@@ -592,22 +592,32 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "ETHUSDT",
-        "side": "SELL",
-        "entry": 1657.36,
-        "stopLoss": 1682.2204,
-        "takeProfit": 1607.6392,
-        "entryTime": "2026-12-03T00:34:41.120274+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "SOXLBUSDT",
         "side": "SELL",
         "entry": 41.15,
         "stopLoss": 41.76725,
         "takeProfit": 39.9155,
         "entryTime": "2026-12-03T00:34:41.120274+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "ETHUSDT",
+        "side": "BUY",
+        "entry": 1592.62,
+        "stopLoss": 1568.7307,
+        "takeProfit": 1640.3986,
+        "entryTime": "2026-12-04T13:35:08.031870+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "SELL",
+        "entry": 66.28,
+        "stopLoss": 67.2742,
+        "takeProfit": 64.2916,
+        "entryTime": "2026-12-04T13:35:08.031870+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -4356,6 +4366,19 @@
         "exitPrice": 0.8634,
         "exitTime": "2026-12-04T01:25:53.890555+00:00",
         "pnlPercent": 7.231
+      },
+      {
+        "symbol": "ETHUSDT",
+        "side": "SELL",
+        "entry": 1657.36,
+        "stopLoss": 1682.2204,
+        "takeProfit": 1607.6392,
+        "entryTime": "2026-12-03T00:34:41.120274+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 1592.62,
+        "exitTime": "2026-12-04T13:35:08.031870+00:00",
+        "pnlPercent": 3.906
       }
     ]
   },

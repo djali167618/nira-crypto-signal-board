@@ -141,22 +141,32 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "ETHUSDT",
-      "side": "SELL",
-      "entry": 1657.36,
-      "stopLoss": 1682.2204,
-      "takeProfit": 1607.6392,
-      "entryTime": "2026-12-03T00:34:41.120274+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "SOXLBUSDT",
       "side": "SELL",
       "entry": 41.15,
       "stopLoss": 41.76725,
       "takeProfit": 39.9155,
       "entryTime": "2026-12-03T00:34:41.120274+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "BUY",
+      "entry": 1592.62,
+      "stopLoss": 1568.7307,
+      "takeProfit": 1640.3986,
+      "entryTime": "2026-12-04T13:35:08.031870+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry": 66.28,
+      "stopLoss": 67.2742,
+      "takeProfit": 64.2916,
+      "entryTime": "2026-12-04T13:35:08.031870+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -3905,6 +3915,19 @@
       "exitPrice": 0.8634,
       "exitTime": "2026-12-04T01:25:53.890555+00:00",
       "pnlPercent": 7.231
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "entry": 1657.36,
+      "stopLoss": 1682.2204,
+      "takeProfit": 1607.6392,
+      "entryTime": "2026-12-03T00:34:41.120274+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 1592.62,
+      "exitTime": "2026-12-04T13:35:08.031870+00:00",
+      "pnlPercent": 3.906
     }
   ]
 }
