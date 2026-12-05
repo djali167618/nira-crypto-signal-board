@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05 11:45:38 UTC",
+  "generatedAt": "2026-12-05 19:32:41 UTC",
   "interval": "15m candles",
   "marketSentiment": -45,
   "overallNewsScore": 23,
@@ -12,21 +12,28 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 43847.14,
-      "change24h": -14.458,
-      "volume24h": 7182747978.769659,
+      "price": 43497.2,
+      "change24h": -11.993,
+      "volume24h": 7682033706.676242,
       "technical": {
-        "rsi": 40.1,
-        "ema9": 44187.25990368015,
-        "ema21": 44459.553745602716,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.03,
-        "score": 11
+        "rsi": 47.7,
+        "ema9": 43576.64473682251,
+        "ema21": 43451.24872500797,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.49,
+        "score": 77
       },
       "newsScore": 10,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Sat, 05 Dec 2026 14:31:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
         {
           "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
           "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -40,13 +47,6 @@
           "published": "Fri, 04 Dec 2026 22:46:06 +0000",
           "source": "Cointelegraph",
           "text": "Why Metaplanet might sell Bitcoin to buy back its stock Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share."
-        },
-        {
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 04 Dec 2026 22:28:34 +0000",
-          "source": "Cointelegraph",
-          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
         },
         {
           "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
@@ -64,24 +64,24 @@
         }
       ],
       "marketSentiment": -45,
-      "combinedScore": 28,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +10; Market sentiment -45."
+      "combinedScore": 60,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +10; Market sentiment -45."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1401.07,
-      "change24h": -10.789,
-      "volume24h": 2446399601.94447,
+      "price": 1322.5,
+      "change24h": -15.003,
+      "volume24h": 3255273750.084603,
       "technical": {
-        "rsi": 46.7,
-        "ema9": 1401.4961596872417,
-        "ema21": 1403.2347840846242,
+        "rsi": 44.8,
+        "ema9": 1328.2078272108652,
+        "ema21": 1328.2693934986407,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.72,
-        "score": 47
+        "volumeRatio": 0.58,
+        "score": 35
       },
       "newsScore": 67,
       "newsCount": 3,
@@ -109,24 +109,24 @@
         }
       ],
       "marketSentiment": -45,
-      "combinedScore": 54,
+      "combinedScore": 48,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +67; Market sentiment -45."
+      "reason": "Technical 35/100; News +67; Market sentiment -45."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 56.85,
-      "change24h": -15.44,
-      "volume24h": 840801971.55328,
+      "price": 56.1,
+      "change24h": -10.867,
+      "volume24h": 847862902.53964,
       "technical": {
-        "rsi": 44.7,
-        "ema9": 56.945723973384304,
-        "ema21": 57.121301959534556,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.14,
-        "score": 11
+        "rsi": 47.7,
+        "ema9": 56.08249422881887,
+        "ema21": 55.92364847555289,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.56,
+        "score": 77
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -140,181 +140,187 @@
         }
       ],
       "marketSentiment": -45,
-      "combinedScore": 41,
-      "signal": "WAIT",
-      "reason": "Technical 11/100; News +100; Market sentiment -45."
+      "combinedScore": 74,
+      "signal": "BUY",
+      "reason": "Technical 77/100; News +100; Market sentiment -45."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7389,
-      "change24h": -9.813,
-      "volume24h": 412179301.92075,
+      "price": 0.7322,
+      "change24h": -6.619,
+      "volume24h": 438377705.96526,
       "technical": {
-        "rsi": 43.0,
-        "ema9": 0.7461720928290095,
-        "ema21": 0.7465527288175883,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.93,
-        "score": 11
+        "rsi": 49.0,
+        "ema9": 0.7334062516515892,
+        "ema21": 0.7312844364202258,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.3,
+        "score": 77
       },
       "newsScore": 0,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-          "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-          "published": "Fri, 04 Dec 2026 04:53:55 +0000",
-          "source": "CoinDesk",
-          "text": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography."
-        }
-      ],
+      "newsCount": 0,
+      "news": [],
       "marketSentiment": -45,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -45."
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 807.25,
-      "change24h": -11.871,
-      "volume24h": 406304079.80059,
+      "price": 818.7,
+      "change24h": -13.252,
+      "volume24h": 431434209.79942,
       "technical": {
-        "rsi": 41.0,
-        "ema9": 814.8638607067762,
-        "ema21": 822.9089696451981,
+        "rsi": 51.4,
+        "ema9": 815.8645799505291,
+        "ema21": 808.5792389928488,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.77,
-        "score": 35
+        "emaBull": true,
+        "volumeRatio": 0.8,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -45,
-      "combinedScore": 38,
+      "combinedScore": 59,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -45."
-    },
-    {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 434.43,
-      "change24h": -13.225,
-      "volume24h": 325444603.91481,
-      "technical": {
-        "rsi": 40.6,
-        "ema9": 437.6068295293603,
-        "ema21": 439.054532330396,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.59,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -45,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -45."
+      "reason": "Technical 77/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99977,
-      "change24h": -0.022,
-      "volume24h": 302514520.99852,
+      "price": 0.99979,
+      "change24h": -0.015,
+      "volume24h": 368304624.39434,
       "technical": {
-        "rsi": 44.8,
-        "ema9": 0.9998344322827792,
-        "ema21": 0.9998466085952182,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.56,
-        "score": 11
+        "rsi": 52.0,
+        "ema9": 0.9996855393736499,
+        "ema21": 0.9996784518607738,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.78,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -45,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -45."
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -45."
     },
     {
-      "symbol": "RLUSDUSDT",
-      "coin": "RLUSD",
-      "price": 1.0014,
-      "change24h": -0.02,
-      "volume24h": 204899090.9132,
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 424.39,
+      "change24h": -12.754,
+      "volume24h": 351716260.57845,
       "technical": {
-        "rsi": 48.5,
-        "ema9": 1.0013902560473498,
-        "ema21": 1.001418636594077,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.06,
-        "score": 23
+        "rsi": 46.6,
+        "ema9": 425.3576304771554,
+        "ema21": 424.74453225722993,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.3,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -45,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -45."
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.735,
-      "change24h": -16.207,
-      "volume24h": 200974194.7051,
+      "price": 2.725,
+      "change24h": -15.635,
+      "volume24h": 228314364.6088,
       "technical": {
-        "rsi": 37.3,
-        "ema9": 2.7645005451637297,
-        "ema21": 2.7914867432253336,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.53,
-        "score": 11
+        "rsi": 50.3,
+        "ema9": 2.728266833262203,
+        "ema21": 2.7085959983364805,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.46,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -45,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -45."
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -45."
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "coin": "RLUSD",
+      "price": 1.0013,
+      "change24h": 0.0,
+      "volume24h": 177645577.9412,
+      "technical": {
+        "rsi": 54.2,
+        "ema9": 1.001253236018646,
+        "ema21": 1.0012163372599558,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 3.59,
+        "score": 72
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -45,
+      "combinedScore": 56,
+      "signal": "WAIT",
+      "reason": "Technical 72/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "HYPEUSDT",
       "coin": "HYPE",
-      "price": 57.84,
-      "change24h": -8.015,
-      "volume24h": 148812571.55338,
+      "price": 58.74,
+      "change24h": -7.321,
+      "volume24h": 171084064.35097,
       "technical": {
-        "rsi": 40.6,
-        "ema9": 57.75339952386644,
-        "ema21": 58.38415658417731,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.07,
-        "score": 11
+        "rsi": 51.1,
+        "ema9": 58.91388807676569,
+        "ema21": 58.439830208739906,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.36,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -45,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -45."
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -45."
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 05 Dec 2026 14:31:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 05 Dec 2026 14:23:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Binance announces post-quantum upgrade for blockchain security The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
+    },
     {
       "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
       "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -335,13 +341,6 @@
       "published": "Fri, 04 Dec 2026 22:46:06 +0000",
       "source": "Cointelegraph",
       "text": "Why Metaplanet might sell Bitcoin to buy back its stock Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 22:28:34 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
@@ -447,13 +446,6 @@
       "published": "Fri, 04 Dec 2026 07:52:32 +0000",
       "source": "Cointelegraph",
       "text": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares."
-    },
-    {
-      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-      "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 07:17:55 +0000",
-      "source": "Cointelegraph",
-      "text": "Ethereum’s next post-quantum test puts 65,536 validators on the clock Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys."
     }
   ],
   "paper": {
@@ -655,6 +647,16 @@
         "stopLoss": 440.94645,
         "takeProfit": 421.3971,
         "entryTime": "2026-12-05T11:45:38.116823+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "BUY",
+        "entry": 56.1,
+        "stopLoss": 55.2585,
+        "takeProfit": 57.783,
+        "entryTime": "2026-12-05T19:32:41.403449+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
