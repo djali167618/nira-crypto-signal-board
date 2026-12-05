@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05 03:03:18 UTC",
+  "generatedAt": "2026-12-05 11:45:38 UTC",
   "interval": "15m candles",
-  "marketSentiment": -40,
-  "overallNewsScore": 38,
+  "marketSentiment": -45,
+  "overallNewsScore": 23,
   "fearGreed": {
     "value": 9,
     "label": "Extreme Fear",
@@ -12,21 +12,28 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 44145.99,
-      "change24h": -15.332,
-      "volume24h": 7000881895.430542,
+      "price": 43847.14,
+      "change24h": -14.458,
+      "volume24h": 7182747978.769659,
       "technical": {
-        "rsi": 39.5,
-        "ema9": 44193.29962085498,
-        "ema21": 45199.24754650113,
-        "macdBull": true,
+        "rsi": 40.1,
+        "ema9": 44187.25990368015,
+        "ema21": 44459.553745602716,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.51,
-        "score": 35
+        "volumeRatio": 1.03,
+        "score": 11
       },
       "newsScore": 10,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+          "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Sat, 05 Dec 2026 07:46:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later."
+        },
         {
           "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
           "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -54,34 +61,27 @@
           "published": "Fri, 04 Dec 2026 17:02:57 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI."
-        },
-        {
-          "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-          "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 04 Dec 2026 16:00:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Espresso clocks 17-second average in quantum-resistant Bitcoin test Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation."
         }
       ],
-      "marketSentiment": -40,
-      "combinedScore": 40,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +10; Market sentiment -40."
+      "marketSentiment": -45,
+      "combinedScore": 28,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +10; Market sentiment -45."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1392.73,
-      "change24h": -12.526,
-      "volume24h": 2273514615.164272,
+      "price": 1401.07,
+      "change24h": -10.789,
+      "volume24h": 2446399601.94447,
       "technical": {
-        "rsi": 38.6,
-        "ema9": 1389.730169483076,
-        "ema21": 1417.9010877113367,
+        "rsi": 46.7,
+        "ema9": 1401.4961596872417,
+        "ema21": 1403.2347840846242,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.43,
-        "score": 35
+        "volumeRatio": 0.72,
+        "score": 47
       },
       "newsScore": 67,
       "newsCount": 3,
@@ -108,25 +108,25 @@
           "text": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March."
         }
       ],
-      "marketSentiment": -40,
-      "combinedScore": 49,
+      "marketSentiment": -45,
+      "combinedScore": 54,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +67; Market sentiment -40."
+      "reason": "Technical 47/100; News +67; Market sentiment -45."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 56.26,
-      "change24h": -17.568,
-      "volume24h": 767374381.13522,
+      "price": 56.85,
+      "change24h": -15.44,
+      "volume24h": 840801971.55328,
       "technical": {
-        "rsi": 40.4,
-        "ema9": 56.12127892375248,
-        "ema21": 57.32782783637491,
-        "macdBull": true,
+        "rsi": 44.7,
+        "ema9": 56.945723973384304,
+        "ema21": 57.121301959534556,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.49,
-        "score": 35
+        "volumeRatio": 1.14,
+        "score": 11
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -139,48 +139,25 @@
           "text": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff."
         }
       ],
-      "marketSentiment": -40,
-      "combinedScore": 54,
+      "marketSentiment": -45,
+      "combinedScore": 41,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +100; Market sentiment -40."
-    },
-    {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 843.99,
-      "change24h": -8.881,
-      "volume24h": 446413057.96813,
-      "technical": {
-        "rsi": 35.5,
-        "ema9": 835.3602642351094,
-        "ema21": 868.8902824244037,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.57,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -40,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -40."
+      "reason": "Technical 11/100; News +100; Market sentiment -45."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7238,
-      "change24h": -14.917,
-      "volume24h": 379685949.1339,
+      "price": 0.7389,
+      "change24h": -9.813,
+      "volume24h": 412179301.92075,
       "technical": {
-        "rsi": 43.9,
-        "ema9": 0.7212448993800321,
-        "ema21": 0.7317341477537278,
-        "macdBull": true,
+        "rsi": 43.0,
+        "ema9": 0.7461720928290095,
+        "ema21": 0.7465527288175883,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.27,
-        "score": 35
+        "volumeRatio": 0.93,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 1,
@@ -193,128 +170,165 @@
           "text": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography."
         }
       ],
-      "marketSentiment": -40,
-      "combinedScore": 38,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -40."
+      "marketSentiment": -45,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -45."
     },
     {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 0.99972,
-      "change24h": -0.007,
-      "volume24h": 361858930.36023,
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 807.25,
+      "change24h": -11.871,
+      "volume24h": 406304079.80059,
       "technical": {
-        "rsi": 50.0,
-        "ema9": 0.9996882333306298,
-        "ema21": 0.999723937594697,
+        "rsi": 41.0,
+        "ema9": 814.8638607067762,
+        "ema21": 822.9089696451981,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.28,
-        "score": 47
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -40,
-      "combinedScore": 44,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -40."
-    },
-    {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 429.63,
-      "change24h": -16.426,
-      "volume24h": 306239763.73513,
-      "technical": {
-        "rsi": 38.4,
-        "ema9": 428.2465982054461,
-        "ema21": 437.7651306475818,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.22,
+        "volumeRatio": 0.77,
         "score": 35
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -40,
+      "marketSentiment": -45,
       "combinedScore": 38,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -40."
+      "reason": "Technical 35/100; News +0; Market sentiment -45."
+    },
+    {
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 434.43,
+      "change24h": -13.225,
+      "volume24h": 325444603.91481,
+      "technical": {
+        "rsi": 40.6,
+        "ema9": 437.6068295293603,
+        "ema21": 439.054532330396,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.59,
+        "score": 11
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -45,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -45."
+    },
+    {
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 0.99977,
+      "change24h": -0.022,
+      "volume24h": 302514520.99852,
+      "technical": {
+        "rsi": 44.8,
+        "ema9": 0.9998344322827792,
+        "ema21": 0.9998466085952182,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.56,
+        "score": 11
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -45,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "RLUSDUSDT",
       "coin": "RLUSD",
-      "price": 1.0015,
-      "change24h": -0.04,
-      "volume24h": 214640469.1098,
+      "price": 1.0014,
+      "change24h": -0.02,
+      "volume24h": 204899090.9132,
       "technical": {
-        "rsi": 53.5,
-        "ema9": 1.0014239614846874,
-        "ema21": 1.0014248823452494,
-        "macdBull": true,
+        "rsi": 48.5,
+        "ema9": 1.0013902560473498,
+        "ema21": 1.001418636594077,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.4,
-        "score": 47
+        "volumeRatio": 0.06,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -40,
-      "combinedScore": 44,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -40."
+      "marketSentiment": -45,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.749,
-      "change24h": -18.98,
-      "volume24h": 202477221.3504,
+      "price": 2.735,
+      "change24h": -16.207,
+      "volume24h": 200974194.7051,
       "technical": {
-        "rsi": 34.7,
-        "ema9": 2.754141900903339,
-        "ema21": 2.8612918814661787,
+        "rsi": 37.3,
+        "ema9": 2.7645005451637297,
+        "ema21": 2.7914867432253336,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.42,
+        "volumeRatio": 0.53,
         "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -40,
+      "marketSentiment": -45,
       "combinedScore": 26,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -40."
+      "reason": "Technical 11/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "HYPEUSDT",
       "coin": "HYPE",
-      "price": 58.62,
-      "change24h": -8.463,
-      "volume24h": 139824151.51433,
+      "price": 57.84,
+      "change24h": -8.015,
+      "volume24h": 148812571.55338,
       "technical": {
-        "rsi": 39.6,
-        "ema9": 58.66479461193946,
-        "ema21": 59.843281904238225,
+        "rsi": 40.6,
+        "ema9": 57.75339952386644,
+        "ema21": 58.38415658417731,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.5,
+        "volumeRatio": 1.07,
         "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -40,
+      "marketSentiment": -45,
       "combinedScore": 26,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -40."
+      "reason": "Technical 11/100; News +0; Market sentiment -45."
     }
   ],
   "news": [
+    {
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 05 Dec 2026 10:23:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said."
+    },
+    {
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 05 Dec 2026 07:46:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later."
+    },
     {
       "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
       "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -440,20 +454,6 @@
       "published": "Fri, 04 Dec 2026 07:17:55 +0000",
       "source": "Cointelegraph",
       "text": "Ethereum’s next post-quantum test puts 65,536 validators on the clock Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys."
-    },
-    {
-      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-      "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 04:52:59 +0000",
-      "source": "Cointelegraph",
-      "text": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’ Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years."
-    },
-    {
-      "title": "Trump signs law making data centers pay their own grid costs",
-      "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 00:37:19 +0000",
-      "source": "Cointelegraph",
-      "text": "Trump signs law making data centers pay their own grid costs The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands."
     }
   ],
   "paper": {
@@ -609,16 +609,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "ZECUSDT",
-        "side": "SELL",
-        "entry": 843.99,
-        "stopLoss": 856.64985,
-        "takeProfit": 818.6703,
-        "entryTime": "2026-12-05T03:03:18.681293+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "NEARUSDT",
         "side": "SELL",
         "entry": 2.749,
@@ -635,6 +625,36 @@
         "stopLoss": 59.4993,
         "takeProfit": 56.8614,
         "entryTime": "2026-12-05T03:03:18.681293+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "side": "SELL",
+        "entry": 43847.14,
+        "stopLoss": 44504.8471,
+        "takeProfit": 42531.7258,
+        "entryTime": "2026-12-05T11:45:38.116823+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "side": "SELL",
+        "entry": 0.7389,
+        "stopLoss": 0.7499835,
+        "takeProfit": 0.716733,
+        "entryTime": "2026-12-05T11:45:38.116823+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "SELL",
+        "entry": 434.43,
+        "stopLoss": 440.94645,
+        "takeProfit": 421.3971,
+        "entryTime": "2026-12-05T11:45:38.116823+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -4474,6 +4494,19 @@
         "exitPrice": 429.63,
         "exitTime": "2026-12-05T03:03:18.681293+00:00",
         "pnlPercent": 9.595
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "SELL",
+        "entry": 843.99,
+        "stopLoss": 856.64985,
+        "takeProfit": 818.6703,
+        "entryTime": "2026-12-05T03:03:18.681293+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 807.25,
+        "exitTime": "2026-12-05T11:45:38.116823+00:00",
+        "pnlPercent": 4.353
       }
     ]
   },
