@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06 01:09:45 UTC",
+  "generatedAt": "2026-12-06 08:49:28 UTC",
   "interval": "15m candles",
   "marketSentiment": -47,
   "overallNewsScore": 23,
@@ -12,17 +12,17 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 42959.19,
-      "change24h": -3.614,
-      "volume24h": 5236963964.26692,
+      "price": 44006.81,
+      "change24h": -2.79,
+      "volume24h": 4081698975.84563,
       "technical": {
-        "rsi": 47.2,
-        "ema9": 43188.506768658524,
-        "ema21": 43255.60389398937,
+        "rsi": 53.8,
+        "ema9": 43913.23098394239,
+        "ema21": 43883.561481206045,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.25,
-        "score": 23
+        "emaBull": true,
+        "volumeRatio": 0.84,
+        "score": 53
       },
       "newsScore": 10,
       "newsCount": 5,
@@ -64,24 +64,24 @@
         }
       ],
       "marketSentiment": -47,
-      "combinedScore": 33,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +10; Market sentiment -47."
+      "combinedScore": 48,
+      "signal": "WAIT",
+      "reason": "Technical 53/100; News +10; Market sentiment -47."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1331.57,
-      "change24h": -4.68,
-      "volume24h": 2426635242.837989,
+      "price": 1399.08,
+      "change24h": -0.989,
+      "volume24h": 2079202452.140445,
       "technical": {
-        "rsi": 51.7,
-        "ema9": 1333.1947679849236,
-        "ema21": 1330.9643722866726,
-        "macdBull": true,
+        "rsi": 62.7,
+        "ema9": 1395.662198834903,
+        "ema21": 1388.7860291939542,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.62,
-        "score": 77
+        "volumeRatio": 1.0,
+        "score": 65
       },
       "newsScore": 67,
       "newsCount": 3,
@@ -109,24 +109,24 @@
         }
       ],
       "marketSentiment": -47,
-      "combinedScore": 69,
-      "signal": "BUY",
-      "reason": "Technical 77/100; News +67; Market sentiment -47."
+      "combinedScore": 63,
+      "signal": "WAIT",
+      "reason": "Technical 65/100; News +67; Market sentiment -47."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 57.31,
-      "change24h": 1.094,
-      "volume24h": 540407360.65637,
+      "price": 59.05,
+      "change24h": 2.074,
+      "volume24h": 490743349.16845,
       "technical": {
-        "rsi": 59.8,
-        "ema9": 56.953341703684536,
-        "ema21": 56.70590976252042,
-        "macdBull": true,
+        "rsi": 59.0,
+        "ema9": 58.977973707317986,
+        "ema21": 58.80348331731135,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 1.52,
-        "score": 84
+        "volumeRatio": 0.77,
+        "score": 65
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -140,69 +140,69 @@
         }
       ],
       "marketSentiment": -47,
-      "combinedScore": 77,
+      "combinedScore": 68,
       "signal": "BUY",
-      "reason": "Technical 84/100; News +100; Market sentiment -47."
-    },
-    {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 824.61,
-      "change24h": -5.885,
-      "volume24h": 314635192.42077,
-      "technical": {
-        "rsi": 47.2,
-        "ema9": 831.7837609606914,
-        "ema21": 831.4124293182863,
-        "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.76,
-        "score": 53
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -47,
-      "combinedScore": 47,
-      "signal": "WAIT",
-      "reason": "Technical 53/100; News +0; Market sentiment -47."
+      "reason": "Technical 65/100; News +100; Market sentiment -47."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99969,
-      "change24h": 0.006,
-      "volume24h": 311070241.61016,
+      "price": 0.99965,
+      "change24h": -0.023,
+      "volume24h": 301897744.32853,
       "technical": {
-        "rsi": 50.6,
-        "ema9": 0.9997700458955272,
-        "ema21": 0.9997476172974885,
+        "rsi": 51.6,
+        "ema9": 0.9996467968171052,
+        "ema21": 0.9996486238357885,
         "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.96,
-        "score": 77
+        "emaBull": false,
+        "volumeRatio": 1.11,
+        "score": 47
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -47,
-      "combinedScore": 59,
+      "combinedScore": 44,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -47."
+      "reason": "Technical 47/100; News +0; Market sentiment -47."
+    },
+    {
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 816.11,
+      "change24h": -2.225,
+      "volume24h": 242803875.83157,
+      "technical": {
+        "rsi": 47.3,
+        "ema9": 815.6470444097719,
+        "ema21": 817.1991061732114,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.62,
+        "score": 47
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -47,
+      "combinedScore": 44,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +0; Market sentiment -47."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7351,
-      "change24h": 1.295,
-      "volume24h": 275279830.2502,
+      "price": 0.7438,
+      "change24h": -1.601,
+      "volume24h": 236933452.8279,
       "technical": {
-        "rsi": 51.4,
-        "ema9": 0.7366596177735968,
-        "ema21": 0.7355478782152155,
+        "rsi": 53.7,
+        "ema9": 0.7447804657213258,
+        "ema21": 0.7434320636515478,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.73,
+        "volumeRatio": 1.42,
         "score": 77
       },
       "newsScore": 0,
@@ -216,39 +216,16 @@
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 426.53,
-      "change24h": -0.346,
-      "volume24h": 209400455.81438,
+      "price": 439.31,
+      "change24h": -1.749,
+      "volume24h": 164240078.11457,
       "technical": {
-        "rsi": 52.8,
-        "ema9": 426.47165368661587,
-        "ema21": 425.95671524361876,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.03,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -47,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -47."
-    },
-    {
-      "symbol": "NEARUSDT",
-      "coin": "NEAR",
-      "price": 2.809,
-      "change24h": 1.262,
-      "volume24h": 163552115.0286,
-      "technical": {
-        "rsi": 55.8,
-        "ema9": 2.813467212427004,
-        "ema21": 2.7971636818304564,
+        "rsi": 58.8,
+        "ema9": 438.31332675988494,
+        "ema21": 437.3868994623022,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.73,
+        "volumeRatio": 0.81,
         "score": 65
       },
       "newsScore": 0,
@@ -260,41 +237,41 @@
       "reason": "Technical 65/100; News +0; Market sentiment -47."
     },
     {
-      "symbol": "RWUSDUSDT",
-      "coin": "RWUSD",
-      "price": 1.0001,
-      "change24h": 0.01,
-      "volume24h": 127011566.4983,
+      "symbol": "NEARUSDT",
+      "coin": "NEAR",
+      "price": 2.861,
+      "change24h": 0.21,
+      "volume24h": 129808340.4501,
       "technical": {
-        "rsi": 53.3,
-        "ema9": 1.0000655117038317,
-        "ema21": 1.0000570852146187,
+        "rsi": 61.2,
+        "ema9": 2.8523390938735993,
+        "ema21": 2.8411823980834834,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.05,
-        "score": 77
+        "volumeRatio": 1.86,
+        "score": 94
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -47,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -47."
+      "combinedScore": 67,
+      "signal": "BUY",
+      "reason": "Technical 94/100; News +0; Market sentiment -47."
     },
     {
-      "symbol": "HYPEUSDT",
-      "coin": "HYPE",
-      "price": 59.04,
-      "change24h": -1.534,
-      "volume24h": 120240289.79103,
+      "symbol": "RWUSDUSDT",
+      "coin": "RWUSD",
+      "price": 1.0001,
+      "change24h": 0.0,
+      "volume24h": 112843261.6809,
       "technical": {
-        "rsi": 50.2,
-        "ema9": 59.16232932688552,
-        "ema21": 59.12028526919751,
+        "rsi": 52.9,
+        "ema9": 1.0000717706656324,
+        "ema21": 1.0000703471327856,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 1.32,
+        "volumeRatio": 0.84,
         "score": 53
       },
       "newsScore": 0,
@@ -304,9 +281,47 @@
       "combinedScore": 47,
       "signal": "WAIT",
       "reason": "Technical 53/100; News +0; Market sentiment -47."
+    },
+    {
+      "symbol": "STRKUSDT",
+      "coin": "STRK",
+      "price": 0.06319,
+      "change24h": 59.41,
+      "volume24h": 102810316.5599014,
+      "technical": {
+        "rsi": 55.9,
+        "ema9": 0.06333508881185132,
+        "ema21": 0.06202462099632445,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.02,
+        "score": 89
+      },
+      "newsScore": 100,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+          "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Thu, 03 Dec 2026 21:58:24 +0000",
+          "source": "Cointelegraph",
+          "text": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities."
+        }
+      ],
+      "marketSentiment": -47,
+      "combinedScore": 80,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +100; Market sentiment -47."
     }
   ],
   "news": [
+    {
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 06 Dec 2026 07:40:00 +0000",
+      "source": "Cointelegraph",
+      "text": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -439,13 +454,6 @@
       "published": "Fri, 04 Dec 2026 09:40:24 +0000",
       "source": "Cointelegraph",
       "text": "Hardware wallet implants may share a source, Mark Karpelès says Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said."
-    },
-    {
-      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-      "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 07:52:32 +0000",
-      "source": "Cointelegraph",
-      "text": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares."
     }
   ],
   "paper": {
@@ -643,20 +651,30 @@
       {
         "symbol": "SOLUSDT",
         "side": "BUY",
-        "entry": 56.1,
-        "stopLoss": 55.2585,
-        "takeProfit": 57.783,
-        "entryTime": "2026-12-05T19:32:41.403449+00:00",
+        "entry": 59.05,
+        "stopLoss": 58.16425,
+        "takeProfit": 60.8215,
+        "entryTime": "2026-12-06T08:49:28.698265+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "ETHUSDT",
+        "symbol": "NEARUSDT",
         "side": "BUY",
-        "entry": 1331.57,
-        "stopLoss": 1311.59645,
-        "takeProfit": 1371.5171,
-        "entryTime": "2026-12-06T01:09:45.042365+00:00",
+        "entry": 2.861,
+        "stopLoss": 2.818085,
+        "takeProfit": 2.94683,
+        "entryTime": "2026-12-06T08:49:28.698265+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "STRKUSDT",
+        "side": "BUY",
+        "entry": 0.06319,
+        "stopLoss": 0.06224215,
+        "takeProfit": 0.0650857,
+        "entryTime": "2026-12-06T08:49:28.698265+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -4522,6 +4540,32 @@
         "exitPrice": 2.809,
         "exitTime": "2026-12-06T01:09:45.042365+00:00",
         "pnlPercent": -2.183
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "BUY",
+        "entry": 56.1,
+        "stopLoss": 55.2585,
+        "takeProfit": 57.783,
+        "entryTime": "2026-12-05T19:32:41.403449+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 59.05,
+        "exitTime": "2026-12-06T08:49:28.698265+00:00",
+        "pnlPercent": 5.258
+      },
+      {
+        "symbol": "ETHUSDT",
+        "side": "BUY",
+        "entry": 1331.57,
+        "stopLoss": 1311.59645,
+        "takeProfit": 1371.5171,
+        "entryTime": "2026-12-06T01:09:45.042365+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 1399.08,
+        "exitTime": "2026-12-06T08:49:28.698265+00:00",
+        "pnlPercent": 5.07
       }
     ]
   },
