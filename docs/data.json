@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06 17:29:32 UTC",
+  "generatedAt": "2026-12-06 23:33:18 UTC",
   "interval": "15m candles",
   "marketSentiment": -44,
   "overallNewsScore": 29,
@@ -12,17 +12,17 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 46670.34,
-      "change24h": 5.094,
-      "volume24h": 2200446188.027532,
+      "price": 46273.32,
+      "change24h": 8.389,
+      "volume24h": 2038288198.004385,
       "technical": {
-        "rsi": 62.6,
-        "ema9": 46598.49986119008,
-        "ema21": 46228.97597645552,
+        "rsi": 52.7,
+        "ema9": 46284.348770336845,
+        "ema21": 46340.43102079053,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.4,
-        "score": 65
+        "emaBull": false,
+        "volumeRatio": 0.94,
+        "score": 23
       },
       "newsScore": 10,
       "newsCount": 5,
@@ -64,24 +64,24 @@
         }
       ],
       "marketSentiment": -44,
-      "combinedScore": 55,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +10; Market sentiment -44."
+      "combinedScore": 34,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +10; Market sentiment -44."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1446.04,
-      "change24h": 6.51,
-      "volume24h": 1087795993.726708,
+      "price": 1434.39,
+      "change24h": 8.891,
+      "volume24h": 933866995.030117,
       "technical": {
-        "rsi": 61.3,
-        "ema9": 1446.0587399638646,
-        "ema21": 1435.5420195204968,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.45,
-        "score": 89
+        "rsi": 49.6,
+        "ema9": 1437.8569804323574,
+        "ema21": 1440.140917799618,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.83,
+        "score": 23
       },
       "newsScore": 67,
       "newsCount": 3,
@@ -109,24 +109,24 @@
         }
       ],
       "marketSentiment": -44,
-      "combinedScore": 75,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +67; Market sentiment -44."
+      "combinedScore": 42,
+      "signal": "WAIT",
+      "reason": "Technical 23/100; News +67; Market sentiment -44."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 62.17,
-      "change24h": 9.147,
-      "volume24h": 360410133.75632,
+      "price": 60.91,
+      "change24h": 8.651,
+      "volume24h": 349447131.10789,
       "technical": {
-        "rsi": 62.7,
-        "ema9": 62.089480270510855,
-        "ema21": 61.47759034540147,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.46,
-        "score": 89
+        "rsi": 43.7,
+        "ema9": 61.24700319810063,
+        "ema21": 61.47396267307244,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.9,
+        "score": 11
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -140,169 +140,46 @@
         }
       ],
       "marketSentiment": -44,
-      "combinedScore": 80,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +100; Market sentiment -44."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 0.99958,
-      "change24h": -0.005,
-      "volume24h": 231170722.95862,
-      "technical": {
-        "rsi": 50.4,
-        "ema9": 0.999608739499128,
-        "ema21": 0.9996034408063033,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.04,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -44,
-      "combinedScore": 59,
+      "combinedScore": 41,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -44."
+      "reason": "Technical 11/100; News +100; Market sentiment -44."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 832.3,
-      "change24h": 0.442,
-      "volume24h": 196148674.94879,
+      "price": 821.16,
+      "change24h": -0.389,
+      "volume24h": 183969735.64065,
       "technical": {
-        "rsi": 53.1,
-        "ema9": 837.9175794964458,
-        "ema21": 830.9668947994563,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.51,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -44,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -44."
-    },
-    {
-      "symbol": "XRPUSDT",
-      "coin": "XRP",
-      "price": 0.7773,
-      "change24h": 4.084,
-      "volume24h": 160023226.50562,
-      "technical": {
-        "rsi": 60.6,
-        "ema9": 0.7794116138646526,
-        "ema21": 0.773284693147966,
-        "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.42,
-        "score": 65
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -44,
-      "combinedScore": 53,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -44."
-    },
-    {
-      "symbol": "STRKUSDT",
-      "coin": "STRK",
-      "price": 0.06767,
-      "change24h": 42.704,
-      "volume24h": 125845979.4027973,
-      "technical": {
-        "rsi": 50.0,
-        "ema9": 0.06612946622398375,
-        "ema21": 0.06624894986855291,
+        "rsi": 48.3,
+        "ema9": 826.0590542038972,
+        "ema21": 828.992757236314,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.38,
-        "score": 23
-      },
-      "newsScore": 100,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-          "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 03 Dec 2026 21:58:24 +0000",
-          "source": "Cointelegraph",
-          "text": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities."
-        }
-      ],
-      "marketSentiment": -44,
-      "combinedScore": 47,
-      "signal": "WAIT",
-      "reason": "Technical 23/100; News +100; Market sentiment -44."
-    },
-    {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 461.23,
-      "change24h": 7.011,
-      "volume24h": 106019402.48233,
-      "technical": {
-        "rsi": 67.2,
-        "ema9": 459.0636581929698,
-        "ema21": 455.26063336668614,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.7,
-        "score": 89
+        "volumeRatio": 1.87,
+        "score": 18
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -44,
-      "combinedScore": 65,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -44."
+      "combinedScore": 30,
+      "signal": "SELL",
+      "reason": "Technical 18/100; News +0; Market sentiment -44."
     },
     {
-      "symbol": "PEPEUSDT",
-      "coin": "PEPE",
-      "price": 3.55e-06,
-      "change24h": 18.729,
-      "volume24h": 95814766.55883038,
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 0.99957,
+      "change24h": -0.012,
+      "volume24h": 160680320.84708,
       "technical": {
-        "rsi": 68.4,
-        "ema9": 3.5469672537521574e-06,
-        "ema21": 3.4812097777002837e-06,
+        "rsi": 50.6,
+        "ema9": 0.9996230185638502,
+        "ema21": 0.9996227554844731,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.55,
-        "score": 65
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -44,
-      "combinedScore": 53,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -44."
-    },
-    {
-      "symbol": "NEARUSDT",
-      "coin": "NEAR",
-      "price": 2.954,
-      "change24h": 7.457,
-      "volume24h": 82922354.0891,
-      "technical": {
-        "rsi": 53.5,
-        "ema9": 2.9824895801182763,
-        "ema21": 2.962522780483005,
-        "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.44,
+        "volumeRatio": 0.06,
         "score": 53
       },
       "newsScore": 0,
@@ -312,9 +189,131 @@
       "combinedScore": 47,
       "signal": "WAIT",
       "reason": "Technical 53/100; News +0; Market sentiment -44."
+    },
+    {
+      "symbol": "XRPUSDT",
+      "coin": "XRP",
+      "price": 0.7671,
+      "change24h": 5.284,
+      "volume24h": 154176152.0126,
+      "technical": {
+        "rsi": 46.2,
+        "ema9": 0.7706917784645093,
+        "ema21": 0.7722131015930892,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.8,
+        "score": 23
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -44,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -44."
+    },
+    {
+      "symbol": "STRKUSDT",
+      "coin": "STRK",
+      "price": 0.05843,
+      "change24h": -2.503,
+      "volume24h": 123818643.1475538,
+      "technical": {
+        "rsi": 34.7,
+        "ema9": 0.06069159011535949,
+        "ema21": 0.0624475859867581,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.83,
+        "score": 6
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -44,
+      "combinedScore": 24,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News +0; Market sentiment -44."
+    },
+    {
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 457.8,
+      "change24h": 8.648,
+      "volume24h": 99829783.06568,
+      "technical": {
+        "rsi": 51.0,
+        "ema9": 458.91210377611316,
+        "ema21": 459.1935623425719,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.72,
+        "score": 23
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -44,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -44."
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "coin": "PEPE",
+      "price": 3.5e-06,
+      "change24h": 17.45,
+      "volume24h": 95178481.9889453,
+      "technical": {
+        "rsi": 52.6,
+        "ema9": 3.5078703248234764e-06,
+        "ema21": 3.506036081195767e-06,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 0.99,
+        "score": 53
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -44,
+      "combinedScore": 47,
+      "signal": "WAIT",
+      "reason": "Technical 53/100; News +0; Market sentiment -44."
+    },
+    {
+      "symbol": "NEARUSDT",
+      "coin": "NEAR",
+      "price": 2.893,
+      "change24h": 4.065,
+      "volume24h": 69202447.8998,
+      "technical": {
+        "rsi": 35.6,
+        "ema9": 2.9240538018164983,
+        "ema21": 2.942165440314369,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 2.44,
+        "score": 6
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -44,
+      "combinedScore": 24,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News +0; Market sentiment -44."
     }
   ],
   "news": [
+    {
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 06 Dec 2026 23:18:18 +0000",
+      "source": "Cointelegraph",
+      "text": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA."
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -447,13 +446,6 @@
       "published": "Fri, 04 Dec 2026 13:49:00 +0000",
       "source": "Cointelegraph",
       "text": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027 Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems."
-    },
-    {
-      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-      "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 13:01:00 +0000",
-      "source": "Cointelegraph",
-      "text": "BlackRock says L2 fee sharing may improve Ether value accrual BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet."
     }
   ],
   "paper": {
@@ -619,22 +611,62 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "SOLUSDT",
-        "side": "BUY",
-        "entry": 62.17,
-        "stopLoss": 61.23745,
-        "takeProfit": 64.0351,
-        "entryTime": "2026-12-06T17:29:32.351111+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "BNBUSDT",
         "side": "BUY",
         "entry": 461.23,
         "stopLoss": 454.31155,
         "takeProfit": 475.0669,
         "entryTime": "2026-12-06T17:29:32.351111+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "side": "SELL",
+        "entry": 46273.32,
+        "stopLoss": 46967.4198,
+        "takeProfit": 44885.1204,
+        "entryTime": "2026-12-06T23:33:18.267052+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "SELL",
+        "entry": 821.16,
+        "stopLoss": 833.4774,
+        "takeProfit": 796.5252,
+        "entryTime": "2026-12-06T23:33:18.267052+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "side": "SELL",
+        "entry": 0.7671,
+        "stopLoss": 0.7786065,
+        "takeProfit": 0.744087,
+        "entryTime": "2026-12-06T23:33:18.267052+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "STRKUSDT",
+        "side": "SELL",
+        "entry": 0.05843,
+        "stopLoss": 0.05930645,
+        "takeProfit": 0.0566771,
+        "entryTime": "2026-12-06T23:33:18.267052+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "SELL",
+        "entry": 2.893,
+        "stopLoss": 2.936395,
+        "takeProfit": 2.80621,
+        "entryTime": "2026-12-06T23:33:18.267052+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -4617,6 +4649,19 @@
         "exitPrice": 0.06767,
         "exitTime": "2026-12-06T17:29:32.351111+00:00",
         "pnlPercent": 7.09
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "BUY",
+        "entry": 62.17,
+        "stopLoss": 61.23745,
+        "takeProfit": 64.0351,
+        "entryTime": "2026-12-06T17:29:32.351111+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 60.91,
+        "exitTime": "2026-12-06T23:33:18.267052+00:00",
+        "pnlPercent": -2.027
       }
     ]
   },
