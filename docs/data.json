@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07 16:03:43 UTC",
+  "generatedAt": "2026-12-08 04:57:03 UTC",
   "interval": "15m candles",
-  "marketSentiment": -51,
-  "overallNewsScore": 17,
+  "marketSentiment": -56,
+  "overallNewsScore": 0,
   "fearGreed": {
-    "value": 6,
+    "value": 7,
     "label": "Extreme Fear",
     "source": "Alternative.me"
   },
@@ -12,80 +12,87 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 47822.63,
-      "change24h": 2.848,
-      "volume24h": 2278967980.648549,
+      "price": 47255.71,
+      "change24h": -0.557,
+      "volume24h": 2155302125.134353,
       "technical": {
-        "rsi": 57.6,
-        "ema9": 47131.633096917925,
-        "ema21": 47170.29725924219,
+        "rsi": 49.9,
+        "ema9": 47080.69214534679,
+        "ema21": 47147.79373324987,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.75,
-        "score": 59
+        "volumeRatio": 0.41,
+        "score": 47
       },
-      "newsScore": -10,
+      "newsScore": -40,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Bitcoin treasury firms split on strategy amid market downturn",
+          "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 07 Dec 2026 22:18:21 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin treasury firms split on strategy amid market downturn Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target."
+        },
+        {
+          "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+          "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 07 Dec 2026 21:21:48 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin regains ground as investors weigh quantum risks, Fed decision Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year."
+        },
+        {
+          "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+          "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 07 Dec 2026 19:56:18 +0000",
+          "source": "Cointelegraph",
+          "text": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network."
+        },
+        {
+          "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+          "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 07 Dec 2026 17:17:35 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks."
+        },
         {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "published": "Mon, 07 Dec 2026 14:10:09 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-        },
-        {
-          "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-          "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 07 Dec 2026 13:29:45 +0000",
-          "source": "Cointelegraph",
-          "text": "Strategy buys 500 Bitcoin despite $24B in unrealized losses Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks."
-        },
-        {
-          "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-          "link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 07 Dec 2026 13:08:46 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin’s AI security risks are harder to predict than quantum threats Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says."
-        },
-        {
-          "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-          "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 07 Dec 2026 11:38:28 +0000",
-          "source": "Cointelegraph",
-          "text": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses."
-        },
-        {
-          "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
-          "link": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 07 Dec 2026 10:36:57 +0000",
-          "source": "Cointelegraph",
-          "text": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued."
         }
       ],
-      "marketSentiment": -51,
-      "combinedScore": 48,
+      "marketSentiment": -56,
+      "combinedScore": 37,
       "signal": "WAIT",
-      "reason": "Technical 59/100; News -10; Market sentiment -51."
+      "reason": "Technical 47/100; News -40; Market sentiment -56."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1476.14,
-      "change24h": 2.52,
-      "volume24h": 876036041.737734,
+      "price": 1445.2,
+      "change24h": -2.278,
+      "volume24h": 780602230.146445,
       "technical": {
-        "rsi": 53.3,
-        "ema9": 1463.2312963042064,
-        "ema21": 1467.1680306639682,
+        "rsi": 51.2,
+        "ema9": 1439.1225466607032,
+        "ema21": 1440.3622393584642,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.93,
+        "volumeRatio": 0.43,
         "score": 47
       },
       "newsScore": 0,
-      "newsCount": 2,
+      "newsCount": 4,
       "news": [
+        {
+          "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+          "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 08 Dec 2026 00:57:41 +0000",
+          "source": "Cointelegraph",
+          "text": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022."
+        },
         {
           "title": "BN254 explained: What Ethereum’s warning means for crypto",
           "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -99,104 +106,103 @@
           "published": "Sun, 06 Dec 2026 23:49:31 +0000",
           "source": "Cointelegraph",
           "text": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning."
+        },
+        {
+          "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+          "link": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
+          "published": "Tue, 08 Dec 2026 04:02:52 +0000",
+          "source": "CoinDesk",
+          "text": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains Ethereum researchers say the math protecting Tornado Cash may no longer be secure, even against ordinary computers. Users withdrew about $48 million after the warning, but roughly $422 million remained in the privacy tool."
         }
       ],
-      "marketSentiment": -51,
+      "marketSentiment": -56,
       "combinedScore": 43,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -51."
+      "reason": "Technical 47/100; News +0; Market sentiment -56."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 61.32,
-      "change24h": -0.696,
-      "volume24h": 291426866.71531,
+      "price": 59.61,
+      "change24h": -3.356,
+      "volume24h": 271222718.77275,
       "technical": {
-        "rsi": 47.1,
-        "ema9": 61.259269927392175,
-        "ema21": 61.443279840689804,
+        "rsi": 54.1,
+        "ema9": 59.43482691783343,
+        "ema21": 59.408716955624364,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.99,
-        "score": 47
-      },
-      "newsScore": 100,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-          "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 04 Dec 2026 20:39:45 +0000",
-          "source": "Cointelegraph",
-          "text": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff."
-        }
-      ],
-      "marketSentiment": -51,
-      "combinedScore": 58,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +100; Market sentiment -51."
-    },
-    {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 778.72,
-      "change24h": -6.372,
-      "volume24h": 165765703.63554,
-      "technical": {
-        "rsi": 42.8,
-        "ema9": 780.5664929155831,
-        "ema21": 787.9162017986399,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.77,
-        "score": 11
+        "emaBull": true,
+        "volumeRatio": 0.45,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -51,
-      "combinedScore": 25,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -51."
+      "marketSentiment": -56,
+      "combinedScore": 58,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -56."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99943,
-      "change24h": -0.01,
-      "volume24h": 156741107.82116,
+      "price": 0.99959,
+      "change24h": -0.007,
+      "volume24h": 186049294.60752,
       "technical": {
-        "rsi": 42.6,
-        "ema9": 0.9994098391267681,
-        "ema21": 0.9994671088918257,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 2.45,
-        "score": 16
+        "rsi": 58.9,
+        "ema9": 0.9995535560925269,
+        "ema21": 0.999496507366708,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.1,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -51,
-      "combinedScore": 28,
-      "signal": "SELL",
-      "reason": "Technical 16/100; News +0; Market sentiment -51."
+      "marketSentiment": -56,
+      "combinedScore": 64,
+      "signal": "WAIT",
+      "reason": "Technical 89/100; News +0; Market sentiment -56."
+    },
+    {
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 769.58,
+      "change24h": -3.831,
+      "volume24h": 159527691.30399,
+      "technical": {
+        "rsi": 64.0,
+        "ema9": 767.2544831915309,
+        "ema21": 760.4287688308824,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.72,
+        "score": 89
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -56,
+      "combinedScore": 64,
+      "signal": "WAIT",
+      "reason": "Technical 89/100; News +0; Market sentiment -56."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7988,
-      "change24h": 2.753,
-      "volume24h": 152929030.82595,
+      "price": 0.7922,
+      "change24h": 1.291,
+      "volume24h": 138331828.07388,
       "technical": {
-        "rsi": 58.5,
-        "ema9": 0.7903280528831358,
-        "ema21": 0.7911522054199237,
+        "rsi": 53.7,
+        "ema9": 0.7888171801115083,
+        "ema21": 0.7886357011399813,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.54,
-        "score": 59
+        "emaBull": true,
+        "volumeRatio": 0.69,
+        "score": 77
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -209,98 +215,82 @@
           "text": "XRP Ledger tests quantum-safe security without restarting its network The XRP Ledger Foundation successfully tested new quantum-resistant signatures across its experimental network, changing security keys without interrupting payments. The technology is still being evaluated before any upgrade to the live blockchain."
         }
       ],
-      "marketSentiment": -51,
-      "combinedScore": 64,
-      "signal": "WAIT",
-      "reason": "Technical 59/100; News +100; Market sentiment -51."
+      "marketSentiment": -56,
+      "combinedScore": 73,
+      "signal": "BUY",
+      "reason": "Technical 77/100; News +100; Market sentiment -56."
     },
     {
       "symbol": "STRKUSDT",
       "coin": "STRK",
-      "price": 0.05743,
-      "change24h": -15.94,
-      "volume24h": 103700528.7132141,
+      "price": 0.06143,
+      "change24h": 10.188,
+      "volume24h": 94696643.9515978,
       "technical": {
-        "rsi": 62.9,
-        "ema9": 0.05426140079918564,
-        "ema21": 0.05431575585885426,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 1.69,
-        "score": 64
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -51,
-      "combinedScore": 52,
-      "signal": "WAIT",
-      "reason": "Technical 64/100; News +0; Market sentiment -51."
-    },
-    {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 454.79,
-      "change24h": -0.608,
-      "volume24h": 95316392.49501,
-      "technical": {
-        "rsi": 49.4,
-        "ema9": 451.67857014236733,
-        "ema21": 453.1071651426663,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.6,
-        "score": 47
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -51,
-      "combinedScore": 43,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -51."
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "coin": "PEPE",
-      "price": 3.7e-06,
-      "change24h": 4.52,
-      "volume24h": 77482872.0602448,
-      "technical": {
-        "rsi": 55.8,
-        "ema9": 3.6731878818803923e-06,
-        "ema21": 3.659623377182202e-06,
+        "rsi": 60.6,
+        "ema9": 0.0590945056189305,
+        "ema21": 0.057311736859594696,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 1.36,
+        "volumeRatio": 0.74,
         "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -51,
+      "marketSentiment": -56,
       "combinedScore": 64,
       "signal": "WAIT",
-      "reason": "Technical 89/100; News +0; Market sentiment -51."
+      "reason": "Technical 89/100; News +0; Market sentiment -56."
+    },
+    {
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 449.09,
+      "change24h": -2.716,
+      "volume24h": 92760954.23738,
+      "technical": {
+        "rsi": 49.9,
+        "ema9": 448.5354931587702,
+        "ema21": 448.70665163708975,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.87,
+        "score": 47
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -56,
+      "combinedScore": 43,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +0; Market sentiment -56."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.794,
-      "change24h": -6.147,
-      "volume24h": 72330334.1062,
+      "price": 2.94,
+      "change24h": 3.521,
+      "volume24h": 76578172.4756,
       "technical": {
-        "rsi": 49.6,
-        "ema9": 2.77502326901261,
-        "ema21": 2.7868544406163966,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.45,
-        "score": 47
+        "rsi": 52.5,
+        "ema9": 2.9087666752776764,
+        "ema21": 2.907390806741641,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 0.62,
+        "score": 53
       },
-      "newsScore": 0,
-      "newsCount": 2,
+      "newsScore": -33,
+      "newsCount": 3,
       "news": [
+        {
+          "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+          "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 07 Dec 2026 16:52:29 +0000",
+          "source": "Cointelegraph",
+          "text": "NYSE parent ICE to allow USDC as collateral for crypto futures The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends."
+        },
         {
           "title": "UK targets near-final tokenized securities framework by mid-2028",
           "link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -316,13 +306,106 @@
           "text": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat Bitcoin (BTC) has gained 3.2% since midnight UTC, rebounding from a weekend low near $40,800 as concerns over the security of its cryptographic signatures ease."
         }
       ],
-      "marketSentiment": -51,
-      "combinedScore": 43,
+      "marketSentiment": -56,
+      "combinedScore": 41,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -51."
+      "reason": "Technical 53/100; News -33; Market sentiment -56."
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "coin": "NVDAB",
+      "price": 133.01,
+      "change24h": -2.635,
+      "volume24h": 69284572.05045,
+      "technical": {
+        "rsi": 60.3,
+        "ema9": 132.82004274304126,
+        "ema21": 132.22451184162622,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.37,
+        "score": 89
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -56,
+      "combinedScore": 64,
+      "signal": "WAIT",
+      "reason": "Technical 89/100; News +0; Market sentiment -56."
     }
   ],
   "news": [
+    {
+      "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+      "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 03:22:43 +0000",
+      "source": "Cointelegraph",
+      "text": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027."
+    },
+    {
+      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 00:57:41 +0000",
+      "source": "Cointelegraph",
+      "text": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022."
+    },
+    {
+      "title": "Bitcoin treasury firms split on strategy amid market downturn",
+      "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 07 Dec 2026 22:18:21 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin treasury firms split on strategy amid market downturn Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target."
+    },
+    {
+      "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+      "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 07 Dec 2026 22:05:31 +0000",
+      "source": "Cointelegraph",
+      "text": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits."
+    },
+    {
+      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+      "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 07 Dec 2026 21:21:48 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin regains ground as investors weigh quantum risks, Fed decision Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year."
+    },
+    {
+      "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+      "link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 07 Dec 2026 20:21:25 +0000",
+      "source": "Cointelegraph",
+      "text": "Kalshi asks Supreme Court to hold off on sports betting case The prediction market operator argues that new CFTC rules could resolve a split among US courts over whether states can regulate sports event contracts."
+    },
+    {
+      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+      "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 07 Dec 2026 19:56:18 +0000",
+      "source": "Cointelegraph",
+      "text": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network."
+    },
+    {
+      "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+      "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 07 Dec 2026 18:29:37 +0000",
+      "source": "Cointelegraph",
+      "text": "CZ urges clear quantum security deadlines, warns of short-term disruption Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare."
+    },
+    {
+      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+      "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 07 Dec 2026 17:17:35 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks."
+    },
+    {
+      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+      "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 07 Dec 2026 16:52:29 +0000",
+      "source": "Cointelegraph",
+      "text": "NYSE parent ICE to allow USDC as collateral for crypto futures The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends."
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -392,76 +475,6 @@
       "published": "Mon, 07 Dec 2026 00:57:00 +0000",
       "source": "Cointelegraph",
       "text": "NSA mulls restrictions on AI-powered cryptography research: Reuters Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency."
-    },
-    {
-      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 06 Dec 2026 23:49:31 +0000",
-      "source": "Cointelegraph",
-      "text": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning."
-    },
-    {
-      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 06 Dec 2026 23:18:18 +0000",
-      "source": "Cointelegraph",
-      "text": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA."
-    },
-    {
-      "title": "Payward wins conditional OCC approval for US national trust bank",
-      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 06 Dec 2026 14:08:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Payward wins conditional OCC approval for US national trust bank The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight."
-    },
-    {
-      "title": "France’s DeFi liability proposal could leave platforms paying",
-      "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 06 Dec 2026 14:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "France’s DeFi liability proposal could leave platforms paying France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access."
-    },
-    {
-      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-      "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 06 Dec 2026 10:40:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters Regulations went into effect last December to address concerns about children’s health."
-    },
-    {
-      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 06 Dec 2026 07:40:00 +0000",
-      "source": "Cointelegraph",
-      "text": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
-    },
-    {
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 05 Dec 2026 14:23:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Binance announces post-quantum upgrade for blockchain security The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
-    },
-    {
-      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 05 Dec 2026 10:23:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said."
-    },
-    {
-      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-      "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 05 Dec 2026 07:46:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later."
-    },
-    {
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 22:46:06 +0000",
-      "source": "Cointelegraph",
-      "text": "Why Metaplanet might sell Bitcoin to buy back its stock Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share."
     }
   ],
   "paper": {
@@ -627,41 +640,11 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "BNBUSDT",
-        "side": "BUY",
-        "entry": 461.23,
-        "stopLoss": 454.31155,
-        "takeProfit": 475.0669,
-        "entryTime": "2026-12-06T17:29:32.351111+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "BTCUSDT",
         "side": "BUY",
         "entry": 47416.13,
         "stopLoss": 46704.88805,
         "takeProfit": 48838.6139,
-        "entryTime": "2026-12-07T04:31:41.362896+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "SOLUSDT",
-        "side": "BUY",
-        "entry": 61.61,
-        "stopLoss": 60.68585,
-        "takeProfit": 63.4583,
-        "entryTime": "2026-12-07T04:31:41.362896+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "ZECUSDT",
-        "side": "SELL",
-        "entry": 796.43,
-        "stopLoss": 808.37645,
-        "takeProfit": 772.5371,
         "entryTime": "2026-12-07T04:31:41.362896+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
@@ -4746,6 +4729,45 @@
         "exitPrice": 3.7e-06,
         "exitTime": "2026-12-07T16:03:43.795496+00:00",
         "pnlPercent": -4.816
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "BUY",
+        "entry": 461.23,
+        "stopLoss": 454.31155,
+        "takeProfit": 475.0669,
+        "entryTime": "2026-12-06T17:29:32.351111+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 449.09,
+        "exitTime": "2026-12-08T04:57:03.086559+00:00",
+        "pnlPercent": -2.632
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "BUY",
+        "entry": 61.61,
+        "stopLoss": 60.68585,
+        "takeProfit": 63.4583,
+        "entryTime": "2026-12-07T04:31:41.362896+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 59.61,
+        "exitTime": "2026-12-08T04:57:03.086559+00:00",
+        "pnlPercent": -3.246
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "SELL",
+        "entry": 796.43,
+        "stopLoss": 808.37645,
+        "takeProfit": 772.5371,
+        "entryTime": "2026-12-07T04:31:41.362896+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 769.58,
+        "exitTime": "2026-12-08T04:57:03.086559+00:00",
+        "pnlPercent": 3.371
       }
     ]
   },
