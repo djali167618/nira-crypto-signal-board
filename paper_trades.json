@@ -141,26 +141,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "XRPUSDT",
-      "side": "BUY",
-      "entry": 0.7796,
-      "stopLoss": 0.767906,
-      "takeProfit": 0.802988,
-      "entryTime": "2026-12-07T04:31:41.362896+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "BNBUSDT",
-      "side": "SELL",
-      "entry": 438.91,
-      "stopLoss": 445.49365,
-      "takeProfit": 425.7427,
-      "entryTime": "2026-12-08T16:12:40.425800+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "NEARUSDT",
       "side": "SELL",
       "entry": 2.947,
@@ -171,42 +151,32 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "NVDABUSDT",
-      "side": "SELL",
-      "entry": 129.71,
-      "stopLoss": 131.65565,
-      "takeProfit": 125.8187,
-      "entryTime": "2026-12-08T16:12:40.425800+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "side": "SELL",
-      "entry": 1433.41,
-      "stopLoss": 1454.91115,
-      "takeProfit": 1390.4077,
-      "entryTime": "2026-12-09T01:51:09.110110+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "SOLUSDT",
-      "side": "SELL",
-      "entry": 60.02,
-      "stopLoss": 60.9203,
-      "takeProfit": 58.2194,
-      "entryTime": "2026-12-09T01:51:09.110110+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "STRKUSDT",
       "side": "SELL",
       "entry": 0.04702,
       "stopLoss": 0.0477253,
       "takeProfit": 0.0456094,
       "entryTime": "2026-12-09T01:51:09.110110+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "BUY",
+      "entry": 793.84,
+      "stopLoss": 781.9324,
+      "takeProfit": 817.6552,
+      "entryTime": "2026-12-09T13:45:23.042031+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "BUY",
+      "entry": 0.8101,
+      "stopLoss": 0.7979485,
+      "takeProfit": 0.834403,
+      "entryTime": "2026-12-09T13:45:23.042031+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -4384,6 +4354,71 @@
       "exitPrice": 60.02,
       "exitTime": "2026-12-09T01:51:09.110110+00:00",
       "pnlPercent": -2.005
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "BUY",
+      "entry": 0.7796,
+      "stopLoss": 0.767906,
+      "takeProfit": 0.802988,
+      "entryTime": "2026-12-07T04:31:41.362896+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.8101,
+      "exitTime": "2026-12-09T13:45:23.042031+00:00",
+      "pnlPercent": 3.912
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "SELL",
+      "entry": 438.91,
+      "stopLoss": 445.49365,
+      "takeProfit": 425.7427,
+      "entryTime": "2026-12-08T16:12:40.425800+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 457.57,
+      "exitTime": "2026-12-09T13:45:23.042031+00:00",
+      "pnlPercent": -4.251
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "side": "SELL",
+      "entry": 129.71,
+      "stopLoss": 131.65565,
+      "takeProfit": 125.8187,
+      "entryTime": "2026-12-08T16:12:40.425800+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 132.36,
+      "exitTime": "2026-12-09T13:45:23.042031+00:00",
+      "pnlPercent": -2.043
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "entry": 1433.41,
+      "stopLoss": 1454.91115,
+      "takeProfit": 1390.4077,
+      "entryTime": "2026-12-09T01:51:09.110110+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 1477.16,
+      "exitTime": "2026-12-09T13:45:23.042031+00:00",
+      "pnlPercent": -3.052
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry": 60.02,
+      "stopLoss": 60.9203,
+      "takeProfit": 58.2194,
+      "entryTime": "2026-12-09T01:51:09.110110+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 62.36,
+      "exitTime": "2026-12-09T13:45:23.042031+00:00",
+      "pnlPercent": -3.899
     }
   ]
 }
