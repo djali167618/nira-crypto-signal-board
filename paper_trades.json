@@ -51,16 +51,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "ENAUSDT",
-      "side": "BUY",
-      "entry": 0.2124,
-      "stopLoss": 0.209214,
-      "takeProfit": 0.218772,
-      "entryTime": "2026-10-27T16:02:10.593913+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "TRXUSDT",
       "side": "BUY",
       "entry": 0.3095,
@@ -161,26 +151,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "BTCUSDT",
-      "side": "SELL",
-      "entry": 46433.12,
-      "stopLoss": 47129.6168,
-      "takeProfit": 45040.1264,
-      "entryTime": "2026-12-08T16:12:40.425800+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "SOLUSDT",
-      "side": "SELL",
-      "entry": 58.84,
-      "stopLoss": 59.7226,
-      "takeProfit": 57.0748,
-      "entryTime": "2026-12-08T16:12:40.425800+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "BNBUSDT",
       "side": "SELL",
       "entry": 438.91,
@@ -207,6 +177,36 @@
       "stopLoss": 131.65565,
       "takeProfit": 125.8187,
       "entryTime": "2026-12-08T16:12:40.425800+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "entry": 1433.41,
+      "stopLoss": 1454.91115,
+      "takeProfit": 1390.4077,
+      "entryTime": "2026-12-09T01:51:09.110110+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry": 60.02,
+      "stopLoss": 60.9203,
+      "takeProfit": 58.2194,
+      "entryTime": "2026-12-09T01:51:09.110110+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "STRKUSDT",
+      "side": "SELL",
+      "entry": 0.04702,
+      "stopLoss": 0.0477253,
+      "takeProfit": 0.0456094,
+      "entryTime": "2026-12-09T01:51:09.110110+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -4345,6 +4345,45 @@
       "exitPrice": 46433.12,
       "exitTime": "2026-12-08T16:12:40.425800+00:00",
       "pnlPercent": -2.073
+    },
+    {
+      "symbol": "ENAUSDT",
+      "side": "BUY",
+      "entry": 0.2124,
+      "stopLoss": 0.209214,
+      "takeProfit": 0.218772,
+      "entryTime": "2026-10-27T16:02:10.593913+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.1086,
+      "exitTime": "2026-12-09T01:51:09.110110+00:00",
+      "pnlPercent": -48.87
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "entry": 46433.12,
+      "stopLoss": 47129.6168,
+      "takeProfit": 45040.1264,
+      "entryTime": "2026-12-08T16:12:40.425800+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 47682.11,
+      "exitTime": "2026-12-09T01:51:09.110110+00:00",
+      "pnlPercent": -2.69
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry": 58.84,
+      "stopLoss": 59.7226,
+      "takeProfit": 57.0748,
+      "entryTime": "2026-12-08T16:12:40.425800+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 60.02,
+      "exitTime": "2026-12-09T01:51:09.110110+00:00",
+      "pnlPercent": -2.005
     }
   ]
 }
