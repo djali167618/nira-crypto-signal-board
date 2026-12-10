@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10 04:39:45 UTC",
+  "generatedAt": "2026-12-10 20:12:24 UTC",
   "interval": "15m candles",
-  "marketSentiment": -54,
-  "overallNewsScore": 14,
+  "marketSentiment": -55,
+  "overallNewsScore": 9,
   "fearGreed": {
     "value": 5,
     "label": "Extreme Fear",
@@ -12,27 +12,48 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 48971.18,
-      "change24h": 3.17,
-      "volume24h": 2159871598.6177735,
+      "price": 47546.32,
+      "change24h": -4.818,
+      "volume24h": 1646460731.550366,
       "technical": {
-        "rsi": 31.5,
-        "ema9": 48999.67268662202,
-        "ema21": 49301.71232449086,
-        "macdBull": false,
+        "rsi": 41.8,
+        "ema9": 47503.123542674446,
+        "ema21": 47620.84347310219,
+        "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 1.36,
-        "score": 11
+        "volumeRatio": 1.24,
+        "score": 35
       },
-      "newsScore": 0,
+      "newsScore": 20,
       "newsCount": 5,
       "news": [
         {
+          "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+          "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Thu, 10 Dec 2026 19:01:26 +0000",
+          "source": "Cointelegraph",
+          "text": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable."
+        },
+        {
+          "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+          "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Thu, 10 Dec 2026 16:45:07 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets."
+        },
+        {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 09 Dec 2026 22:26:52 +0000",
+          "published": "Thu, 10 Dec 2026 13:30:36 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
+          "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+          "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Thu, 10 Dec 2026 11:34:16 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400."
         },
         {
           "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
@@ -40,52 +61,38 @@
           "published": "Wed, 09 Dec 2026 22:23:37 +0000",
           "source": "Cointelegraph",
           "text": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses."
-        },
-        {
-          "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-          "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 09 Dec 2026 16:27:50 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin reclaims $50K as markets await Fed rate decision Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price."
-        },
-        {
-          "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-          "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 09 Dec 2026 14:16:46 +0000",
-          "source": "Cointelegraph",
-          "text": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware."
-        },
-        {
-          "title": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-          "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 09 Dec 2026 13:30:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time? ‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging."
         }
       ],
-      "marketSentiment": -54,
-      "combinedScore": 25,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -54."
+      "marketSentiment": -55,
+      "combinedScore": 40,
+      "signal": "WAIT",
+      "reason": "Technical 35/100; News +20; Market sentiment -55."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1483.63,
-      "change24h": 4.377,
-      "volume24h": 808458931.292126,
+      "price": 1473.13,
+      "change24h": -1.326,
+      "volume24h": 516334409.332697,
       "technical": {
-        "rsi": 40.3,
-        "ema9": 1482.8176938819931,
-        "ema21": 1487.4693021535793,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 2.01,
-        "score": 6
+        "rsi": 54.3,
+        "ema9": 1469.1972435621483,
+        "ema21": 1468.825447225477,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.98,
+        "score": 82
       },
-      "newsScore": 17,
-      "newsCount": 5,
+      "newsScore": 33,
+      "newsCount": 3,
       "news": [
+        {
+          "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+          "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Thu, 10 Dec 2026 13:20:33 +0000",
+          "source": "Cointelegraph",
+          "text": "Ethereum Foundation sets first Kernel funding review for Q2 2027 The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first."
+        },
         {
           "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
           "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -94,271 +101,311 @@
           "text": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria."
         },
         {
-          "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
-          "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 09 Dec 2026 08:56:39 +0000",
-          "source": "Cointelegraph",
-          "text": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats."
-        },
-        {
-          "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
-          "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 09 Dec 2026 05:44:07 +0000",
-          "source": "Cointelegraph",
-          "text": "Ethereum’s post-quantum testnet hums along 18 hours after launch Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization."
-        },
-        {
-          "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
-          "link": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
-          "published": "Wed, 09 Dec 2026 18:35:33 +0000",
+          "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
+          "link": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
+          "published": "Thu, 10 Dec 2026 19:55:57 +0000",
           "source": "CoinDesk",
-          "text": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect Ethereum researchers target wallet upgrades in 2027, while Bitcoin’s timetable remains uncertain. Industry insiders explain what holders and exchanges could face next year."
-        },
-        {
-          "title": "Crypto Long & Short: Crypto had a head start on last week’s security scare",
-          "link": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
-          "published": "Wed, 09 Dec 2026 16:34:25 +0000",
-          "source": "CoinDesk",
-          "text": "Crypto Long & Short: Crypto had a head start on last week’s security scare Reports that AI models had found a weakness in the cryptography securing Bitcoin and Ethereum helped send bitcoin from nearly $60,000 to just over $40,000 in five days. David Lawant of Anchorage Digital argues the coverage missed the industry’s head start on quantum-resistant signatures and how fast developers moved to deploy them."
+          "text": "Crypto has more blockchains than it can pay for. 2027 might close more of them Three networks took more than 90% of the transaction fees in a sample of 18 Ethereum layer 2s. As more operators wind down, users face deadlines to get their money out."
         }
       ],
-      "marketSentiment": -54,
-      "combinedScore": 25,
-      "signal": "SELL",
-      "reason": "Technical 6/100; News +17; Market sentiment -54."
+      "marketSentiment": -55,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 82/100; News +33; Market sentiment -55."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 61.11,
-      "change24h": 2.637,
-      "volume24h": 299640762.54375,
+      "price": 59.33,
+      "change24h": -3.779,
+      "volume24h": 217995677.1685,
       "technical": {
-        "rsi": 42.7,
-        "ema9": 60.989728916022266,
-        "ema21": 61.201106895768106,
+        "rsi": 45.9,
+        "ema9": 59.24944336785255,
+        "ema21": 59.36491481465016,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 3.08,
-        "score": 40
+        "volumeRatio": 0.91,
+        "score": 47
       },
       "newsScore": 0,
-      "newsCount": 2,
-      "news": [
-        {
-          "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
-          "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 09 Dec 2026 03:20:41 +0000",
-          "source": "Cointelegraph",
-          "text": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million."
-        },
-        {
-          "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
-          "link": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
-          "published": "Wed, 09 Dec 2026 17:23:14 +0000",
-          "source": "CoinDesk",
-          "text": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board The network is planning security upgrades in 2027 as blockchain developers race to protect digital assets from emerging threats."
-        }
-      ],
-      "marketSentiment": -54,
-      "combinedScore": 40,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -55,
+      "combinedScore": 43,
       "signal": "WAIT",
-      "reason": "Technical 40/100; News +0; Market sentiment -54."
-    },
-    {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 798.83,
-      "change24h": 6.362,
-      "volume24h": 135610542.14459,
-      "technical": {
-        "rsi": 62.9,
-        "ema9": 798.3718130798588,
-        "ema21": 789.704306136346,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.82,
-        "score": 89
-      },
-      "newsScore": 100,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor",
-          "link": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor",
-          "published": "Wed, 09 Dec 2026 04:42:33 +0000",
-          "source": "CoinDesk",
-          "text": "Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor Zcash developers have launched a test network running their new quantum-resistant signatures just days after publishing the design. Holders representing about 1.63 million ZEC voted on the upgrade, with 99.95% of participating coins backing faster adoption."
-        }
-      ],
-      "marketSentiment": -54,
-      "combinedScore": 79,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +100; Market sentiment -54."
-    },
-    {
-      "symbol": "XRPUSDT",
-      "coin": "XRP",
-      "price": 0.8145,
-      "change24h": 3.35,
-      "volume24h": 130879336.29891,
-      "technical": {
-        "rsi": 54.4,
-        "ema9": 0.8096876901881637,
-        "ema21": 0.8094998870262672,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.7,
-        "score": 82
-      },
-      "newsScore": 100,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "XRP Ledger catches a flaw that could have charged borrowers twice before lending launch",
-          "link": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
-          "published": "Wed, 09 Dec 2026 08:07:41 +0000",
-          "source": "CoinDesk",
-          "text": "XRP Ledger catches a flaw that could have charged borrowers twice before lending launch Developers found that borrowers catching up on missed payments could be charged interest repeatedly for the same overdue days. A proposed correction is among several changes being made before the XRP Ledger's lending system can launch."
-        }
-      ],
-      "marketSentiment": -54,
-      "combinedScore": 76,
-      "signal": "BUY",
-      "reason": "Technical 82/100; News +100; Market sentiment -54."
+      "reason": "Technical 47/100; News +0; Market sentiment -55."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99941,
-      "change24h": -0.028,
-      "volume24h": 107300498.59061,
+      "price": 0.99946,
+      "change24h": 0.017,
+      "volume24h": 125140289.99777,
       "technical": {
-        "rsi": 60.1,
-        "ema9": 0.9993166158856902,
-        "ema21": 0.9992869465201534,
-        "macdBull": true,
+        "rsi": 53.6,
+        "ema9": 0.999521407313291,
+        "ema21": 0.9994818727320599,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 1.11,
-        "score": 89
+        "volumeRatio": 0.27,
+        "score": 53
+      },
+      "newsScore": 100,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+          "link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Thu, 10 Dec 2026 12:49:50 +0000",
+          "source": "Cointelegraph",
+          "text": "Dolomite’s USD1 pool has less than a cent available for withdrawals World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery."
+        }
+      ],
+      "marketSentiment": -55,
+      "combinedScore": 61,
+      "signal": "WAIT",
+      "reason": "Technical 53/100; News +100; Market sentiment -55."
+    },
+    {
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 770.54,
+      "change24h": 3.331,
+      "volume24h": 120754964.89605,
+      "technical": {
+        "rsi": 55.5,
+        "ema9": 763.7272473299365,
+        "ema21": 765.6731941998484,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.85,
+        "score": 59
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -54,
-      "combinedScore": 64,
+      "marketSentiment": -55,
+      "combinedScore": 49,
       "signal": "WAIT",
-      "reason": "Technical 89/100; News +0; Market sentiment -54."
+      "reason": "Technical 59/100; News +0; Market sentiment -55."
     },
     {
       "symbol": "NVDABUSDT",
       "coin": "NVDAB",
-      "price": 133.43,
-      "change24h": 3.563,
-      "volume24h": 101009547.88931,
+      "price": 126.27,
+      "change24h": -3.984,
+      "volume24h": 104682329.65728,
       "technical": {
-        "rsi": 50.5,
-        "ema9": 132.79897409615646,
-        "ema21": 133.06533826739408,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.24,
-        "score": 23
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -54,
-      "combinedScore": 31,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -54."
-    },
-    {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 451.28,
-      "change24h": 1.445,
-      "volume24h": 98614965.20553,
-      "technical": {
-        "rsi": 42.1,
-        "ema9": 451.18624494905924,
-        "ema21": 452.07641272683856,
+        "rsi": 31.8,
+        "ema9": 126.4784984875127,
+        "ema21": 127.51466773566696,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 1.08,
+        "volumeRatio": 0.22,
         "score": 35
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -54,
+      "marketSentiment": -55,
       "combinedScore": 37,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -54."
+      "reason": "Technical 35/100; News +0; Market sentiment -55."
     },
     {
-      "symbol": "NEARUSDT",
-      "coin": "NEAR",
-      "price": 2.792,
-      "change24h": -1.447,
-      "volume24h": 97454219.6343,
+      "symbol": "XRPUSDT",
+      "coin": "XRP",
+      "price": 0.7955,
+      "change24h": -1.425,
+      "volume24h": 93182977.90321,
       "technical": {
-        "rsi": 54.2,
-        "ema9": 2.7865409771828222,
-        "ema21": 2.784072715886287,
+        "rsi": 42.9,
+        "ema9": 0.7966344706929611,
+        "ema21": 0.7979483407657404,
         "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.63,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 2,
-      "news": [
-        {
-          "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-          "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 08 Dec 2026 17:01:59 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned."
-        },
-        {
-          "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
-          "link": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
-          "published": "Wed, 09 Dec 2026 11:54:09 +0000",
-          "source": "CoinDesk",
-          "text": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook Bitcoin is holding near $48,400 following its steepest weekly decline since June 2022 amid quantum encryption concerns."
-        }
-      ],
-      "marketSentiment": -54,
-      "combinedScore": 58,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -54."
-    },
-    {
-      "symbol": "RLUSDUSDT",
-      "coin": "RLUSD",
-      "price": 1.0006,
-      "change24h": -0.01,
-      "volume24h": 76714631.8895,
-      "technical": {
-        "rsi": 64.1,
-        "ema9": 1.0004995217315218,
-        "ema21": 1.0004081242419267,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.98,
-        "score": 89
+        "emaBull": false,
+        "volumeRatio": 0.7,
+        "score": 35
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -54,
-      "combinedScore": 64,
+      "marketSentiment": -55,
+      "combinedScore": 37,
       "signal": "WAIT",
-      "reason": "Technical 89/100; News +0; Market sentiment -54."
+      "reason": "Technical 35/100; News +0; Market sentiment -55."
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "coin": "SOXLB",
+      "price": 31.94,
+      "change24h": -6.581,
+      "volume24h": 69569034.22544,
+      "technical": {
+        "rsi": 37.4,
+        "ema9": 31.96671091414199,
+        "ema21": 32.59735574254474,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.2,
+        "score": 11
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -55,
+      "combinedScore": 25,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -55."
+    },
+    {
+      "symbol": "NEARUSDT",
+      "coin": "NEAR",
+      "price": 2.693,
+      "change24h": -2.604,
+      "volume24h": 58625085.441,
+      "technical": {
+        "rsi": 42.6,
+        "ema9": 2.6947829972466817,
+        "ema21": 2.7039217016605814,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.38,
+        "score": 35
+      },
+      "newsScore": 100,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+          "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Thu, 10 Dec 2026 11:34:16 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400."
+        }
+      ],
+      "marketSentiment": -55,
+      "combinedScore": 52,
+      "signal": "WAIT",
+      "reason": "Technical 35/100; News +100; Market sentiment -55."
+    },
+    {
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 444.53,
+      "change24h": -2.12,
+      "volume24h": 54721997.70032,
+      "technical": {
+        "rsi": 44.0,
+        "ema9": 443.94104044817146,
+        "ema21": 444.6119788990476,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.83,
+        "score": 35
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -55,
+      "combinedScore": 37,
+      "signal": "WAIT",
+      "reason": "Technical 35/100; News +0; Market sentiment -55."
     }
   ],
   "news": [
+    {
+      "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+      "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 19:01:26 +0000",
+      "source": "Cointelegraph",
+      "text": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable."
+    },
+    {
+      "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+      "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 17:56:41 +0000",
+      "source": "Cointelegraph",
+      "text": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights."
+    },
+    {
+      "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
+      "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 17:30:39 +0000",
+      "source": "Cointelegraph",
+      "text": "US inflation holds at 3.7%, offers little relief for battered crypto markets US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets."
+    },
+    {
+      "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+      "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 16:45:07 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets."
+    },
+    {
+      "title": "Aptos Labs names new CTO to lead post-quantum push",
+      "link": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 16:30:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Aptos Labs names new CTO to lead post-quantum push The chief technology officer role had been vacant for nearly two years since Avery Ching took over as CEO in December 2024."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 13:30:36 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 13:20:33 +0000",
+      "source": "Cointelegraph",
+      "text": "Ethereum Foundation sets first Kernel funding review for Q2 2027 The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first."
+    },
+    {
+      "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+      "link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 12:49:50 +0000",
+      "source": "Cointelegraph",
+      "text": "Dolomite’s USD1 pool has less than a cent available for withdrawals World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery."
+    },
+    {
+      "title": "US bill targets anonymous access to foreign AI hacking tools",
+      "link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 12:06:40 +0000",
+      "source": "Cointelegraph",
+      "text": "US bill targets anonymous access to foreign AI hacking tools The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries."
+    },
+    {
+      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+      "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 11:34:16 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400."
+    },
+    {
+      "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
+      "link": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 11:11:15 +0000",
+      "source": "Cointelegraph",
+      "text": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts Bitwise and CoinShares analysts say longer US stock trading hours cannot match crypto’s settlement speeds, weekend access and onchain liquidity."
+    },
+    {
+      "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
+      "link": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 10:26:36 +0000",
+      "source": "Cointelegraph",
+      "text": "DeepSeek eyes $250B IPO valuation with February filing target: Report DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices."
+    },
+    {
+      "title": "EU Council and Parliament reach agreement on digital euro rules",
+      "link": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 09:54:53 +0000",
+      "source": "Cointelegraph",
+      "text": "EU Council and Parliament reach agreement on digital euro rules EU lawmakers agreed on how digital euro holding limits and payment processing fees will be determined, with formal legislative approval still pending."
+    },
     {
       "title": "Hong Kong passes crypto tax break, courting funds and family offices",
       "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -379,13 +426,6 @@
       "published": "Wed, 09 Dec 2026 23:10:25 +0000",
       "source": "Cointelegraph",
       "text": "Broadridge pilots stock tokenization for employee shareholders The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 22:26:52 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
@@ -414,90 +454,6 @@
       "published": "Wed, 09 Dec 2026 19:05:45 +0000",
       "source": "Cointelegraph",
       "text": "Fed raises rates by 25 basis points, projects further hikes in 2027 The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027."
-    },
-    {
-      "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
-      "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 18:50:41 +0000",
-      "source": "Cointelegraph",
-      "text": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues."
-    },
-    {
-      "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
-      "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 18:21:30 +0000",
-      "source": "Cointelegraph",
-      "text": "Prediction markets, digital dollar face new curbs in Senate defense bill The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines."
-    },
-    {
-      "title": "Wall Street already has the customers crypto wants",
-      "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 17:21:03 +0000",
-      "source": "Cointelegraph",
-      "text": "Wall Street already has the customers crypto wants A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets."
-    },
-    {
-      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-      "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 16:27:50 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin reclaims $50K as markets await Fed rate decision Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price."
-    },
-    {
-      "title": "Polymarket says secured funds and pledges top fundraising target",
-      "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 14:41:15 +0000",
-      "source": "Cointelegraph",
-      "text": "Polymarket says secured funds and pledges top fundraising target The Financial Times reported earlier that investor concerns about competition from Kalshi and political backlash have delayed Polymarket’s proposed $1 billion round."
-    },
-    {
-      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 14:16:46 +0000",
-      "source": "Cointelegraph",
-      "text": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware."
-    },
-    {
-      "title": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-      "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 13:30:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time? ‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging."
-    },
-    {
-      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 13:30:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria."
-    },
-    {
-      "title": "AI anxiety and housing costs push young US adults toward speculation",
-      "link": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 12:59:48 +0000",
-      "source": "Cointelegraph",
-      "text": "AI anxiety and housing costs push young US adults toward speculation Rising barriers to homeownership and AI-driven job uncertainty may be making speculative bets more appealing to young Americans."
-    },
-    {
-      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-      "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 11:05:16 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin’s realized price fell for a month before crash to $40.8K Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years."
-    },
-    {
-      "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-      "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 10:51:03 +0000",
-      "source": "Cointelegraph",
-      "text": "Hyperliquid weekly fees hit record $39M as HYPE price falls Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days."
-    },
-    {
-      "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
-      "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 10:01:29 +0000",
-      "source": "Cointelegraph",
-      "text": "Cboe taps Ondo to explore US trading venue for tokenized stocks Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas."
     }
   ],
   "paper": {
@@ -623,16 +579,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "SOXLBUSDT",
-        "side": "SELL",
-        "entry": 41.15,
-        "stopLoss": 41.76725,
-        "takeProfit": 39.9155,
-        "entryTime": "2026-12-03T00:34:41.120274+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "HYPEUSDT",
         "side": "SELL",
         "entry": 58.62,
@@ -649,26 +595,6 @@
         "stopLoss": 0.0477253,
         "takeProfit": 0.0456094,
         "entryTime": "2026-12-09T01:51:09.110110+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "ZECUSDT",
-        "side": "BUY",
-        "entry": 793.84,
-        "stopLoss": 781.9324,
-        "takeProfit": 817.6552,
-        "entryTime": "2026-12-09T13:45:23.042031+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "XRPUSDT",
-        "side": "BUY",
-        "entry": 0.8101,
-        "stopLoss": 0.7979485,
-        "takeProfit": 0.834403,
-        "entryTime": "2026-12-09T13:45:23.042031+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       },
@@ -693,12 +619,12 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "NVDABUSDT",
+        "symbol": "SOXLBUSDT",
         "side": "SELL",
-        "entry": 133.43,
-        "stopLoss": 135.43145,
-        "takeProfit": 129.4271,
-        "entryTime": "2026-12-10T04:39:45.714096+00:00",
+        "entry": 31.94,
+        "stopLoss": 32.4191,
+        "takeProfit": 30.9818,
+        "entryTime": "2026-12-10T20:12:24.078549+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -4954,6 +4880,58 @@
         "exitPrice": 2.792,
         "exitTime": "2026-12-10T04:39:45.714096+00:00",
         "pnlPercent": 5.26
+      },
+      {
+        "symbol": "SOXLBUSDT",
+        "side": "SELL",
+        "entry": 41.15,
+        "stopLoss": 41.76725,
+        "takeProfit": 39.9155,
+        "entryTime": "2026-12-03T00:34:41.120274+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 31.94,
+        "exitTime": "2026-12-10T20:12:24.078549+00:00",
+        "pnlPercent": 22.382
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "BUY",
+        "entry": 793.84,
+        "stopLoss": 781.9324,
+        "takeProfit": 817.6552,
+        "entryTime": "2026-12-09T13:45:23.042031+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 770.54,
+        "exitTime": "2026-12-10T20:12:24.078549+00:00",
+        "pnlPercent": -2.935
+      },
+      {
+        "symbol": "XRPUSDT",
+        "side": "BUY",
+        "entry": 0.8101,
+        "stopLoss": 0.7979485,
+        "takeProfit": 0.834403,
+        "entryTime": "2026-12-09T13:45:23.042031+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 0.7955,
+        "exitTime": "2026-12-10T20:12:24.078549+00:00",
+        "pnlPercent": -1.802
+      },
+      {
+        "symbol": "NVDABUSDT",
+        "side": "SELL",
+        "entry": 133.43,
+        "stopLoss": 135.43145,
+        "takeProfit": 129.4271,
+        "entryTime": "2026-12-10T04:39:45.714096+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 126.27,
+        "exitTime": "2026-12-10T20:12:24.078549+00:00",
+        "pnlPercent": 5.366
       }
     ]
   },
