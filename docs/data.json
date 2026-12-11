@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10 20:12:24 UTC",
+  "generatedAt": "2026-12-11 10:14:42 UTC",
   "interval": "15m candles",
-  "marketSentiment": -55,
-  "overallNewsScore": 9,
+  "marketSentiment": -47,
+  "overallNewsScore": 33,
   "fearGreed": {
     "value": 5,
     "label": "Extreme Fear",
@@ -12,80 +12,94 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 47546.32,
-      "change24h": -4.818,
-      "volume24h": 1646460731.550366,
+      "price": 46946.6,
+      "change24h": -1.814,
+      "volume24h": 1343949867.6780474,
       "technical": {
-        "rsi": 41.8,
-        "ema9": 47503.123542674446,
-        "ema21": 47620.84347310219,
+        "rsi": 54.5,
+        "ema9": 46649.80666047781,
+        "ema21": 46684.89596853984,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 1.24,
-        "score": 35
+        "volumeRatio": 0.85,
+        "score": 47
       },
-      "newsScore": 20,
+      "newsScore": 50,
       "newsCount": 5,
       "news": [
         {
-          "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-          "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 10 Dec 2026 19:01:26 +0000",
+          "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+          "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 11 Dec 2026 07:58:36 +0000",
           "source": "Cointelegraph",
-          "text": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable."
-        },
-        {
-          "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-          "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 10 Dec 2026 16:45:07 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets."
+          "text": "Bitcoin extends losses as AI financing fears hit Asian stocks Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects."
         },
         {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 10 Dec 2026 13:30:36 +0000",
+          "published": "Fri, 11 Dec 2026 06:00:00 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
         },
         {
-          "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-          "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 10 Dec 2026 11:34:16 +0000",
+          "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+          "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 11 Dec 2026 00:55:47 +0000",
           "source": "Cointelegraph",
-          "text": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400."
+          "text": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether."
         },
         {
-          "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
-          "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 09 Dec 2026 22:23:37 +0000",
+          "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
+          "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 11 Dec 2026 00:11:47 +0000",
           "source": "Cointelegraph",
-          "text": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses."
+          "text": "Ledger users urged to update devices over Bitcoin Taproot flaw Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied."
+        },
+        {
+          "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+          "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Thu, 10 Dec 2026 21:29:16 +0000",
+          "source": "Cointelegraph",
+          "text": "Coinbase sets January deadline for Bitcoin quantum security upgrades Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI."
         }
       ],
-      "marketSentiment": -55,
-      "combinedScore": 40,
+      "marketSentiment": -47,
+      "combinedScore": 51,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +20; Market sentiment -55."
+      "reason": "Technical 47/100; News +50; Market sentiment -47."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1473.13,
-      "change24h": -1.326,
-      "volume24h": 516334409.332697,
+      "price": 1459.35,
+      "change24h": -0.192,
+      "volume24h": 425136310.392974,
       "technical": {
-        "rsi": 54.3,
-        "ema9": 1469.1972435621483,
-        "ema21": 1468.825447225477,
+        "rsi": 56.9,
+        "ema9": 1445.5297791292535,
+        "ema21": 1446.1272667634407,
         "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.98,
-        "score": 82
+        "emaBull": false,
+        "volumeRatio": 1.39,
+        "score": 59
       },
-      "newsScore": 33,
-      "newsCount": 3,
+      "newsScore": 60,
+      "newsCount": 5,
       "news": [
+        {
+          "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+          "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 11 Dec 2026 00:55:47 +0000",
+          "source": "Cointelegraph",
+          "text": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether."
+        },
+        {
+          "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+          "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Thu, 10 Dec 2026 20:52:35 +0000",
+          "source": "Cointelegraph",
+          "text": "Ethereum weighs greater power for large validators to counter quantum threats Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role."
+        },
         {
           "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
           "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -94,11 +108,11 @@
           "text": "Ethereum Foundation sets first Kernel funding review for Q2 2027 The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first."
         },
         {
-          "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
-          "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 09 Dec 2026 13:30:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria."
+          "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+          "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+          "published": "Fri, 11 Dec 2026 05:50:37 +0000",
+          "source": "CoinDesk",
+          "text": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed hikes. ZEC led losses among majors with a 7% drop, while ether lost about 2%."
         },
         {
           "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
@@ -108,48 +122,48 @@
           "text": "Crypto has more blockchains than it can pay for. 2027 might close more of them Three networks took more than 90% of the transaction fees in a sample of 18 Ethereum layer 2s. As more operators wind down, users face deadlines to get their money out."
         }
       ],
-      "marketSentiment": -55,
-      "combinedScore": 65,
-      "signal": "BUY",
-      "reason": "Technical 82/100; News +33; Market sentiment -55."
+      "marketSentiment": -47,
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 59/100; News +60; Market sentiment -47."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 59.33,
-      "change24h": -3.779,
-      "volume24h": 217995677.1685,
+      "price": 57.52,
+      "change24h": -3.522,
+      "volume24h": 175048587.71746,
       "technical": {
-        "rsi": 45.9,
-        "ema9": 59.24944336785255,
-        "ema21": 59.36491481465016,
+        "rsi": 47.1,
+        "ema9": 57.133911486267884,
+        "ema21": 57.34782201608562,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.91,
+        "volumeRatio": 0.96,
         "score": 47
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -55,
-      "combinedScore": 43,
+      "marketSentiment": -47,
+      "combinedScore": 44,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -55."
+      "reason": "Technical 47/100; News +0; Market sentiment -47."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99946,
-      "change24h": 0.017,
-      "volume24h": 125140289.99777,
+      "price": 0.99971,
+      "change24h": 0.02,
+      "volume24h": 117559653.99291,
       "technical": {
-        "rsi": 53.6,
-        "ema9": 0.999521407313291,
-        "ema21": 0.9994818727320599,
+        "rsi": 53.9,
+        "ema9": 0.9996005992553406,
+        "ema21": 0.9995981232603549,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.27,
-        "score": 53
+        "volumeRatio": 1.81,
+        "score": 58
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -162,159 +176,258 @@
           "text": "Dolomite’s USD1 pool has less than a cent available for withdrawals World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery."
         }
       ],
-      "marketSentiment": -55,
-      "combinedScore": 61,
+      "marketSentiment": -47,
+      "combinedScore": 64,
       "signal": "WAIT",
-      "reason": "Technical 53/100; News +100; Market sentiment -55."
+      "reason": "Technical 58/100; News +100; Market sentiment -47."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 770.54,
-      "change24h": 3.331,
-      "volume24h": 120754964.89605,
+      "price": 721.83,
+      "change24h": -7.145,
+      "volume24h": 117047023.0325,
       "technical": {
-        "rsi": 55.5,
-        "ema9": 763.7272473299365,
-        "ema21": 765.6731941998484,
+        "rsi": 39.2,
+        "ema9": 719.9261856477988,
+        "ema21": 726.0304284745273,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.85,
-        "score": 59
+        "volumeRatio": 1.14,
+        "score": 35
       },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -55,
-      "combinedScore": 49,
+      "newsScore": 50,
+      "newsCount": 2,
+      "news": [
+        {
+          "title": "Zcash’s quantum-resistant payment upgrade goes live on official testnet",
+          "link": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
+          "published": "Fri, 11 Dec 2026 06:52:49 +0000",
+          "source": "CoinDesk",
+          "text": "Zcash’s quantum-resistant payment upgrade goes live on official testnet Zcash's next upgrade activated on its official test network Friday, allowing developers to prepare payments using quantum-resistant signatures. The change could eventually give holders of more than 12 million ZEC in transparent addresses a new way to protect their coins."
+        },
+        {
+          "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+          "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+          "published": "Fri, 11 Dec 2026 05:50:37 +0000",
+          "source": "CoinDesk",
+          "text": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed hikes. ZEC led losses among majors with a 7% drop, while ether lost about 2%."
+        }
+      ],
+      "marketSentiment": -47,
+      "combinedScore": 45,
       "signal": "WAIT",
-      "reason": "Technical 59/100; News +0; Market sentiment -55."
+      "reason": "Technical 35/100; News +50; Market sentiment -47."
     },
     {
       "symbol": "NVDABUSDT",
       "coin": "NVDAB",
-      "price": 126.27,
-      "change24h": -3.984,
-      "volume24h": 104682329.65728,
+      "price": 126.69,
+      "change24h": -4.673,
+      "volume24h": 80258022.03845,
       "technical": {
-        "rsi": 31.8,
-        "ema9": 126.4784984875127,
-        "ema21": 127.51466773566696,
+        "rsi": 65.4,
+        "ema9": 124.77881648123008,
+        "ema21": 124.5735816557357,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.22,
-        "score": 35
+        "emaBull": true,
+        "volumeRatio": 3.38,
+        "score": 94
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -55,
-      "combinedScore": 37,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -55."
+      "marketSentiment": -47,
+      "combinedScore": 67,
+      "signal": "BUY",
+      "reason": "Technical 94/100; News +0; Market sentiment -47."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7955,
-      "change24h": -1.425,
-      "volume24h": 93182977.90321,
+      "price": 0.7832,
+      "change24h": -1.99,
+      "volume24h": 77133622.5474,
       "technical": {
-        "rsi": 42.9,
-        "ema9": 0.7966344706929611,
-        "ema21": 0.7979483407657404,
+        "rsi": 54.1,
+        "ema9": 0.7795222587127104,
+        "ema21": 0.7800632726761367,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.7,
-        "score": 35
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -55,
-      "combinedScore": 37,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -55."
-    },
-    {
-      "symbol": "SOXLBUSDT",
-      "coin": "SOXLB",
-      "price": 31.94,
-      "change24h": -6.581,
-      "volume24h": 69569034.22544,
-      "technical": {
-        "rsi": 37.4,
-        "ema9": 31.96671091414199,
-        "ema21": 32.59735574254474,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.2,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -55,
-      "combinedScore": 25,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -55."
-    },
-    {
-      "symbol": "NEARUSDT",
-      "coin": "NEAR",
-      "price": 2.693,
-      "change24h": -2.604,
-      "volume24h": 58625085.441,
-      "technical": {
-        "rsi": 42.6,
-        "ema9": 2.6947829972466817,
-        "ema21": 2.7039217016605814,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.38,
-        "score": 35
+        "volumeRatio": 0.64,
+        "score": 47
       },
       "newsScore": 100,
       "newsCount": 1,
       "news": [
         {
-          "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-          "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 10 Dec 2026 11:34:16 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400."
+          "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
+          "link": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
+          "published": "Fri, 11 Dec 2026 05:31:40 +0000",
+          "source": "CoinDesk",
+          "text": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth The Japanese financial group paid $195 million for shares in the XRP-focused company at an average of $16.54 each. Two months after its Nasdaq listing, they trade near $7."
         }
       ],
-      "marketSentiment": -55,
-      "combinedScore": 52,
+      "marketSentiment": -47,
+      "combinedScore": 59,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +100; Market sentiment -55."
+      "reason": "Technical 47/100; News +100; Market sentiment -47."
     },
     {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 444.53,
-      "change24h": -2.12,
-      "volume24h": 54721997.70032,
+      "symbol": "SOXLBUSDT",
+      "coin": "SOXLB",
+      "price": 30.88,
+      "change24h": -8.935,
+      "volume24h": 57492330.6038,
       "technical": {
-        "rsi": 44.0,
-        "ema9": 443.94104044817146,
-        "ema21": 444.6119788990476,
+        "rsi": 62.9,
+        "ema9": 29.404721143123062,
+        "ema21": 29.345113879662726,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.83,
-        "score": 35
+        "emaBull": true,
+        "volumeRatio": 2.45,
+        "score": 94
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -55,
-      "combinedScore": 37,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -55."
+      "marketSentiment": -47,
+      "combinedScore": 67,
+      "signal": "BUY",
+      "reason": "Technical 94/100; News +0; Market sentiment -47."
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "coin": "RLUSD",
+      "price": 1.0007,
+      "change24h": 0.01,
+      "volume24h": 48915331.2285,
+      "technical": {
+        "rsi": 48.6,
+        "ema9": 1.0008138839773144,
+        "ema21": 1.0008162157094558,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.0,
+        "score": 23
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -47,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -47."
+    },
+    {
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 443.92,
+      "change24h": -0.041,
+      "volume24h": 48499293.51325,
+      "technical": {
+        "rsi": 58.5,
+        "ema9": 440.38858481911575,
+        "ema21": 440.3664280793558,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.76,
+        "score": 89
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -47,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -47."
     }
   ],
   "news": [
+    {
+      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+      "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 10:02:35 +0000",
+      "source": "Cointelegraph",
+      "text": "Blockchain.com among first crypto exchanges registered by Nigerian SEC Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission."
+    },
+    {
+      "title": "Washington state judge rules Coinbase staking is not a security",
+      "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 09:14:53 +0000",
+      "source": "Cointelegraph",
+      "text": "Washington state judge rules Coinbase staking is not a security A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering."
+    },
+    {
+      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+      "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 07:58:36 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin extends losses as AI financing fears hit Asian stocks Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 06:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+      "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 03:51:23 +0000",
+      "source": "Cointelegraph",
+      "text": "Anthropic warns it may be unable to stop AI from deploying itself Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions."
+    },
+    {
+      "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+      "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 02:43:27 +0000",
+      "source": "Cointelegraph",
+      "text": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027."
+    },
+    {
+      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+      "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 00:55:47 +0000",
+      "source": "Cointelegraph",
+      "text": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether."
+    },
+    {
+      "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
+      "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 00:11:47 +0000",
+      "source": "Cointelegraph",
+      "text": "Ledger users urged to update devices over Bitcoin Taproot flaw Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied."
+    },
+    {
+      "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+      "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 23:16:48 +0000",
+      "source": "Cointelegraph",
+      "text": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers."
+    },
+    {
+      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+      "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 21:29:16 +0000",
+      "source": "Cointelegraph",
+      "text": "Coinbase sets January deadline for Bitcoin quantum security upgrades Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI."
+    },
+    {
+      "title": "US regulators push ahead with crypto rules before Democrats take control",
+      "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 21:14:54 +0000",
+      "source": "Cointelegraph",
+      "text": "US regulators push ahead with crypto rules before Democrats take control US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027."
+    },
+    {
+      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+      "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 20:52:35 +0000",
+      "source": "Cointelegraph",
+      "text": "Ethereum weighs greater power for large validators to counter quantum threats Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role."
+    },
     {
       "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
       "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -351,13 +464,6 @@
       "text": "Aptos Labs names new CTO to lead post-quantum push The chief technology officer role had been vacant for nearly two years since Avery Ching took over as CEO in December 2024."
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 13:30:36 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
       "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
       "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Thu, 10 Dec 2026 13:20:33 +0000",
@@ -377,83 +483,6 @@
       "published": "Thu, 10 Dec 2026 12:06:40 +0000",
       "source": "Cointelegraph",
       "text": "US bill targets anonymous access to foreign AI hacking tools The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries."
-    },
-    {
-      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-      "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 11:34:16 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400."
-    },
-    {
-      "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
-      "link": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 11:11:15 +0000",
-      "source": "Cointelegraph",
-      "text": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts Bitwise and CoinShares analysts say longer US stock trading hours cannot match crypto’s settlement speeds, weekend access and onchain liquidity."
-    },
-    {
-      "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
-      "link": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 10:26:36 +0000",
-      "source": "Cointelegraph",
-      "text": "DeepSeek eyes $250B IPO valuation with February filing target: Report DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices."
-    },
-    {
-      "title": "EU Council and Parliament reach agreement on digital euro rules",
-      "link": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 09:54:53 +0000",
-      "source": "Cointelegraph",
-      "text": "EU Council and Parliament reach agreement on digital euro rules EU lawmakers agreed on how digital euro holding limits and payment processing fees will be determined, with formal legislative approval still pending."
-    },
-    {
-      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
-      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 03:03:46 +0000",
-      "source": "Cointelegraph",
-      "text": "Hong Kong passes crypto tax break, courting funds and family offices The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms."
-    },
-    {
-      "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-      "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 01:03:24 +0000",
-      "source": "Cointelegraph",
-      "text": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’ Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states."
-    },
-    {
-      "title": "Broadridge pilots stock tokenization for employee shareholders",
-      "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 23:10:25 +0000",
-      "source": "Cointelegraph",
-      "text": "Broadridge pilots stock tokenization for employee shareholders The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights."
-    },
-    {
-      "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
-      "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 22:23:37 +0000",
-      "source": "Cointelegraph",
-      "text": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses."
-    },
-    {
-      "title": "Cypherpunk moves to shore up share price with reverse stock split",
-      "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 21:19:34 +0000",
-      "source": "Cointelegraph",
-      "text": "Cypherpunk moves to shore up share price with reverse stock split The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement."
-    },
-    {
-      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
-      "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 20:54:53 +0000",
-      "source": "Cointelegraph",
-      "text": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure."
-    },
-    {
-      "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-      "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 19:05:45 +0000",
-      "source": "Cointelegraph",
-      "text": "Fed raises rates by 25 basis points, projects further hikes in 2027 The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027."
     }
   ],
   "paper": {
@@ -599,16 +628,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "BTCUSDT",
-        "side": "SELL",
-        "entry": 48971.18,
-        "stopLoss": 49705.7477,
-        "takeProfit": 47502.0446,
-        "entryTime": "2026-12-10T04:39:45.714096+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "ETHUSDT",
         "side": "SELL",
         "entry": 1483.63,
@@ -619,12 +638,32 @@
         "mode": "PAPER ONLY"
       },
       {
+        "symbol": "NVDABUSDT",
+        "side": "BUY",
+        "entry": 126.69,
+        "stopLoss": 124.78965,
+        "takeProfit": 130.4907,
+        "entryTime": "2026-12-11T10:14:42.610431+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
         "symbol": "SOXLBUSDT",
-        "side": "SELL",
-        "entry": 31.94,
-        "stopLoss": 32.4191,
-        "takeProfit": 30.9818,
-        "entryTime": "2026-12-10T20:12:24.078549+00:00",
+        "side": "BUY",
+        "entry": 30.88,
+        "stopLoss": 30.4168,
+        "takeProfit": 31.8064,
+        "entryTime": "2026-12-11T10:14:42.610431+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "BUY",
+        "entry": 443.92,
+        "stopLoss": 437.2612,
+        "takeProfit": 457.2376,
+        "entryTime": "2026-12-11T10:14:42.610431+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -4932,6 +4971,32 @@
         "exitPrice": 126.27,
         "exitTime": "2026-12-10T20:12:24.078549+00:00",
         "pnlPercent": 5.366
+      },
+      {
+        "symbol": "BTCUSDT",
+        "side": "SELL",
+        "entry": 48971.18,
+        "stopLoss": 49705.7477,
+        "takeProfit": 47502.0446,
+        "entryTime": "2026-12-10T04:39:45.714096+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 46946.6,
+        "exitTime": "2026-12-11T10:14:42.610431+00:00",
+        "pnlPercent": 4.134
+      },
+      {
+        "symbol": "SOXLBUSDT",
+        "side": "SELL",
+        "entry": 31.94,
+        "stopLoss": 32.4191,
+        "takeProfit": 30.9818,
+        "entryTime": "2026-12-10T20:12:24.078549+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 30.88,
+        "exitTime": "2026-12-11T10:14:42.610431+00:00",
+        "pnlPercent": 3.319
       }
     ]
   },
