@@ -161,22 +161,42 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "SOXLBUSDT",
-      "side": "BUY",
-      "entry": 30.88,
-      "stopLoss": 30.4168,
-      "takeProfit": 31.8064,
-      "entryTime": "2026-12-11T10:14:42.610431+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "BNBUSDT",
       "side": "BUY",
       "entry": 443.92,
       "stopLoss": 437.2612,
       "takeProfit": 457.2376,
       "entryTime": "2026-12-11T10:14:42.610431+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "BUY",
+      "entry": 47413.83,
+      "stopLoss": 46702.62255,
+      "takeProfit": 48836.2449,
+      "entryTime": "2026-12-12T03:25:19.731187+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "BUY",
+      "entry": 723.8,
+      "stopLoss": 712.943,
+      "takeProfit": 745.514,
+      "entryTime": "2026-12-12T03:25:19.731187+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "BUY",
+      "entry": 0.7772,
+      "stopLoss": 0.765542,
+      "takeProfit": 0.800516,
+      "entryTime": "2026-12-12T03:25:19.731187+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -4510,6 +4530,19 @@
       "exitPrice": 30.88,
       "exitTime": "2026-12-11T10:14:42.610431+00:00",
       "pnlPercent": 3.319
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "side": "BUY",
+      "entry": 30.88,
+      "stopLoss": 30.4168,
+      "takeProfit": 31.8064,
+      "entryTime": "2026-12-11T10:14:42.610431+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 34.29,
+      "exitTime": "2026-12-12T03:25:19.731187+00:00",
+      "pnlPercent": 11.043
     }
   ]
 }
