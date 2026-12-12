@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12 03:25:19 UTC",
+  "generatedAt": "2026-12-12 18:42:01 UTC",
   "interval": "15m candles",
-  "marketSentiment": -50,
-  "overallNewsScore": 17,
+  "marketSentiment": -49,
+  "overallNewsScore": 20,
   "fearGreed": {
     "value": 7,
     "label": "Extreme Fear",
@@ -12,17 +12,17 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 47413.83,
-      "change24h": 1.654,
-      "volume24h": 1240843706.275167,
+      "price": 47686.25,
+      "change24h": 1.947,
+      "volume24h": 836788654.269033,
       "technical": {
-        "rsi": 65.6,
-        "ema9": 47383.67615341801,
-        "ema21": 47207.850291744704,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.76,
-        "score": 89
+        "rsi": 40.0,
+        "ema9": 47883.71334320429,
+        "ema21": 47914.211654529296,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.64,
+        "score": 11
       },
       "newsScore": 27,
       "newsCount": 5,
@@ -30,9 +30,16 @@
         {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 11 Dec 2026 21:57:21 +0000",
+          "published": "Sat, 12 Dec 2026 13:19:00 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
+          "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+          "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Sat, 12 Dec 2026 09:13:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored."
         },
         {
           "title": "Ledger finds 7 more apps affected by private key vulnerability",
@@ -54,34 +61,27 @@
           "published": "Fri, 11 Dec 2026 17:05:44 +0000",
           "source": "Cointelegraph",
           "text": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts."
-        },
-        {
-          "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-          "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 11 Dec 2026 11:52:08 +0000",
-          "source": "Cointelegraph",
-          "text": "Ledger says Bitcoin Taproot flaw was patched in November Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds."
         }
       ],
-      "marketSentiment": -50,
-      "combinedScore": 69,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +27; Market sentiment -50."
+      "marketSentiment": -49,
+      "combinedScore": 30,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +27; Market sentiment -49."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1455.15,
-      "change24h": 0.502,
-      "volume24h": 355032973.60285,
+      "price": 1459.15,
+      "change24h": 0.951,
+      "volume24h": 222300216.074196,
       "technical": {
-        "rsi": 60.8,
-        "ema9": 1455.3114273247143,
-        "ema21": 1452.1861537420823,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.07,
-        "score": 89
+        "rsi": 34.9,
+        "ema9": 1464.297724466709,
+        "ema21": 1466.3530131792907,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.23,
+        "score": 11
       },
       "newsScore": 60,
       "newsCount": 5,
@@ -122,48 +122,48 @@
           "text": "Crypto has more blockchains than it can pay for. 2027 might close more of them Three networks took more than 90% of the transaction fees in a sample of 18 Ethereum layer 2s. As more operators wind down, users face deadlines to get their money out."
         }
       ],
-      "marketSentiment": -50,
-      "combinedScore": 74,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +60; Market sentiment -50."
+      "marketSentiment": -49,
+      "combinedScore": 35,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +60; Market sentiment -49."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
       "price": 57.44,
-      "change24h": -0.829,
-      "volume24h": 253157516.9512,
+      "change24h": 1.377,
+      "volume24h": 202348069.18491,
       "technical": {
-        "rsi": 61.8,
-        "ema9": 57.51330352583731,
-        "ema21": 57.34430873963461,
+        "rsi": 27.2,
+        "ema9": 57.715231401757144,
+        "ema21": 57.84911151301209,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.73,
-        "score": 65
+        "emaBull": false,
+        "volumeRatio": 2.33,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -50,
-      "combinedScore": 52,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -50."
+      "marketSentiment": -49,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -49."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 723.8,
-      "change24h": -2.466,
-      "volume24h": 143161982.0704,
+      "price": 723.73,
+      "change24h": 2.981,
+      "volume24h": 97148803.86271,
       "technical": {
-        "rsi": 61.5,
-        "ema9": 721.8583518854747,
-        "ema21": 718.8456332061241,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.68,
-        "score": 89
+        "rsi": 27.0,
+        "ema9": 728.9450327680238,
+        "ema21": 733.0828531628483,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.5,
+        "score": 23
       },
       "newsScore": 50,
       "newsCount": 2,
@@ -183,56 +183,25 @@
           "text": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed hikes. ZEC led losses among majors with a 7% drop, while ether lost about 2%."
         }
       ],
-      "marketSentiment": -50,
-      "combinedScore": 72,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +50; Market sentiment -50."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 0.99952,
-      "change24h": -0.006,
-      "volume24h": 93577084.92737,
-      "technical": {
-        "rsi": 49.4,
-        "ema9": 0.9995440410428184,
-        "ema21": 0.9995498541406332,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.33,
-        "score": 47
-      },
-      "newsScore": 100,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
-          "link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 10 Dec 2026 12:49:50 +0000",
-          "source": "Cointelegraph",
-          "text": "Dolomite’s USD1 pool has less than a cent available for withdrawals World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery."
-        }
-      ],
-      "marketSentiment": -50,
-      "combinedScore": 58,
+      "marketSentiment": -49,
+      "combinedScore": 39,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +100; Market sentiment -50."
+      "reason": "Technical 23/100; News +50; Market sentiment -49."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7772,
-      "change24h": -0.205,
-      "volume24h": 84698233.73091,
+      "price": 0.78,
+      "change24h": 1.351,
+      "volume24h": 63403670.19293,
       "technical": {
-        "rsi": 59.8,
-        "ema9": 0.7772866275588386,
-        "ema21": 0.7756888568093898,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.66,
-        "score": 84
+        "rsi": 35.3,
+        "ema9": 0.7831927575969785,
+        "ema21": 0.7837574324552216,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 3.92,
+        "score": 6
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -245,147 +214,177 @@
           "text": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth The Japanese financial group paid $195 million for shares in the XRP-focused company at an average of $16.54 each. Two months after its Nasdaq listing, they trade near $7."
         }
       ],
-      "marketSentiment": -50,
-      "combinedScore": 77,
-      "signal": "BUY",
-      "reason": "Technical 84/100; News +100; Market sentiment -50."
+      "marketSentiment": -49,
+      "combinedScore": 38,
+      "signal": "WAIT",
+      "reason": "Technical 6/100; News +100; Market sentiment -49."
     },
     {
-      "symbol": "SOXLBUSDT",
-      "coin": "SOXLB",
-      "price": 34.29,
-      "change24h": 16.991,
-      "volume24h": 73023474.7611,
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 0.99923,
+      "change24h": -0.027,
+      "volume24h": 51719028.61428,
       "technical": {
-        "rsi": 55.7,
-        "ema9": 34.303413364904515,
-        "ema21": 34.2021392159173,
+        "rsi": 45.6,
+        "ema9": 0.9993209128250556,
+        "ema21": 0.9993349793738469,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.59,
-        "score": 65
+        "emaBull": false,
+        "volumeRatio": 1.6,
+        "score": 28
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -50,
-      "combinedScore": 52,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -50."
+      "marketSentiment": -49,
+      "combinedScore": 34,
+      "signal": "SELL",
+      "reason": "Technical 28/100; News +0; Market sentiment -49."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 447.18,
-      "change24h": 1.586,
-      "volume24h": 59005651.99569,
+      "price": 448.69,
+      "change24h": 0.924,
+      "volume24h": 35639282.27835,
       "technical": {
-        "rsi": 56.8,
-        "ema9": 447.24628539182527,
-        "ema21": 446.44294482998043,
-        "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.42,
-        "score": 65
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -50,
-      "combinedScore": 52,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -50."
-    },
-    {
-      "symbol": "PREDICTUSDT",
-      "coin": "PREDICT",
-      "price": 0.8969,
-      "change24h": 209.276,
-      "volume24h": 56901521.16257,
-      "technical": {
-        "rsi": 54.7,
-        "ema9": 0.8973601581955704,
-        "ema21": 0.8925793022507631,
-        "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.46,
-        "score": 53
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -50,
-      "combinedScore": 46,
-      "signal": "WAIT",
-      "reason": "Technical 53/100; News +0; Market sentiment -50."
-    },
-    {
-      "symbol": "ATUSDT",
-      "coin": "AT",
-      "price": 0.1491,
-      "change24h": 266.339,
-      "volume24h": 56390478.00785,
-      "technical": {
-        "rsi": 45.7,
-        "ema9": 0.14998658042894153,
-        "ema21": 0.1507872683787772,
+        "rsi": 37.3,
+        "ema9": 450.6317601873166,
+        "ema21": 450.9879915789062,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.43,
-        "score": 23
+        "volumeRatio": 1.83,
+        "score": 6
       },
-      "newsScore": 40,
-      "newsCount": 5,
-      "news": [
-        {
-          "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-          "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 10 Dec 2026 17:30:39 +0000",
-          "source": "Cointelegraph",
-          "text": "US inflation holds at 3.7%, offers little relief for battered crypto markets US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets."
-        },
-        {
-          "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-          "link": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
-          "published": "Fri, 11 Dec 2026 16:03:00 +0000",
-          "source": "CoinDesk",
-          "text": "Kraken owner Payward offered to buy FalconX for around $2 billion last year Sources say the crypto prime broker balked at Payward’s offer."
-        },
-        {
-          "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-          "link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
-          "published": "Fri, 11 Dec 2026 12:15:38 +0000",
-          "source": "CoinDesk",
-          "text": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse Your day-ahead look for Dec. 11, 2026"
-        },
-        {
-          "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
-          "link": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
-          "published": "Fri, 11 Dec 2026 05:31:40 +0000",
-          "source": "CoinDesk",
-          "text": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth The Japanese financial group paid $195 million for shares in the XRP-focused company at an average of $16.54 each. Two months after its Nasdaq listing, they trade near $7."
-        },
-        {
-          "title": "How the Trump family's crypto venture became lender, borrower and depositor all at once",
-          "link": "https://www.coindesk.com/business/2026/12/10/how-the-trump-family-s-crypto-venture-became-lender-borrower-and-depositor-all-at-once",
-          "published": "Thu, 10 Dec 2026 18:01:59 +0000",
-          "source": "CoinDesk",
-          "text": "How the Trump family's crypto venture became lender, borrower and depositor all at once President Donald Trump's crypto ventures brought in more than $1 billion last year. Blockchain records show how World Liberty Financial used its own tokens and deposits to borrow and then shed debt."
-        }
-      ],
-      "marketSentiment": -50,
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -49,
+      "combinedScore": 23,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News +0; Market sentiment -49."
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "price": 59.35,
+      "change24h": 0.953,
+      "volume24h": 33966135.37366,
+      "technical": {
+        "rsi": 35.2,
+        "ema9": 59.63153417152141,
+        "ema21": 59.844409492606474,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.96,
+        "score": 6
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -49,
+      "combinedScore": 23,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News +0; Market sentiment -49."
+    },
+    {
+      "symbol": "EDENUSDT",
+      "coin": "EDEN",
+      "price": 0.09367,
+      "change24h": 3.002,
+      "volume24h": 30874049.7407,
+      "technical": {
+        "rsi": 40.0,
+        "ema9": 0.09444979822294047,
+        "ema21": 0.09712337306811422,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.44,
+        "score": 35
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -49,
       "combinedScore": 38,
       "signal": "WAIT",
-      "reason": "Technical 23/100; News +40; Market sentiment -50."
+      "reason": "Technical 35/100; News +0; Market sentiment -49."
+    },
+    {
+      "symbol": "UUSDT",
+      "coin": "U",
+      "price": 1.0004,
+      "change24h": -0.03,
+      "volume24h": 28250604.8533,
+      "technical": {
+        "rsi": 51.1,
+        "ema9": 1.0004711478383619,
+        "ema21": 1.0004761006249157,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 1.49,
+        "score": 47
+      },
+      "newsScore": -67,
+      "newsCount": 3,
+      "news": [
+        {
+          "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+          "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+          "published": "Sat, 12 Dec 2026 13:38:00 +0000",
+          "source": "CoinDesk",
+          "text": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday."
+        },
+        {
+          "title": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat",
+          "link": "https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat",
+          "published": "Thu, 10 Dec 2026 23:29:41 +0000",
+          "source": "CoinDesk",
+          "text": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat The Financial Stability Oversight Council's annual report continued its criticism of regulatory overreach and also encouraged a wider embrace of AI."
+        },
+        {
+          "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
+          "link": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
+          "published": "Thu, 10 Dec 2026 20:05:47 +0000",
+          "source": "CoinDesk",
+          "text": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap The crypto sector didn't get its law on the books in 2026, so the SEC, CFTC and banking agencies are going it alone."
+        }
+      ],
+      "marketSentiment": -49,
+      "combinedScore": 34,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News -67; Market sentiment -49."
     }
   ],
   "news": [
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 21:57:21 +0000",
+      "published": "Sat, 12 Dec 2026 13:19:00 +0000",
       "source": "Cointelegraph",
       "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 12 Dec 2026 12:02:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Coinbase chief Armstrong says crypto will become preferred currency of AI Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said."
+    },
+    {
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 12 Dec 2026 09:13:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored."
+    },
+    {
+      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 12 Dec 2026 06:44:00 +0000",
+      "source": "Cointelegraph",
+      "text": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says Board looking at architecture that allows changing the cryptography algorithms frequently and easily."
     },
     {
       "title": "US lawmaker moves to block CFTC’s prediction market framework",
@@ -498,27 +497,6 @@
       "published": "Fri, 11 Dec 2026 00:11:47 +0000",
       "source": "Cointelegraph",
       "text": "Ledger users urged to update devices over Bitcoin Taproot flaw Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied."
-    },
-    {
-      "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-      "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 23:16:48 +0000",
-      "source": "Cointelegraph",
-      "text": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers."
-    },
-    {
-      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-      "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 21:29:16 +0000",
-      "source": "Cointelegraph",
-      "text": "Coinbase sets January deadline for Bitcoin quantum security upgrades Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI."
-    },
-    {
-      "title": "US regulators push ahead with crypto rules before Democrats take control",
-      "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 21:14:54 +0000",
-      "source": "Cointelegraph",
-      "text": "US regulators push ahead with crypto rules before Democrats take control US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027."
     }
   ],
   "paper": {
@@ -720,6 +698,16 @@
         "stopLoss": 0.765542,
         "takeProfit": 0.800516,
         "entryTime": "2026-12-12T03:25:19.731187+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "SELL",
+        "entry": 57.44,
+        "stopLoss": 58.3016,
+        "takeProfit": 55.7168,
+        "entryTime": "2026-12-12T18:42:01.819387+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
