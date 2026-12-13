@@ -121,16 +121,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "HYPEUSDT",
-      "side": "SELL",
-      "entry": 58.62,
-      "stopLoss": 59.4993,
-      "takeProfit": 56.8614,
-      "entryTime": "2026-12-05T03:03:18.681293+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "STRKUSDT",
       "side": "SELL",
       "entry": 0.04702,
@@ -4553,6 +4543,19 @@
       "exitPrice": 34.29,
       "exitTime": "2026-12-12T03:25:19.731187+00:00",
       "pnlPercent": 11.043
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "side": "SELL",
+      "entry": 58.62,
+      "stopLoss": 59.4993,
+      "takeProfit": 56.8614,
+      "entryTime": "2026-12-05T03:03:18.681293+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 62.25,
+      "exitTime": "2026-12-13T07:45:22.592391+00:00",
+      "pnlPercent": -6.192
     }
   ]
 }
