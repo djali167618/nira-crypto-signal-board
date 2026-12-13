@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13 07:45:22 UTC",
+  "generatedAt": "2026-12-13 23:11:48 UTC",
   "interval": "15m candles",
-  "marketSentiment": -56,
-  "overallNewsScore": 0,
+  "marketSentiment": -61,
+  "overallNewsScore": -14,
   "fearGreed": {
     "value": 7,
     "label": "Extreme Fear",
@@ -12,17 +12,17 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 48632.6,
-      "change24h": 2.211,
-      "volume24h": 705075839.7670821,
+      "price": 47782.5,
+      "change24h": 0.323,
+      "volume24h": 765611117.1294467,
       "technical": {
-        "rsi": 69.9,
-        "ema9": 48466.57638185612,
-        "ema21": 48299.47379433571,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.89,
-        "score": 89
+        "rsi": 46.2,
+        "ema9": 47855.958694193265,
+        "ema21": 47889.15040455357,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.29,
+        "score": 23
       },
       "newsScore": 27,
       "newsCount": 5,
@@ -30,7 +30,7 @@
         {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Sat, 12 Dec 2026 13:19:00 +0000",
+          "published": "Sun, 13 Dec 2026 14:25:00 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
         },
@@ -63,27 +63,27 @@
           "text": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts."
         }
       ],
-      "marketSentiment": -56,
-      "combinedScore": 68,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +27; Market sentiment -56."
+      "marketSentiment": -61,
+      "combinedScore": 34,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +27; Market sentiment -61."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1494.82,
-      "change24h": 2.264,
-      "volume24h": 244511374.37751,
+      "price": 1475.54,
+      "change24h": 1.141,
+      "volume24h": 364057216.998751,
       "technical": {
-        "rsi": 74.5,
-        "ema9": 1488.8266382255292,
-        "ema21": 1482.6630494812473,
-        "macdBull": true,
-        "emaBull": true,
+        "rsi": 47.2,
+        "ema9": 1474.4683340487957,
+        "ema21": 1475.7663419141722,
+        "macdBull": false,
+        "emaBull": false,
         "volumeRatio": 0.9,
-        "score": 72
+        "score": 23
       },
-      "newsScore": 50,
+      "newsScore": 75,
       "newsCount": 4,
       "news": [
         {
@@ -101,39 +101,39 @@
           "text": "Ethereum weighs greater power for large validators to counter quantum threats Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role."
         },
         {
+          "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+          "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+          "published": "Sun, 13 Dec 2026 15:29:42 +0000",
+          "source": "CoinDesk",
+          "text": "Ethereum's 25-day staking wait has flipped from getting in to getting out Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade."
+        },
+        {
           "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
           "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
           "published": "Fri, 11 Dec 2026 05:50:37 +0000",
           "source": "CoinDesk",
           "text": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed hikes. ZEC led losses among majors with a 7% drop, while ether lost about 2%."
-        },
-        {
-          "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
-          "link": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
-          "published": "Thu, 10 Dec 2026 19:55:57 +0000",
-          "source": "CoinDesk",
-          "text": "Crypto has more blockchains than it can pay for. 2027 might close more of them Three networks took more than 90% of the transaction fees in a sample of 18 Ethereum layer 2s. As more operators wind down, users face deadlines to get their money out."
         }
       ],
-      "marketSentiment": -56,
-      "combinedScore": 63,
+      "marketSentiment": -61,
+      "combinedScore": 42,
       "signal": "WAIT",
-      "reason": "Technical 72/100; News +50; Market sentiment -56."
+      "reason": "Technical 23/100; News +75; Market sentiment -61."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 58.28,
-      "change24h": 0.483,
-      "volume24h": 124973692.5685,
+      "price": 57.6,
+      "change24h": 0.752,
+      "volume24h": 123617010.89721,
       "technical": {
-        "rsi": 65.5,
-        "ema9": 58.08916118951513,
-        "ema21": 57.94892538304906,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.11,
-        "score": 89
+        "rsi": 48.9,
+        "ema9": 57.68368516309024,
+        "ema21": 57.727537009147085,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.47,
+        "score": 23
       },
       "newsScore": -50,
       "newsCount": 1,
@@ -146,25 +146,25 @@
           "text": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool."
         }
       ],
-      "marketSentiment": -56,
-      "combinedScore": 56,
-      "signal": "WAIT",
-      "reason": "Technical 89/100; News -50; Market sentiment -56."
+      "marketSentiment": -61,
+      "combinedScore": 23,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News -50; Market sentiment -61."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 735.34,
-      "change24h": -1.45,
-      "volume24h": 56167551.31304,
+      "price": 724.63,
+      "change24h": 0.593,
+      "volume24h": 55155718.93908,
       "technical": {
-        "rsi": 64.2,
-        "ema9": 730.4579068357629,
-        "ema21": 728.0489323693989,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 2.56,
-        "score": 94
+        "rsi": 50.2,
+        "ema9": 726.1281194281253,
+        "ema21": 726.8203959959466,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.41,
+        "score": 23
       },
       "newsScore": 50,
       "newsCount": 2,
@@ -184,48 +184,48 @@
           "text": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed hikes. ZEC led losses among majors with a 7% drop, while ether lost about 2%."
         }
       ],
-      "marketSentiment": -56,
-      "combinedScore": 74,
-      "signal": "BUY",
-      "reason": "Technical 94/100; News +50; Market sentiment -56."
+      "marketSentiment": -61,
+      "combinedScore": 38,
+      "signal": "WAIT",
+      "reason": "Technical 23/100; News +50; Market sentiment -61."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99923,
-      "change24h": -0.021,
-      "volume24h": 44482150.31195,
+      "price": 0.99931,
+      "change24h": 0.019,
+      "volume24h": 46738724.68638,
       "technical": {
-        "rsi": 45.0,
-        "ema9": 0.9992924605092494,
-        "ema21": 0.9992874389913595,
+        "rsi": 45.4,
+        "ema9": 0.9993159300344873,
+        "ema21": 0.999335182001714,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 1.57,
-        "score": 48
+        "emaBull": false,
+        "volumeRatio": 0.51,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -56,
-      "combinedScore": 43,
-      "signal": "WAIT",
-      "reason": "Technical 48/100; News +0; Market sentiment -56."
+      "marketSentiment": -61,
+      "combinedScore": 30,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -61."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.793,
-      "change24h": 1.615,
-      "volume24h": 42845844.44417,
+      "price": 0.788,
+      "change24h": 1.416,
+      "volume24h": 46070079.45249,
       "technical": {
-        "rsi": 70.2,
-        "ema9": 0.7907145302614427,
-        "ema21": 0.7882121967193593,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.86,
-        "score": 89
+        "rsi": 46.3,
+        "ema9": 0.7877424619538934,
+        "ema21": 0.7880238267108037,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.22,
+        "score": 23
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -238,140 +238,132 @@
           "text": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth The Japanese financial group paid $195 million for shares in the XRP-focused company at an average of $16.54 each. Two months after its Nasdaq listing, they trade near $7."
         }
       ],
-      "marketSentiment": -56,
-      "combinedScore": 79,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +100; Market sentiment -56."
+      "marketSentiment": -61,
+      "combinedScore": 45,
+      "signal": "WAIT",
+      "reason": "Technical 23/100; News +100; Market sentiment -61."
     },
     {
       "symbol": "HYPEUSDT",
       "coin": "HYPE",
-      "price": 62.25,
-      "change24h": 3.114,
-      "volume24h": 40905398.23539,
+      "price": 61.67,
+      "change24h": 3.491,
+      "volume24h": 42533163.13963,
       "technical": {
-        "rsi": 81.5,
-        "ema9": 61.76344186127289,
-        "ema21": 61.214214098504286,
-        "macdBull": true,
+        "rsi": 53.9,
+        "ema9": 61.61680266779909,
+        "ema21": 61.574083287226,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.42,
-        "score": 72
+        "volumeRatio": 0.98,
+        "score": 53
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -56,
-      "combinedScore": 55,
+      "marketSentiment": -61,
+      "combinedScore": 45,
       "signal": "WAIT",
-      "reason": "Technical 72/100; News +0; Market sentiment -56."
+      "reason": "Technical 53/100; News +0; Market sentiment -61."
     },
     {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 457.07,
-      "change24h": 1.734,
-      "volume24h": 29022468.7045,
+      "symbol": "EDENUSDT",
+      "coin": "EDEN",
+      "price": 0.13295,
+      "change24h": 46.582,
+      "volume24h": 38222477.232734,
       "technical": {
-        "rsi": 66.7,
-        "ema9": 456.2067952588943,
-        "ema21": 455.1789174640366,
+        "rsi": 59.3,
+        "ema9": 0.13051744215285632,
+        "ema21": 0.12853097597460691,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.86,
+        "volumeRatio": 0.51,
         "score": 65
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -56,
-      "combinedScore": 52,
+      "marketSentiment": -61,
+      "combinedScore": 51,
       "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -56."
+      "reason": "Technical 65/100; News +0; Market sentiment -61."
     },
     {
-      "symbol": "EDENUSDT",
-      "coin": "EDEN",
-      "price": 0.10287,
-      "change24h": -12.084,
-      "volume24h": 27873655.367211,
+      "symbol": "INITUSDT",
+      "coin": "INIT",
+      "price": 0.16481,
+      "change24h": 10.886,
+      "volume24h": 29404244.99294,
       "technical": {
-        "rsi": 66.9,
-        "ema9": 0.09556880689931063,
-        "ema21": 0.09187121726500155,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.85,
-        "score": 89
+        "rsi": 38.9,
+        "ema9": 0.1701686858243482,
+        "ema21": 0.17818287027320176,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.23,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -56,
-      "combinedScore": 64,
-      "signal": "WAIT",
-      "reason": "Technical 89/100; News +0; Market sentiment -56."
+      "marketSentiment": -61,
+      "combinedScore": 24,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -61."
     },
     {
-      "symbol": "UUSDT",
-      "coin": "U",
-      "price": 1.0005,
-      "change24h": -0.02,
-      "volume24h": 27677994.0776,
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 451.05,
+      "change24h": 0.358,
+      "volume24h": 29316150.12007,
       "technical": {
-        "rsi": 56.4,
-        "ema9": 1.0005409740805058,
-        "ema21": 1.0005268862854688,
-        "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 2.59,
-        "score": 70
+        "rsi": 51.7,
+        "ema9": 450.15341647173807,
+        "ema21": 450.2672461530573,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.35,
+        "score": 47
       },
-      "newsScore": -67,
-      "newsCount": 3,
-      "news": [
-        {
-          "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-          "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-          "published": "Sat, 12 Dec 2026 13:38:00 +0000",
-          "source": "CoinDesk",
-          "text": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday."
-        },
-        {
-          "title": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat",
-          "link": "https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat",
-          "published": "Thu, 10 Dec 2026 23:29:41 +0000",
-          "source": "CoinDesk",
-          "text": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat The Financial Stability Oversight Council's annual report continued its criticism of regulatory overreach and also encouraged a wider embrace of AI."
-        },
-        {
-          "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
-          "link": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
-          "published": "Thu, 10 Dec 2026 20:05:47 +0000",
-          "source": "CoinDesk",
-          "text": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap The crypto sector didn't get its law on the books in 2026, so the SEC, CFTC and banking agencies are going it alone."
-        }
-      ],
-      "marketSentiment": -56,
-      "combinedScore": 44,
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -61,
+      "combinedScore": 42,
       "signal": "WAIT",
-      "reason": "Technical 70/100; News -67; Market sentiment -56."
+      "reason": "Technical 47/100; News +0; Market sentiment -61."
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 13 Dec 2026 14:25:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+      "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 13 Dec 2026 12:15:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Sports betting reportedly linked to increases in US bankruptcy, suicide “For the average citizen, online sports betting is inescapable,” the report said."
+    },
+    {
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 13 Dec 2026 10:11:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20 Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026."
+    },
     {
       "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
       "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Sun, 13 Dec 2026 07:07:00 +0000",
       "source": "Cointelegraph",
       "text": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 12 Dec 2026 13:19:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
@@ -484,20 +476,6 @@
       "published": "Fri, 11 Dec 2026 03:51:23 +0000",
       "source": "Cointelegraph",
       "text": "Anthropic warns it may be unable to stop AI from deploying itself Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions."
-    },
-    {
-      "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-      "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 02:43:27 +0000",
-      "source": "Cointelegraph",
-      "text": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027."
-    },
-    {
-      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-      "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 00:55:47 +0000",
-      "source": "Cointelegraph",
-      "text": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether."
     }
   ],
   "paper": {
@@ -699,6 +677,16 @@
         "stopLoss": 58.3016,
         "takeProfit": 55.7168,
         "entryTime": "2026-12-12T18:42:01.819387+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "INITUSDT",
+        "side": "SELL",
+        "entry": 0.16481,
+        "stopLoss": 0.16728215,
+        "takeProfit": 0.1598657,
+        "entryTime": "2026-12-13T23:11:48.977564+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
