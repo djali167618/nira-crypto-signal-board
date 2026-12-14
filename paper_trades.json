@@ -199,16 +199,6 @@
       "entryTime": "2026-12-12T18:42:01.819387+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "INITUSDT",
-      "side": "SELL",
-      "entry": 0.16481,
-      "stopLoss": 0.16728215,
-      "takeProfit": 0.1598657,
-      "entryTime": "2026-12-13T23:11:48.977564+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
     }
   ],
   "closed": [
@@ -4566,6 +4556,19 @@
       "exitPrice": 62.25,
       "exitTime": "2026-12-13T07:45:22.592391+00:00",
       "pnlPercent": -6.192
+    },
+    {
+      "symbol": "INITUSDT",
+      "side": "SELL",
+      "entry": 0.16481,
+      "stopLoss": 0.16728215,
+      "takeProfit": 0.1598657,
+      "entryTime": "2026-12-13T23:11:48.977564+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.146,
+      "exitTime": "2026-12-14T10:44:04.660907+00:00",
+      "pnlPercent": 11.413
     }
   ]
 }
