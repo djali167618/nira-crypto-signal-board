@@ -131,26 +131,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "NVDABUSDT",
-      "side": "BUY",
-      "entry": 126.69,
-      "stopLoss": 124.78965,
-      "takeProfit": 130.4907,
-      "entryTime": "2026-12-11T10:14:42.610431+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "side": "SELL",
-      "entry": 1366.16,
-      "stopLoss": 1386.6524,
-      "takeProfit": 1325.1752,
-      "entryTime": "2026-12-15T07:59:04.912368+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "HYPEUSDT",
       "side": "SELL",
       "entry": 59.54,
@@ -163,30 +143,10 @@
     {
       "symbol": "EDENUSDT",
       "side": "SELL",
-      "entry": 0.15841,
-      "stopLoss": 0.16078615,
-      "takeProfit": 0.1536577,
-      "entryTime": "2026-12-15T07:59:04.912368+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "BNBUSDT",
-      "side": "SELL",
-      "entry": 421.15,
-      "stopLoss": 427.46725,
-      "takeProfit": 408.5155,
-      "entryTime": "2026-12-15T07:59:04.912368+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "NEARUSDT",
-      "side": "SELL",
-      "entry": 2.27,
-      "stopLoss": 2.30405,
-      "takeProfit": 2.2019,
-      "entryTime": "2026-12-15T07:59:04.912368+00:00",
+      "entry": 0.05,
+      "stopLoss": 0.05075,
+      "takeProfit": 0.0485,
+      "entryTime": "2026-12-16T03:33:28.390873+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -4637,6 +4597,71 @@
       "exitPrice": 55.11,
       "exitTime": "2026-12-15T07:59:04.912368+00:00",
       "pnlPercent": 4.056
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "side": "BUY",
+      "entry": 126.69,
+      "stopLoss": 124.78965,
+      "takeProfit": 130.4907,
+      "entryTime": "2026-12-11T10:14:42.610431+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 119.99,
+      "exitTime": "2026-12-16T03:33:28.390873+00:00",
+      "pnlPercent": -5.288
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "entry": 1366.16,
+      "stopLoss": 1386.6524,
+      "takeProfit": 1325.1752,
+      "entryTime": "2026-12-15T07:59:04.912368+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 1400.69,
+      "exitTime": "2026-12-16T03:33:28.390873+00:00",
+      "pnlPercent": -2.528
+    },
+    {
+      "symbol": "EDENUSDT",
+      "side": "SELL",
+      "entry": 0.15841,
+      "stopLoss": 0.16078615,
+      "takeProfit": 0.1536577,
+      "entryTime": "2026-12-15T07:59:04.912368+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.05,
+      "exitTime": "2026-12-16T03:33:28.390873+00:00",
+      "pnlPercent": 68.436
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "SELL",
+      "entry": 421.15,
+      "stopLoss": 427.46725,
+      "takeProfit": 408.5155,
+      "entryTime": "2026-12-15T07:59:04.912368+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 434.12,
+      "exitTime": "2026-12-16T03:33:28.390873+00:00",
+      "pnlPercent": -3.08
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SELL",
+      "entry": 2.27,
+      "stopLoss": 2.30405,
+      "takeProfit": 2.2019,
+      "entryTime": "2026-12-15T07:59:04.912368+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 2.359,
+      "exitTime": "2026-12-16T03:33:28.390873+00:00",
+      "pnlPercent": -3.921
     }
   ]
 }
