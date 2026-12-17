@@ -131,16 +131,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "HYPEUSDT",
-      "side": "SELL",
-      "entry": 59.54,
-      "stopLoss": 60.4331,
-      "takeProfit": 57.7538,
-      "entryTime": "2026-12-15T07:59:04.912368+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "EDENUSDT",
       "side": "SELL",
       "entry": 0.05,
@@ -187,6 +177,16 @@
       "stopLoss": 0.7567755,
       "takeProfit": 0.791349,
       "entryTime": "2026-12-17T15:26:12.614958+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "side": "SELL",
+      "entry": 65.05,
+      "stopLoss": 66.02575,
+      "takeProfit": 63.0985,
+      "entryTime": "2026-12-17T19:52:12.956600+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -4845,6 +4845,19 @@
       "exitPrice": 42.57,
       "exitTime": "2026-12-17T15:26:12.614958+00:00",
       "pnlPercent": 12.203
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "side": "SELL",
+      "entry": 59.54,
+      "stopLoss": 60.4331,
+      "takeProfit": 57.7538,
+      "entryTime": "2026-12-15T07:59:04.912368+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 65.05,
+      "exitTime": "2026-12-17T19:52:12.956600+00:00",
+      "pnlPercent": -9.254
     }
   ]
 }
