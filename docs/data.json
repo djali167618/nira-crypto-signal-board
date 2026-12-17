@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17 02:37:10 UTC",
+  "generatedAt": "2026-12-17 08:50:21 UTC",
   "interval": "15m candles",
   "marketSentiment": -41,
-  "overallNewsScore": 38,
+  "overallNewsScore": 40,
   "fearGreed": {
     "value": 8,
     "label": "Extreme Fear",
@@ -12,25 +12,32 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 44881.68,
-      "change24h": 0.332,
-      "volume24h": 1560550647.3908646,
+      "price": 45188.35,
+      "change24h": 1.755,
+      "volume24h": 1491331833.9276617,
       "technical": {
-        "rsi": 65.3,
-        "ema9": 44701.81942312897,
-        "ema21": 44370.57047451147,
-        "macdBull": true,
+        "rsi": 64.4,
+        "ema9": 45183.974791008906,
+        "ema21": 45068.515843459405,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.84,
-        "score": 89
+        "volumeRatio": 0.78,
+        "score": 65
       },
       "newsScore": 20,
       "newsCount": 5,
       "news": [
         {
+          "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+          "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Thu, 17 Dec 2026 08:17:35 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision."
+        },
+        {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 16 Dec 2026 22:18:37 +0000",
+          "published": "Thu, 17 Dec 2026 06:00:00 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
         },
@@ -54,38 +61,38 @@
           "published": "Wed, 16 Dec 2026 16:24:15 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin sinks below $43K as investors pull $780M from ETFs Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027."
-        },
-        {
-          "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-          "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 16 Dec 2026 13:05:34 +0000",
-          "source": "Cointelegraph",
-          "text": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions."
         }
       ],
       "marketSentiment": -41,
-      "combinedScore": 68,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +20; Market sentiment -41."
+      "combinedScore": 56,
+      "signal": "WAIT",
+      "reason": "Technical 65/100; News +20; Market sentiment -41."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1393.29,
-      "change24h": 0.091,
-      "volume24h": 523351193.910667,
+      "price": 1408.12,
+      "change24h": 1.745,
+      "volume24h": 532474248.002206,
       "technical": {
-        "rsi": 73.5,
-        "ema9": 1382.0933629768904,
-        "ema21": 1370.1370336007376,
-        "macdBull": true,
+        "rsi": 74.4,
+        "ema9": 1407.0609697066648,
+        "ema21": 1401.5652734962825,
+        "macdBull": false,
         "emaBull": true,
         "volumeRatio": 1.34,
-        "score": 72
+        "score": 48
       },
-      "newsScore": 50,
-      "newsCount": 4,
+      "newsScore": 20,
+      "newsCount": 5,
       "news": [
+        {
+          "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+          "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Thu, 17 Dec 2026 05:14:29 +0000",
+          "source": "Cointelegraph",
+          "text": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’ Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly."
+        },
         {
           "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
           "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -116,46 +123,23 @@
         }
       ],
       "marketSentiment": -41,
-      "combinedScore": 64,
+      "combinedScore": 48,
       "signal": "WAIT",
-      "reason": "Technical 72/100; News +50; Market sentiment -41."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 1.00012,
-      "change24h": 0.022,
-      "volume24h": 164952092.85644,
-      "technical": {
-        "rsi": 60.5,
-        "ema9": 1.0000365209037947,
-        "ema21": 1.0000183626472285,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 2.71,
-        "score": 94
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -41,
-      "combinedScore": 68,
-      "signal": "BUY",
-      "reason": "Technical 94/100; News +0; Market sentiment -41."
+      "reason": "Technical 48/100; News +20; Market sentiment -41."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 55.4,
-      "change24h": -0.054,
-      "volume24h": 150145212.02309,
+      "price": 56.37,
+      "change24h": 1.367,
+      "volume24h": 145147393.40133,
       "technical": {
-        "rsi": 72.9,
-        "ema9": 54.88845652418944,
-        "ema21": 54.57388415749549,
+        "rsi": 81.1,
+        "ema9": 56.14276512127023,
+        "ema21": 55.82776816567929,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 1.15,
+        "volumeRatio": 1.02,
         "score": 72
       },
       "newsScore": 0,
@@ -167,65 +151,111 @@
       "reason": "Technical 72/100; News +0; Market sentiment -41."
     },
     {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 659.12,
-      "change24h": 5.628,
-      "volume24h": 104819993.91928,
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 1.00008,
+      "change24h": 0.015,
+      "volume24h": 141518398.833,
       "technical": {
-        "rsi": 68.2,
-        "ema9": 653.8634246714884,
-        "ema21": 647.0039307059503,
+        "rsi": 54.2,
+        "ema9": 1.0000734514263214,
+        "ema21": 1.0000722698490778,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.46,
-        "score": 65
+        "volumeRatio": 1.24,
+        "score": 53
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -41,
-      "combinedScore": 53,
+      "combinedScore": 47,
       "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -41."
+      "reason": "Technical 53/100; News +0; Market sentiment -41."
+    },
+    {
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 659.7,
+      "change24h": 7.204,
+      "volume24h": 93752957.03989,
+      "technical": {
+        "rsi": 59.1,
+        "ema9": 660.6440429692677,
+        "ema21": 658.7307216910209,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 1.55,
+        "score": 70
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -41,
+      "combinedScore": 56,
+      "signal": "WAIT",
+      "reason": "Technical 70/100; News +0; Market sentiment -41."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7417,
-      "change24h": -0.363,
-      "volume24h": 72118453.95645,
+      "price": 0.7575,
+      "change24h": 2.075,
+      "volume24h": 78148905.5784,
       "technical": {
-        "rsi": 64.9,
-        "ema9": 0.7386392054176265,
-        "ema21": 0.7354225969895196,
+        "rsi": 79.1,
+        "ema9": 0.755094319228061,
+        "ema21": 0.7507407291006448,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.44,
-        "score": 89
+        "volumeRatio": 0.78,
+        "score": 72
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -41,
-      "combinedScore": 65,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -41."
+      "combinedScore": 57,
+      "signal": "WAIT",
+      "reason": "Technical 72/100; News +0; Market sentiment -41."
+    },
+    {
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 434.6,
+      "change24h": 1.027,
+      "volume24h": 55658352.20713,
+      "technical": {
+        "rsi": 56.1,
+        "ema9": 434.4040286208205,
+        "ema21": 434.0660465622237,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 2.03,
+        "score": 70
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -41,
+      "combinedScore": 56,
+      "signal": "WAIT",
+      "reason": "Technical 70/100; News +0; Market sentiment -41."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.286,
-      "change24h": -3.095,
-      "volume24h": 52902818.0587,
+      "price": 2.315,
+      "change24h": 1.58,
+      "volume24h": 52941427.6963,
       "technical": {
-        "rsi": 72.5,
-        "ema9": 2.269477372470489,
-        "ema21": 2.2501984969639897,
-        "macdBull": true,
+        "rsi": 66.7,
+        "ema9": 2.302927960599563,
+        "ema21": 2.2957653640021163,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 3.4,
-        "score": 77
+        "volumeRatio": 0.41,
+        "score": 65
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -239,81 +269,79 @@
         }
       ],
       "marketSentiment": -41,
-      "combinedScore": 74,
+      "combinedScore": 68,
       "signal": "BUY",
-      "reason": "Technical 77/100; News +100; Market sentiment -41."
+      "reason": "Technical 65/100; News +100; Market sentiment -41."
     },
     {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 434.33,
-      "change24h": 0.254,
-      "volume24h": 51538995.53082,
+      "symbol": "RLUSDUSDT",
+      "coin": "RLUSD",
+      "price": 1.0012,
+      "change24h": 0.01,
+      "volume24h": 51071454.0015,
       "technical": {
-        "rsi": 64.0,
-        "ema9": 433.06830114571716,
-        "ema21": 430.94407016049087,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.23,
-        "score": 89
+        "rsi": 44.0,
+        "ema9": 1.001146463872107,
+        "ema21": 1.0011971850142787,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.31,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -41,
-      "combinedScore": 65,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -41."
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -41."
     },
     {
       "symbol": "NVDABUSDT",
       "coin": "NVDAB",
-      "price": 126.19,
-      "change24h": 6.194,
-      "volume24h": 48938705.26997,
+      "price": 128.35,
+      "change24h": 5.586,
+      "volume24h": 49253897.32102,
       "technical": {
-        "rsi": 62.7,
-        "ema9": 125.31156225663999,
-        "ema21": 124.66957775503036,
-        "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.57,
-        "score": 65
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -41,
-      "combinedScore": 53,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -41."
-    },
-    {
-      "symbol": "SOXLBUSDT",
-      "coin": "SOXLB",
-      "price": 37.94,
-      "change24h": 24.231,
-      "volume24h": 44779817.38813,
-      "technical": {
-        "rsi": 64.0,
-        "ema9": 37.16735213795984,
-        "ema21": 36.75346401328082,
+        "rsi": 72.4,
+        "ema9": 127.7796431777476,
+        "ema21": 127.0822653398055,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.72,
-        "score": 89
+        "volumeRatio": 2.39,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -41,
-      "combinedScore": 65,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -41."
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -41."
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 17 Dec 2026 08:17:35 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 17 Dec 2026 06:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 17 Dec 2026 05:14:29 +0000",
+      "source": "Cointelegraph",
+      "text": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’ Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly."
+    },
     {
       "title": "SEC staff says certain DeFi lending activities don’t require registration",
       "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -327,13 +355,6 @@
       "published": "Wed, 16 Dec 2026 23:54:23 +0000",
       "source": "Cointelegraph",
       "text": "Robinhood joins crypto firms seeking US national bank charters Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 16 Dec 2026 22:18:37 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
@@ -439,20 +460,6 @@
       "published": "Wed, 16 Dec 2026 01:55:33 +0000",
       "source": "Cointelegraph",
       "text": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts."
-    },
-    {
-      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 15 Dec 2026 22:02:20 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin dormant for 15 years moves at record pace: Galaxy The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks."
-    },
-    {
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 15 Dec 2026 21:47:40 +0000",
-      "source": "Cointelegraph",
-      "text": "WisdomTree secures SEC relief for tokenized ETF shares The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds."
     }
   ],
   "paper": {
@@ -608,26 +615,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "NVDABUSDT",
-        "side": "BUY",
-        "entry": 122.58,
-        "stopLoss": 120.7413,
-        "takeProfit": 126.2574,
-        "entryTime": "2026-12-16T14:47:53.837857+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "NEARUSDT",
-        "side": "BUY",
-        "entry": 2.239,
-        "stopLoss": 2.205415,
-        "takeProfit": 2.30617,
-        "entryTime": "2026-12-16T22:24:24.115889+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "BTCUSDT",
         "side": "BUY",
         "entry": 44881.68,
@@ -664,6 +651,16 @@
         "stopLoss": 37.3709,
         "takeProfit": 39.0782,
         "entryTime": "2026-12-17T02:37:10.305914+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "BUY",
+        "entry": 2.315,
+        "stopLoss": 2.280275,
+        "takeProfit": 2.38445,
+        "entryTime": "2026-12-17T08:50:21.047281+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -5270,6 +5267,32 @@
         "exitPrice": 659.12,
         "exitTime": "2026-12-17T02:37:10.305914+00:00",
         "pnlPercent": 3.818
+      },
+      {
+        "symbol": "NVDABUSDT",
+        "side": "BUY",
+        "entry": 122.58,
+        "stopLoss": 120.7413,
+        "takeProfit": 126.2574,
+        "entryTime": "2026-12-16T14:47:53.837857+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 128.35,
+        "exitTime": "2026-12-17T08:50:21.047281+00:00",
+        "pnlPercent": 4.707
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "BUY",
+        "entry": 2.239,
+        "stopLoss": 2.205415,
+        "takeProfit": 2.30617,
+        "entryTime": "2026-12-16T22:24:24.115889+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 2.315,
+        "exitTime": "2026-12-17T08:50:21.047281+00:00",
+        "pnlPercent": 3.394
       }
     ]
   },
