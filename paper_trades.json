@@ -161,31 +161,11 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "XRPUSDT",
-      "side": "BUY",
-      "entry": 0.7417,
-      "stopLoss": 0.7305745,
-      "takeProfit": 0.763951,
-      "entryTime": "2026-12-17T02:37:10.305914+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "BNBUSDT",
       "side": "BUY",
       "entry": 434.33,
       "stopLoss": 427.81505,
       "takeProfit": 447.3599,
-      "entryTime": "2026-12-17T02:37:10.305914+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "SOXLBUSDT",
-      "side": "BUY",
-      "entry": 37.94,
-      "stopLoss": 37.3709,
-      "takeProfit": 39.0782,
       "entryTime": "2026-12-17T02:37:10.305914+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
@@ -197,6 +177,16 @@
       "stopLoss": 2.280275,
       "takeProfit": 2.38445,
       "entryTime": "2026-12-17T08:50:21.047281+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "BUY",
+      "entry": 0.7683,
+      "stopLoss": 0.7567755,
+      "takeProfit": 0.791349,
+      "entryTime": "2026-12-17T15:26:12.614958+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -4829,6 +4819,32 @@
       "exitPrice": 2.315,
       "exitTime": "2026-12-17T08:50:21.047281+00:00",
       "pnlPercent": 3.394
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "BUY",
+      "entry": 0.7417,
+      "stopLoss": 0.7305745,
+      "takeProfit": 0.763951,
+      "entryTime": "2026-12-17T02:37:10.305914+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.7683,
+      "exitTime": "2026-12-17T15:26:12.614958+00:00",
+      "pnlPercent": 3.586
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "side": "BUY",
+      "entry": 37.94,
+      "stopLoss": 37.3709,
+      "takeProfit": 39.0782,
+      "entryTime": "2026-12-17T02:37:10.305914+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 42.57,
+      "exitTime": "2026-12-17T15:26:12.614958+00:00",
+      "pnlPercent": 12.203
     }
   ]
 }
