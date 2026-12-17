@@ -189,6 +189,46 @@
       "entryTime": "2026-12-17T19:52:12.956600+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "entry": 1466.82,
+      "stopLoss": 1488.8223,
+      "takeProfit": 1422.8154,
+      "entryTime": "2026-12-17T23:10:39.052419+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry": 57.13,
+      "stopLoss": 57.98695,
+      "takeProfit": 55.4161,
+      "entryTime": "2026-12-17T23:10:39.052419+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "side": "SELL",
+      "entry": 135.01,
+      "stopLoss": 137.03515,
+      "takeProfit": 130.9597,
+      "entryTime": "2026-12-17T23:10:39.052419+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "side": "SELL",
+      "entry": 41.71,
+      "stopLoss": 42.33565,
+      "takeProfit": 40.4587,
+      "entryTime": "2026-12-17T23:10:39.052419+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
     }
   ],
   "closed": [
