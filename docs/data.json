@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18 08:25:05 UTC",
+  "generatedAt": "2026-12-18 15:11:01 UTC",
   "interval": "15m candles",
   "marketSentiment": -43,
-  "overallNewsScore": 25,
+  "overallNewsScore": 26,
   "fearGreed": {
     "value": 10,
     "label": "Extreme Fear",
@@ -12,34 +12,41 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 44748.32,
-      "change24h": -0.935,
-      "volume24h": 1310493284.5972116,
+      "price": 44804.32,
+      "change24h": -1.965,
+      "volume24h": 1241277102.7157288,
       "technical": {
-        "rsi": 44.8,
-        "ema9": 44820.32026296609,
-        "ema21": 44850.7597869268,
+        "rsi": 57.0,
+        "ema9": 44450.86931692421,
+        "ema21": 44449.28418375284,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 3.25,
-        "score": 30
+        "emaBull": true,
+        "volumeRatio": 5.64,
+        "score": 84
       },
-      "newsScore": 0,
+      "newsScore": -10,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 18 Dec 2026 14:43:56 +0000",
+          "source": "Cointelegraph",
+          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
+          "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+          "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 18 Dec 2026 09:54:19 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks."
+        },
         {
           "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
           "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "published": "Fri, 18 Dec 2026 07:24:15 +0000",
           "source": "Cointelegraph",
           "text": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
-        },
-        {
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 18 Dec 2026 06:00:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
         },
         {
           "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
@@ -54,38 +61,38 @@
           "published": "Thu, 17 Dec 2026 17:35:38 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions."
-        },
-        {
-          "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-          "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 17 Dec 2026 13:13:17 +0000",
-          "source": "Cointelegraph",
-          "text": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027."
         }
       ],
       "marketSentiment": -43,
-      "combinedScore": 36,
+      "combinedScore": 61,
       "signal": "WAIT",
-      "reason": "Technical 30/100; News +0; Market sentiment -43."
+      "reason": "Technical 84/100; News -10; Market sentiment -43."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1431.43,
-      "change24h": 1.718,
-      "volume24h": 722113523.929426,
+      "price": 1462.72,
+      "change24h": -1.016,
+      "volume24h": 621437130.324931,
       "technical": {
-        "rsi": 44.0,
-        "ema9": 1430.6377356464468,
-        "ema21": 1432.7814681639616,
+        "rsi": 69.0,
+        "ema9": 1444.1716137444955,
+        "ema21": 1438.8114011329585,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 1.2,
-        "score": 35
+        "emaBull": true,
+        "volumeRatio": 5.41,
+        "score": 84
       },
-      "newsScore": 38,
+      "newsScore": 29,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+          "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 18 Dec 2026 12:00:07 +0000",
+          "source": "Cointelegraph",
+          "text": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum."
+        },
         {
           "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
           "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -113,34 +120,50 @@
           "published": "Thu, 17 Dec 2026 20:05:06 +0000",
           "source": "Cointelegraph",
           "text": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
-        },
-        {
-          "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-          "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 17 Dec 2026 13:13:17 +0000",
-          "source": "Cointelegraph",
-          "text": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027."
         }
       ],
       "marketSentiment": -43,
-      "combinedScore": 44,
+      "combinedScore": 67,
+      "signal": "BUY",
+      "reason": "Technical 84/100; News +29; Market sentiment -43."
+    },
+    {
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 0.9996,
+      "change24h": -0.047,
+      "volume24h": 154870887.22952,
+      "technical": {
+        "rsi": 40.8,
+        "ema9": 0.9996089184759,
+        "ema21": 0.9996964420584379,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 1.09,
+        "score": 35
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 38,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +38; Market sentiment -43."
+      "reason": "Technical 35/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 55.5,
-      "change24h": -1.438,
-      "volume24h": 162358364.50186,
+      "price": 55.52,
+      "change24h": -3.561,
+      "volume24h": 151658062.7478,
       "technical": {
-        "rsi": 39.1,
-        "ema9": 55.64131393043382,
-        "ema21": 55.73872361904349,
+        "rsi": 55.9,
+        "ema9": 55.28578136165028,
+        "ema21": 55.27378229368299,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 1.28,
-        "score": 35
+        "emaBull": true,
+        "volumeRatio": 6.05,
+        "score": 84
       },
       "newsScore": 0,
       "newsCount": 2,
@@ -161,186 +184,206 @@
         }
       ],
       "marketSentiment": -43,
-      "combinedScore": 38,
+      "combinedScore": 63,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -43."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 1.00016,
-      "change24h": 0.008,
-      "volume24h": 160471240.77025,
-      "technical": {
-        "rsi": 50.5,
-        "ema9": 1.0001983848979563,
-        "ema21": 1.000157455981779,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.72,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -43."
+      "reason": "Technical 84/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7597,
-      "change24h": 0.343,
-      "volume24h": 112502730.52344,
+      "price": 0.761,
+      "change24h": -1.616,
+      "volume24h": 107326579.23941,
       "technical": {
-        "rsi": 39.4,
-        "ema9": 0.7616510036452546,
-        "ema21": 0.7632361407174094,
+        "rsi": 55.5,
+        "ema9": 0.7564321437022274,
+        "ema21": 0.7572692766339397,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.65,
-        "score": 35
+        "volumeRatio": 3.7,
+        "score": 54
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -43,
-      "combinedScore": 38,
+      "combinedScore": 48,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -43."
-    },
-    {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 642.9,
-      "change24h": -2.458,
-      "volume24h": 72288031.55348,
-      "technical": {
-        "rsi": 35.5,
-        "ema9": 646.2270959999519,
-        "ema21": 648.5440811453008,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 3.46,
-        "score": 30
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 36,
-      "signal": "WAIT",
-      "reason": "Technical 30/100; News +0; Market sentiment -43."
-    },
-    {
-      "symbol": "NVDABUSDT",
-      "coin": "NVDAB",
-      "price": 135.03,
-      "change24h": 5.303,
-      "volume24h": 57438563.45236,
-      "technical": {
-        "rsi": 56.5,
-        "ema9": 134.12761297496098,
-        "ema21": 134.13371888049932,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 1.57,
-        "score": 64
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 53,
-      "signal": "WAIT",
-      "reason": "Technical 64/100; News +0; Market sentiment -43."
-    },
-    {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 432.5,
-      "change24h": -0.369,
-      "volume24h": 56935683.26424,
-      "technical": {
-        "rsi": 41.9,
-        "ema9": 432.3394162857582,
-        "ema21": 433.2521010662874,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.88,
-        "score": 35
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 38,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -43."
+      "reason": "Technical 54/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "RLUSDUSDT",
       "coin": "RLUSD",
-      "price": 1.0012,
+      "price": 1.001,
       "change24h": 0.0,
-      "volume24h": 54453867.8696,
+      "volume24h": 67749482.7876,
       "technical": {
-        "rsi": 43.2,
-        "ema9": 1.00121113241409,
-        "ema21": 1.0012792811609585,
+        "rsi": 40.2,
+        "ema9": 1.0010367282456336,
+        "ema21": 1.0010832787953858,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.06,
-        "score": 11
+        "volumeRatio": 4.08,
+        "score": 16
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -43,
-      "combinedScore": 26,
+      "combinedScore": 29,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -43."
+      "reason": "Technical 16/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 649.6,
+      "change24h": -3.905,
+      "volume24h": 66687138.43258,
+      "technical": {
+        "rsi": 59.7,
+        "ema9": 644.8956860385501,
+        "ema21": 643.4681787668883,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 5.78,
+        "score": 84
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 63,
+      "signal": "WAIT",
+      "reason": "Technical 84/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "UUSDT",
+      "coin": "U",
+      "price": 1.00092,
+      "change24h": -0.007,
+      "volume24h": 57835018.77824,
+      "technical": {
+        "rsi": 40.1,
+        "ema9": 1.000796798451971,
+        "ema21": 1.000864612367449,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 2.72,
+        "score": 16
+      },
+      "newsScore": 0,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+          "link": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
+          "published": "Wed, 16 Dec 2026 21:13:58 +0000",
+          "source": "CoinDesk",
+          "text": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off The incoming Speaker of the House, Hakeem Jeffries, circulated a document that he says will form the backbone of the new legislative agenda for AI."
+        }
+      ],
+      "marketSentiment": -43,
+      "combinedScore": 29,
+      "signal": "SELL",
+      "reason": "Technical 16/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "HYPEUSDT",
       "coin": "HYPE",
-      "price": 63.2,
-      "change24h": -3.467,
-      "volume24h": 53172002.61048,
+      "price": 64.17,
+      "change24h": -3.037,
+      "volume24h": 54833239.77148,
       "technical": {
-        "rsi": 44.7,
-        "ema9": 63.40645342918329,
-        "ema21": 63.33009568580893,
-        "macdBull": true,
+        "rsi": 50.7,
+        "ema9": 63.83230455294697,
+        "ema21": 63.771534515095475,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.96,
-        "score": 65
+        "volumeRatio": 1.64,
+        "score": 48
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -43,
-      "combinedScore": 53,
+      "combinedScore": 45,
       "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -43."
+      "reason": "Technical 48/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "coin": "SOXLB",
+      "price": 40.61,
+      "change24h": -4.425,
+      "volume24h": 49142312.29845,
+      "technical": {
+        "rsi": 41.7,
+        "ema9": 42.549649718726364,
+        "ema21": 42.53793556551042,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 4.02,
+        "score": 36
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 39,
+      "signal": "WAIT",
+      "reason": "Technical 36/100; News +0; Market sentiment -43."
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 14:43:56 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Bitget secures Dubai license for spot and margin crypto trading",
+      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 14:35:31 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitget secures Dubai license for spot and margin crypto trading Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval."
+    },
+    {
+      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+      "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 13:51:47 +0000",
+      "source": "Cointelegraph",
+      "text": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE."
+    },
+    {
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 12:00:07 +0000",
+      "source": "Cointelegraph",
+      "text": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum."
+    },
+    {
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 11:03:17 +0000",
+      "source": "Cointelegraph",
+      "text": "OKX credits regulated derivatives for its European volume surge Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region."
+    },
+    {
+      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 09:54:19 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks."
+    },
     {
       "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
       "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Fri, 18 Dec 2026 07:24:15 +0000",
       "source": "Cointelegraph",
       "text": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 06:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
@@ -432,41 +475,6 @@
       "published": "Thu, 17 Dec 2026 13:00:00 +0000",
       "source": "Cointelegraph",
       "text": "Tokenized stocks find an unlikely growth engine in memecoins A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes."
-    },
-    {
-      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-      "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 12:30:46 +0000",
-      "source": "Cointelegraph",
-      "text": "Fireblocks claims its security tool prevented $500M in potential crypto theft Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September."
-    },
-    {
-      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 11:39:11 +0000",
-      "source": "Cointelegraph",
-      "text": "Solana co-founder eyes quantum-resistant block finality in Q1 2027 The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions."
-    },
-    {
-      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-      "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 10:51:54 +0000",
-      "source": "Cointelegraph",
-      "text": "EU adopts 22nd Russia sanctions package targeting crypto firms The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan."
-    },
-    {
-      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-      "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 09:26:02 +0000",
-      "source": "Cointelegraph",
-      "text": "Zcash activates quantum-resistant payments in latest network upgrade Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool."
-    },
-    {
-      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 08:17:35 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision."
     }
   ],
   "paper": {
