@@ -191,16 +191,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "ZECUSDT",
-      "side": "SELL",
-      "entry": 654.6,
-      "stopLoss": 664.419,
-      "takeProfit": 634.962,
-      "entryTime": "2026-12-18T02:16:36.857442+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "NVDABUSDT",
       "side": "BUY",
       "entry": 139.39,
@@ -217,6 +207,26 @@
       "stopLoss": 44.3447,
       "takeProfit": 46.3706,
       "entryTime": "2026-12-18T19:44:47.669902+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "BUY",
+      "entry": 1517.11,
+      "stopLoss": 1494.35335,
+      "takeProfit": 1562.6233,
+      "entryTime": "2026-12-18T23:07:07.996448+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "BUY",
+      "entry": 673.7,
+      "stopLoss": 663.5945,
+      "takeProfit": 693.911,
+      "entryTime": "2026-12-18T23:07:07.996448+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -4940,6 +4950,19 @@
       "exitPrice": 45.02,
       "exitTime": "2026-12-18T19:44:47.669902+00:00",
       "pnlPercent": -7.936
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SELL",
+      "entry": 654.6,
+      "stopLoss": 664.419,
+      "takeProfit": 634.962,
+      "entryTime": "2026-12-18T02:16:36.857442+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 673.7,
+      "exitTime": "2026-12-18T23:07:07.996448+00:00",
+      "pnlPercent": -2.918
     }
   ]
 }
