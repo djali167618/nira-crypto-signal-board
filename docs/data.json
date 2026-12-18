@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18 15:11:01 UTC",
+  "generatedAt": "2026-12-18 19:44:47 UTC",
   "interval": "15m candles",
   "marketSentiment": -43,
   "overallNewsScore": 26,
@@ -12,21 +12,28 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 44804.32,
-      "change24h": -1.965,
-      "volume24h": 1241277102.7157288,
+      "price": 45710.98,
+      "change24h": -0.565,
+      "volume24h": 1241260828.0524428,
       "technical": {
-        "rsi": 57.0,
-        "ema9": 44450.86931692421,
-        "ema21": 44449.28418375284,
+        "rsi": 62.1,
+        "ema9": 45709.958389798514,
+        "ema21": 45423.027862185394,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 5.64,
-        "score": 84
+        "volumeRatio": 0.51,
+        "score": 89
       },
       "newsScore": -10,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+          "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 18 Dec 2026 17:40:44 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995."
+        },
         {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -54,34 +61,27 @@
           "published": "Fri, 18 Dec 2026 00:18:02 +0000",
           "source": "Cointelegraph",
           "text": "Block agrees to $964M penalty over Cash App anti-money laundering failures Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform."
-        },
-        {
-          "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-          "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 17 Dec 2026 17:35:38 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions."
         }
       ],
       "marketSentiment": -43,
-      "combinedScore": 61,
+      "combinedScore": 64,
       "signal": "WAIT",
-      "reason": "Technical 84/100; News -10; Market sentiment -43."
+      "reason": "Technical 89/100; News -10; Market sentiment -43."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1462.72,
-      "change24h": -1.016,
-      "volume24h": 621437130.324931,
+      "price": 1501.57,
+      "change24h": 0.81,
+      "volume24h": 621622374.136229,
       "technical": {
-        "rsi": 69.0,
-        "ema9": 1444.1716137444955,
-        "ema21": 1438.8114011329585,
-        "macdBull": true,
+        "rsi": 62.6,
+        "ema9": 1498.2460850945056,
+        "ema21": 1486.57768721402,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 5.41,
-        "score": 84
+        "volumeRatio": 0.73,
+        "score": 65
       },
       "newsScore": 29,
       "newsCount": 5,
@@ -123,47 +123,24 @@
         }
       ],
       "marketSentiment": -43,
-      "combinedScore": 67,
-      "signal": "BUY",
-      "reason": "Technical 84/100; News +29; Market sentiment -43."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 0.9996,
-      "change24h": -0.047,
-      "volume24h": 154870887.22952,
-      "technical": {
-        "rsi": 40.8,
-        "ema9": 0.9996089184759,
-        "ema21": 0.9996964420584379,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 1.09,
-        "score": 35
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 38,
+      "combinedScore": 58,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -43."
+      "reason": "Technical 65/100; News +29; Market sentiment -43."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 55.52,
-      "change24h": -3.561,
-      "volume24h": 151658062.7478,
+      "price": 57.92,
+      "change24h": 0.312,
+      "volume24h": 173579550.18041,
       "technical": {
-        "rsi": 55.9,
-        "ema9": 55.28578136165028,
-        "ema21": 55.27378229368299,
+        "rsi": 69.6,
+        "ema9": 57.5697369739575,
+        "ema21": 56.95543296458201,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 6.05,
-        "score": 84
+        "volumeRatio": 1.19,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 2,
@@ -184,158 +161,180 @@
         }
       ],
       "marketSentiment": -43,
-      "combinedScore": 63,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 0.99971,
+      "change24h": -0.03,
+      "volume24h": 162693301.80427,
+      "technical": {
+        "rsi": 52.1,
+        "ema9": 0.9997340878291903,
+        "ema21": 0.999708236071791,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.68,
+        "score": 77
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 59,
       "signal": "WAIT",
-      "reason": "Technical 84/100; News +0; Market sentiment -43."
+      "reason": "Technical 77/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.761,
-      "change24h": -1.616,
-      "volume24h": 107326579.23941,
+      "price": 0.7725,
+      "change24h": -1.05,
+      "volume24h": 102614592.96735,
       "technical": {
-        "rsi": 55.5,
-        "ema9": 0.7564321437022274,
-        "ema21": 0.7572692766339397,
+        "rsi": 60.4,
+        "ema9": 0.7694066925044248,
+        "ema21": 0.7662810985905094,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 3.7,
-        "score": 54
+        "emaBull": true,
+        "volumeRatio": 0.8,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -43,
-      "combinedScore": 48,
-      "signal": "WAIT",
-      "reason": "Technical 54/100; News +0; Market sentiment -43."
-    },
-    {
-      "symbol": "RLUSDUSDT",
-      "coin": "RLUSD",
-      "price": 1.001,
-      "change24h": 0.0,
-      "volume24h": 67749482.7876,
-      "technical": {
-        "rsi": 40.2,
-        "ema9": 1.0010367282456336,
-        "ema21": 1.0010832787953858,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 4.08,
-        "score": 16
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 29,
-      "signal": "SELL",
-      "reason": "Technical 16/100; News +0; Market sentiment -43."
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 649.6,
-      "change24h": -3.905,
-      "volume24h": 66687138.43258,
+      "price": 663.2,
+      "change24h": -1.792,
+      "volume24h": 64010789.68449,
       "technical": {
-        "rsi": 59.7,
-        "ema9": 644.8956860385501,
-        "ema21": 643.4681787668883,
-        "macdBull": true,
+        "rsi": 54.9,
+        "ema9": 660.9812464684804,
+        "ema21": 658.4772120861916,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 5.78,
-        "score": 84
+        "volumeRatio": 0.28,
+        "score": 53
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -43,
-      "combinedScore": 63,
+      "combinedScore": 47,
       "signal": "WAIT",
-      "reason": "Technical 84/100; News +0; Market sentiment -43."
+      "reason": "Technical 53/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "coin": "RLUSD",
+      "price": 1.0009,
+      "change24h": -0.02,
+      "volume24h": 61220458.6402,
+      "technical": {
+        "rsi": 52.3,
+        "ema9": 1.0009330375013425,
+        "ema21": 1.0009609118804688,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 22.42,
+        "score": 52
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 47,
+      "signal": "WAIT",
+      "reason": "Technical 52/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "UUSDT",
       "coin": "U",
-      "price": 1.00092,
-      "change24h": -0.007,
-      "volume24h": 57835018.77824,
+      "price": 1.00079,
+      "change24h": -0.015,
+      "volume24h": 53765629.44273,
       "technical": {
-        "rsi": 40.1,
-        "ema9": 1.000796798451971,
-        "ema21": 1.000864612367449,
+        "rsi": 48.7,
+        "ema9": 1.0008711741252645,
+        "ema21": 1.0008836632318947,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 2.72,
-        "score": 16
-      },
-      "newsScore": 0,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
-          "link": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
-          "published": "Wed, 16 Dec 2026 21:13:58 +0000",
-          "source": "CoinDesk",
-          "text": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off The incoming Speaker of the House, Hakeem Jeffries, circulated a document that he says will form the backbone of the new legislative agenda for AI."
-        }
-      ],
-      "marketSentiment": -43,
-      "combinedScore": 29,
-      "signal": "SELL",
-      "reason": "Technical 16/100; News +0; Market sentiment -43."
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "coin": "HYPE",
-      "price": 64.17,
-      "change24h": -3.037,
-      "volume24h": 54833239.77148,
-      "technical": {
-        "rsi": 50.7,
-        "ema9": 63.83230455294697,
-        "ema21": 63.771534515095475,
-        "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 1.64,
-        "score": 48
+        "volumeRatio": 0.82,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -43,
-      "combinedScore": 45,
-      "signal": "WAIT",
-      "reason": "Technical 48/100; News +0; Market sentiment -43."
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "coin": "NVDAB",
+      "price": 139.39,
+      "change24h": 1.08,
+      "volume24h": 49721549.44293,
+      "technical": {
+        "rsi": 63.2,
+        "ema9": 139.00418889694618,
+        "ema21": 138.26868849718883,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.08,
+        "score": 89
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "SOXLBUSDT",
       "coin": "SOXLB",
-      "price": 40.61,
-      "change24h": -4.425,
-      "volume24h": 49142312.29845,
+      "price": 45.02,
+      "change24h": 1.557,
+      "volume24h": 49286316.69195,
       "technical": {
-        "rsi": 41.7,
-        "ema9": 42.549649718726364,
-        "ema21": 42.53793556551042,
-        "macdBull": false,
+        "rsi": 62.9,
+        "ema9": 44.75833509820619,
+        "ema21": 44.07259746604536,
+        "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 4.02,
-        "score": 36
+        "volumeRatio": 0.11,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -43,
-      "combinedScore": 39,
-      "signal": "WAIT",
-      "reason": "Technical 36/100; News +0; Market sentiment -43."
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -43."
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 17:40:44 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995."
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -468,13 +467,6 @@
       "published": "Thu, 17 Dec 2026 13:13:17 +0000",
       "source": "Cointelegraph",
       "text": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027."
-    },
-    {
-      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-      "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 13:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Tokenized stocks find an unlikely growth engine in memecoins A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes."
     }
   ],
   "paper": {
@@ -660,41 +652,11 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "ETHUSDT",
-        "side": "SELL",
-        "entry": 1466.82,
-        "stopLoss": 1488.8223,
-        "takeProfit": 1422.8154,
-        "entryTime": "2026-12-17T23:10:39.052419+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "SOLUSDT",
         "side": "SELL",
         "entry": 57.13,
         "stopLoss": 57.98695,
         "takeProfit": 55.4161,
-        "entryTime": "2026-12-17T23:10:39.052419+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "NVDABUSDT",
-        "side": "SELL",
-        "entry": 135.01,
-        "stopLoss": 137.03515,
-        "takeProfit": 130.9597,
-        "entryTime": "2026-12-17T23:10:39.052419+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "SOXLBUSDT",
-        "side": "SELL",
-        "entry": 41.71,
-        "stopLoss": 42.33565,
-        "takeProfit": 40.4587,
         "entryTime": "2026-12-17T23:10:39.052419+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
@@ -706,6 +668,26 @@
         "stopLoss": 664.419,
         "takeProfit": 634.962,
         "entryTime": "2026-12-18T02:16:36.857442+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "NVDABUSDT",
+        "side": "BUY",
+        "entry": 139.39,
+        "stopLoss": 137.29915,
+        "takeProfit": 143.5717,
+        "entryTime": "2026-12-18T19:44:47.669902+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "SOXLBUSDT",
+        "side": "BUY",
+        "entry": 45.02,
+        "stopLoss": 44.3447,
+        "takeProfit": 46.3706,
+        "entryTime": "2026-12-18T19:44:47.669902+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -5390,6 +5372,45 @@
         "exitPrice": 62.86,
         "exitTime": "2026-12-18T02:16:36.857442+00:00",
         "pnlPercent": 3.367
+      },
+      {
+        "symbol": "ETHUSDT",
+        "side": "SELL",
+        "entry": 1466.82,
+        "stopLoss": 1488.8223,
+        "takeProfit": 1422.8154,
+        "entryTime": "2026-12-17T23:10:39.052419+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 1501.57,
+        "exitTime": "2026-12-18T19:44:47.669902+00:00",
+        "pnlPercent": -2.369
+      },
+      {
+        "symbol": "NVDABUSDT",
+        "side": "SELL",
+        "entry": 135.01,
+        "stopLoss": 137.03515,
+        "takeProfit": 130.9597,
+        "entryTime": "2026-12-17T23:10:39.052419+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 139.39,
+        "exitTime": "2026-12-18T19:44:47.669902+00:00",
+        "pnlPercent": -3.244
+      },
+      {
+        "symbol": "SOXLBUSDT",
+        "side": "SELL",
+        "entry": 41.71,
+        "stopLoss": 42.33565,
+        "takeProfit": 40.4587,
+        "entryTime": "2026-12-17T23:10:39.052419+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 45.02,
+        "exitTime": "2026-12-18T19:44:47.669902+00:00",
+        "pnlPercent": -7.936
       }
     ]
   },

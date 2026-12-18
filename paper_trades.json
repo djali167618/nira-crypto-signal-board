@@ -181,41 +181,11 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "ETHUSDT",
-      "side": "SELL",
-      "entry": 1466.82,
-      "stopLoss": 1488.8223,
-      "takeProfit": 1422.8154,
-      "entryTime": "2026-12-17T23:10:39.052419+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "SOLUSDT",
       "side": "SELL",
       "entry": 57.13,
       "stopLoss": 57.98695,
       "takeProfit": 55.4161,
-      "entryTime": "2026-12-17T23:10:39.052419+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "NVDABUSDT",
-      "side": "SELL",
-      "entry": 135.01,
-      "stopLoss": 137.03515,
-      "takeProfit": 130.9597,
-      "entryTime": "2026-12-17T23:10:39.052419+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "SOXLBUSDT",
-      "side": "SELL",
-      "entry": 41.71,
-      "stopLoss": 42.33565,
-      "takeProfit": 40.4587,
       "entryTime": "2026-12-17T23:10:39.052419+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
@@ -227,6 +197,26 @@
       "stopLoss": 664.419,
       "takeProfit": 634.962,
       "entryTime": "2026-12-18T02:16:36.857442+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "side": "BUY",
+      "entry": 139.39,
+      "stopLoss": 137.29915,
+      "takeProfit": 143.5717,
+      "entryTime": "2026-12-18T19:44:47.669902+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "side": "BUY",
+      "entry": 45.02,
+      "stopLoss": 44.3447,
+      "takeProfit": 46.3706,
+      "entryTime": "2026-12-18T19:44:47.669902+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -4911,6 +4901,45 @@
       "exitPrice": 62.86,
       "exitTime": "2026-12-18T02:16:36.857442+00:00",
       "pnlPercent": 3.367
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "entry": 1466.82,
+      "stopLoss": 1488.8223,
+      "takeProfit": 1422.8154,
+      "entryTime": "2026-12-17T23:10:39.052419+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 1501.57,
+      "exitTime": "2026-12-18T19:44:47.669902+00:00",
+      "pnlPercent": -2.369
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "side": "SELL",
+      "entry": 135.01,
+      "stopLoss": 137.03515,
+      "takeProfit": 130.9597,
+      "entryTime": "2026-12-17T23:10:39.052419+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 139.39,
+      "exitTime": "2026-12-18T19:44:47.669902+00:00",
+      "pnlPercent": -3.244
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "side": "SELL",
+      "entry": 41.71,
+      "stopLoss": 42.33565,
+      "takeProfit": 40.4587,
+      "entryTime": "2026-12-17T23:10:39.052419+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 45.02,
+      "exitTime": "2026-12-18T19:44:47.669902+00:00",
+      "pnlPercent": -7.936
     }
   ]
 }
