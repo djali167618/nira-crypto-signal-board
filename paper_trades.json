@@ -199,6 +199,66 @@
       "entryTime": "2026-12-19T07:43:18.921442+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "entry": 46833.91,
+      "stopLoss": 47536.41865,
+      "takeProfit": 45428.8927,
+      "entryTime": "2026-12-19T17:51:54.260941+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "entry": 1543.87,
+      "stopLoss": 1567.02805,
+      "takeProfit": 1497.5539,
+      "entryTime": "2026-12-19T17:51:54.260941+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry": 59.5,
+      "stopLoss": 60.3925,
+      "takeProfit": 57.715,
+      "entryTime": "2026-12-19T17:51:54.260941+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "SELL",
+      "entry": 0.7872,
+      "stopLoss": 0.799008,
+      "takeProfit": 0.763584,
+      "entryTime": "2026-12-19T17:51:54.260941+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "MMTUSDT",
+      "side": "SELL",
+      "entry": 0.1844,
+      "stopLoss": 0.187166,
+      "takeProfit": 0.178868,
+      "entryTime": "2026-12-19T17:51:54.260941+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "side": "SELL",
+      "entry": 4.1e-06,
+      "stopLoss": 4.1615e-06,
+      "takeProfit": 3.977e-06,
+      "entryTime": "2026-12-19T17:51:54.260941+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
     }
   ],
   "closed": [
