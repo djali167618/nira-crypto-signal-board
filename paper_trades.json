@@ -241,22 +241,32 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "MMTUSDT",
-      "side": "SELL",
-      "entry": 0.1844,
-      "stopLoss": 0.187166,
-      "takeProfit": 0.178868,
-      "entryTime": "2026-12-19T17:51:54.260941+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "PEPEUSDT",
       "side": "SELL",
       "entry": 4.1e-06,
       "stopLoss": 4.1615e-06,
       "takeProfit": 3.977e-06,
       "entryTime": "2026-12-19T17:51:54.260941+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "MMTUSDT",
+      "side": "SELL",
+      "entry": 0.1683,
+      "stopLoss": 0.1708245,
+      "takeProfit": 0.163251,
+      "entryTime": "2026-12-19T23:28:46.982967+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ENAUSDT",
+      "side": "BUY",
+      "entry": 0.135,
+      "stopLoss": 0.132975,
+      "takeProfit": 0.13905,
+      "entryTime": "2026-12-19T23:28:46.982967+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -5058,6 +5068,19 @@
       "exitPrice": 1570.25,
       "exitTime": "2026-12-19T07:43:18.921442+00:00",
       "pnlPercent": 3.503
+    },
+    {
+      "symbol": "MMTUSDT",
+      "side": "SELL",
+      "entry": 0.1844,
+      "stopLoss": 0.187166,
+      "takeProfit": 0.178868,
+      "entryTime": "2026-12-19T17:51:54.260941+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.1683,
+      "exitTime": "2026-12-19T23:28:46.982967+00:00",
+      "pnlPercent": 8.731
     }
   ]
 }
