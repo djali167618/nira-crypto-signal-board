@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20 08:03:25 UTC",
+  "generatedAt": "2026-12-20 14:21:29 UTC",
   "interval": "15m candles",
   "marketSentiment": -38,
   "overallNewsScore": 30,
@@ -12,25 +12,32 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 46518.38,
-      "change24h": -1.7,
-      "volume24h": 578929462.0578672,
+      "price": 46540.0,
+      "change24h": -1.642,
+      "volume24h": 681488941.1531197,
       "technical": {
-        "rsi": 47.2,
-        "ema9": 46526.92853313311,
-        "ema21": 46566.38976298904,
+        "rsi": 45.6,
+        "ema9": 46813.380990351754,
+        "ema21": 46694.47586835882,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.55,
-        "score": 47
+        "emaBull": true,
+        "volumeRatio": 6.6,
+        "score": 72
       },
       "newsScore": -10,
       "newsCount": 5,
       "news": [
         {
+          "title": "How the fight against financial crime is helping criminals",
+          "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Sun, 20 Dec 2026 14:00:00 +0000",
+          "source": "Cointelegraph",
+          "text": "How the fight against financial crime is helping criminals A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk."
+        },
+        {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 18 Dec 2026 21:58:56 +0000",
+          "published": "Sun, 20 Dec 2026 12:15:00 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
         },
@@ -54,38 +61,38 @@
           "published": "Fri, 18 Dec 2026 09:54:19 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks."
-        },
-        {
-          "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-          "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 18 Dec 2026 07:24:15 +0000",
-          "source": "Cointelegraph",
-          "text": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
         }
       ],
       "marketSentiment": -38,
-      "combinedScore": 43,
+      "combinedScore": 56,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News -10; Market sentiment -38."
+      "reason": "Technical 72/100; News -10; Market sentiment -38."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1550.63,
-      "change24h": -1.734,
-      "volume24h": 297675302.61706,
+      "price": 1540.56,
+      "change24h": -1.428,
+      "volume24h": 330072128.708774,
       "technical": {
-        "rsi": 51.7,
-        "ema9": 1548.2284735533317,
-        "ema21": 1549.0648188587984,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.57,
-        "score": 47
+        "rsi": 37.4,
+        "ema9": 1556.8254023577674,
+        "ema21": 1554.9303556006323,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 8.64,
+        "score": 36
       },
-      "newsScore": 42,
+      "newsScore": 48,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+          "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Sun, 20 Dec 2026 09:05:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Ethereum wallets should be quantum-safe without moving funds in 2027 Developers have scheduled two upgrades for the Hegótá fork next year"
+        },
         {
           "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
           "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -113,37 +120,30 @@
           "published": "Thu, 17 Dec 2026 21:44:08 +0000",
           "source": "Cointelegraph",
           "text": "Base forms quantum security group with Coinbase, Ledger and Uniswap The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades."
-        },
-        {
-          "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-          "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 17 Dec 2026 20:05:06 +0000",
-          "source": "Cointelegraph",
-          "text": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
         }
       ],
       "marketSentiment": -38,
-      "combinedScore": 51,
+      "combinedScore": 46,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +42; Market sentiment -38."
+      "reason": "Technical 36/100; News +48; Market sentiment -38."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 59.69,
-      "change24h": -0.979,
-      "volume24h": 115732382.73727,
+      "price": 60.49,
+      "change24h": 0.199,
+      "volume24h": 129576203.20436,
       "technical": {
-        "rsi": 55.2,
-        "ema9": 59.56137101363773,
-        "ema21": 59.55593819947732,
+        "rsi": 54.2,
+        "ema9": 60.59113961903273,
+        "ema21": 60.241763194357596,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.91,
-        "score": 89
+        "volumeRatio": 7.79,
+        "score": 72
       },
       "newsScore": 0,
-      "newsCount": 2,
+      "newsCount": 1,
       "news": [
         {
           "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
@@ -151,125 +151,26 @@
           "published": "Thu, 17 Dec 2026 20:05:06 +0000",
           "source": "Cointelegraph",
           "text": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
-        },
-        {
-          "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-          "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 17 Dec 2026 11:39:11 +0000",
-          "source": "Cointelegraph",
-          "text": "Solana co-founder eyes quantum-resistant block finality in Q1 2027 The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions."
         }
       ],
       "marketSentiment": -38,
-      "combinedScore": 66,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -38."
-    },
-    {
-      "symbol": "MMTUSDT",
-      "coin": "MMT",
-      "price": 0.1538,
-      "change24h": -11.098,
-      "volume24h": 56878534.56516,
-      "technical": {
-        "rsi": 37.0,
-        "ema9": 0.15592950964084437,
-        "ema21": 0.15943239458568667,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.28,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 27,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -38."
+      "combinedScore": 57,
+      "signal": "WAIT",
+      "reason": "Technical 72/100; News +0; Market sentiment -38."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99946,
-      "change24h": -0.027,
-      "volume24h": 52859933.02954,
+      "price": 0.99971,
+      "change24h": 0.041,
+      "volume24h": 56191986.90305,
       "technical": {
-        "rsi": 52.1,
-        "ema9": 0.9994154573914252,
-        "ema21": 0.9994202704960917,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.25,
-        "score": 47
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 45,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -38."
-    },
-    {
-      "symbol": "ENAUSDT",
-      "coin": "ENA",
-      "price": 0.1268,
-      "change24h": 2.093,
-      "volume24h": 50739663.809795,
-      "technical": {
-        "rsi": 32.4,
-        "ema9": 0.12778409803753746,
-        "ema21": 0.1288773833914611,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.03,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 27,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -38."
-    },
-    {
-      "symbol": "XRPUSDT",
-      "coin": "XRP",
-      "price": 0.7835,
-      "change24h": -2.001,
-      "volume24h": 44920430.98065,
-      "technical": {
-        "rsi": 49.1,
-        "ema9": 0.7826415605967572,
-        "ema21": 0.7832955520041258,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.92,
-        "score": 47
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 45,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -38."
-    },
-    {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 668.1,
-      "change24h": -2.553,
-      "volume24h": 43235266.9455,
-      "technical": {
-        "rsi": 50.0,
-        "ema9": 668.1533088460106,
-        "ema21": 667.7932087938773,
+        "rsi": 73.2,
+        "ema9": 0.9996191343832419,
+        "ema21": 0.9995480388360823,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.44,
+        "volumeRatio": 3.76,
         "score": 77
       },
       "newsScore": 0,
@@ -281,18 +182,110 @@
       "reason": "Technical 77/100; News +0; Market sentiment -38."
     },
     {
-      "symbol": "INITUSDT",
-      "coin": "INIT",
-      "price": 0.30058,
-      "change24h": -6.754,
-      "volume24h": 30957966.744571,
+      "symbol": "ENAUSDT",
+      "coin": "ENA",
+      "price": 0.1274,
+      "change24h": 2.576,
+      "volume24h": 53490138.691461,
       "technical": {
-        "rsi": 56.7,
-        "ema9": 0.2925524643203101,
-        "ema21": 0.29064749756217323,
+        "rsi": 47.3,
+        "ema9": 0.1272704564609483,
+        "ema21": 0.12696503492846534,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 1.46,
+        "volumeRatio": 9.13,
+        "score": 72
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -38,
+      "combinedScore": 57,
+      "signal": "WAIT",
+      "reason": "Technical 72/100; News +0; Market sentiment -38."
+    },
+    {
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 687.7,
+      "change24h": 3.042,
+      "volume24h": 52243667.18606,
+      "technical": {
+        "rsi": 62.3,
+        "ema9": 682.7776461240536,
+        "ema21": 676.7319355509454,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 8.22,
+        "score": 84
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -38,
+      "combinedScore": 63,
+      "signal": "WAIT",
+      "reason": "Technical 84/100; News +0; Market sentiment -38."
+    },
+    {
+      "symbol": "XRPUSDT",
+      "coin": "XRP",
+      "price": 0.7861,
+      "change24h": -1.479,
+      "volume24h": 45072113.13174,
+      "technical": {
+        "rsi": 46.7,
+        "ema9": 0.7896663146829661,
+        "ema21": 0.7872075503059447,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 11.55,
+        "score": 72
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -38,
+      "combinedScore": 57,
+      "signal": "WAIT",
+      "reason": "Technical 72/100; News +0; Market sentiment -38."
+    },
+    {
+      "symbol": "MMTUSDT",
+      "coin": "MMT",
+      "price": 0.1373,
+      "change24h": -34.243,
+      "volume24h": 37661927.14281,
+      "technical": {
+        "rsi": 23.8,
+        "ema9": 0.13848334456134495,
+        "ema21": 0.14386408255582847,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 2.68,
+        "score": 33
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -38,
+      "combinedScore": 38,
+      "signal": "WAIT",
+      "reason": "Technical 33/100; News +0; Market sentiment -38."
+    },
+    {
+      "symbol": "INITUSDT",
+      "coin": "INIT",
+      "price": 0.31997,
+      "change24h": -0.754,
+      "volume24h": 29061924.852108,
+      "technical": {
+        "rsi": 59.8,
+        "ema9": 0.3175384119222839,
+        "ema21": 0.31275656051471373,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.97,
         "score": 89
       },
       "newsScore": 0,
@@ -304,30 +297,73 @@
       "reason": "Technical 89/100; News +0; Market sentiment -38."
     },
     {
-      "symbol": "HYPEUSDT",
-      "coin": "HYPE",
-      "price": 66.07,
-      "change24h": -0.121,
-      "volume24h": 30525568.7049,
+      "symbol": "NEARUSDT",
+      "coin": "NEAR",
+      "price": 2.371,
+      "change24h": -0.545,
+      "volume24h": 27721317.6117,
       "technical": {
-        "rsi": 47.2,
-        "ema9": 66.08150481689874,
-        "ema21": 66.1354550787782,
+        "rsi": 43.2,
+        "ema9": 2.3847563615932295,
+        "ema21": 2.3808267987865817,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.22,
-        "score": 47
+        "emaBull": true,
+        "volumeRatio": 7.15,
+        "score": 60
       },
       "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
+      "newsCount": 2,
+      "news": [
+        {
+          "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+          "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Sun, 20 Dec 2026 07:43:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Korean crypto investors feeling quantum anxiety as they near retirement: Report Investors 40 and above make up about 80 percent of crypto holdings in Korea."
+        },
+        {
+          "title": "Japan’s megabanks near stablecoin trading approval: Report",
+          "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Thu, 17 Dec 2026 20:55:43 +0000",
+          "source": "Cointelegraph",
+          "text": "Japan’s megabanks near stablecoin trading approval: Report The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027."
+        }
+      ],
       "marketSentiment": -38,
-      "combinedScore": 45,
+      "combinedScore": 51,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -38."
+      "reason": "Technical 60/100; News +0; Market sentiment -38."
     }
   ],
   "news": [
+    {
+      "title": "How the fight against financial crime is helping criminals",
+      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 20 Dec 2026 14:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "How the fight against financial crime is helping criminals A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 20 Dec 2026 12:15:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 20 Dec 2026 11:53:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Microsoft accelerates post-quantum encryption development: Reuters Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029."
+    },
+    {
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 20 Dec 2026 09:05:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Ethereum wallets should be quantum-safe without moving funds in 2027 Developers have scheduled two upgrades for the Hegótá fork next year"
+    },
     {
       "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
       "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -341,13 +377,6 @@
       "published": "Fri, 18 Dec 2026 22:05:48 +0000",
       "source": "Cointelegraph",
       "text": "Binance restricts KuCoin transactions following EU sanctions The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 21:58:56 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
@@ -446,27 +475,6 @@
       "published": "Fri, 18 Dec 2026 00:18:02 +0000",
       "source": "Cointelegraph",
       "text": "Block agrees to $964M penalty over Cash App anti-money laundering failures Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform."
-    },
-    {
-      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 22:02:28 +0000",
-      "source": "Cointelegraph",
-      "text": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months."
-    },
-    {
-      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 21:44:08 +0000",
-      "source": "Cointelegraph",
-      "text": "Base forms quantum security group with Coinbase, Ledger and Uniswap The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades."
-    },
-    {
-      "title": "Japan’s megabanks near stablecoin trading approval: Report",
-      "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 20:55:43 +0000",
-      "source": "Cointelegraph",
-      "text": "Japan’s megabanks near stablecoin trading approval: Report The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027."
     }
   ],
   "paper": {
@@ -692,16 +700,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "SOLUSDT",
-        "side": "SELL",
-        "entry": 59.5,
-        "stopLoss": 60.3925,
-        "takeProfit": 57.715,
-        "entryTime": "2026-12-19T17:51:54.260941+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "XRPUSDT",
         "side": "SELL",
         "entry": 0.7872,
@@ -722,16 +720,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "MMTUSDT",
-        "side": "SELL",
-        "entry": 0.1538,
-        "stopLoss": 0.156107,
-        "takeProfit": 0.149186,
-        "entryTime": "2026-12-20T08:03:25.958632+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "ENAUSDT",
         "side": "SELL",
         "entry": 0.1268,
@@ -744,10 +732,10 @@
       {
         "symbol": "INITUSDT",
         "side": "BUY",
-        "entry": 0.30058,
-        "stopLoss": 0.2960713,
-        "takeProfit": 0.3095974,
-        "entryTime": "2026-12-20T08:03:25.958632+00:00",
+        "entry": 0.31997,
+        "stopLoss": 0.31517045,
+        "takeProfit": 0.3295691,
+        "entryTime": "2026-12-20T14:21:29.842577+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -5601,6 +5589,45 @@
         "exitPrice": 0.1268,
         "exitTime": "2026-12-20T08:03:25.958632+00:00",
         "pnlPercent": 3.132
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "SELL",
+        "entry": 59.5,
+        "stopLoss": 60.3925,
+        "takeProfit": 57.715,
+        "entryTime": "2026-12-19T17:51:54.260941+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 60.49,
+        "exitTime": "2026-12-20T14:21:29.842577+00:00",
+        "pnlPercent": -1.664
+      },
+      {
+        "symbol": "MMTUSDT",
+        "side": "SELL",
+        "entry": 0.1538,
+        "stopLoss": 0.156107,
+        "takeProfit": 0.149186,
+        "entryTime": "2026-12-20T08:03:25.958632+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 0.1373,
+        "exitTime": "2026-12-20T14:21:29.842577+00:00",
+        "pnlPercent": 10.728
+      },
+      {
+        "symbol": "INITUSDT",
+        "side": "BUY",
+        "entry": 0.30058,
+        "stopLoss": 0.2960713,
+        "takeProfit": 0.3095974,
+        "entryTime": "2026-12-20T08:03:25.958632+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 0.31997,
+        "exitTime": "2026-12-20T14:21:29.842577+00:00",
+        "pnlPercent": 6.451
       }
     ]
   },
