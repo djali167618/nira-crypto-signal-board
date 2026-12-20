@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19 23:28:46 UTC",
+  "generatedAt": "2026-12-20 02:10:44 UTC",
   "interval": "15m candles",
-  "marketSentiment": -39,
+  "marketSentiment": -38,
   "overallNewsScore": 30,
   "fearGreed": {
-    "value": 12,
+    "value": 13,
     "label": "Extreme Fear",
     "source": "Alternative.me"
   },
@@ -12,17 +12,17 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 47119.1,
-      "change24h": 3.062,
-      "volume24h": 826804716.0290322,
+      "price": 46796.88,
+      "change24h": -0.566,
+      "volume24h": 623582935.6046377,
       "technical": {
-        "rsi": 51.6,
-        "ema9": 47136.525036678504,
-        "ema21": 47097.84536676985,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.49,
-        "score": 77
+        "rsi": 47.5,
+        "ema9": 47002.136060737816,
+        "ema21": 47033.036816640146,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.87,
+        "score": 23
       },
       "newsScore": -10,
       "newsCount": 5,
@@ -63,25 +63,25 @@
           "text": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
         }
       ],
-      "marketSentiment": -39,
-      "combinedScore": 58,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News -10; Market sentiment -39."
+      "marketSentiment": -38,
+      "combinedScore": 31,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News -10; Market sentiment -38."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1563.01,
-      "change24h": 2.914,
-      "volume24h": 467175751.193107,
+      "price": 1557.99,
+      "change24h": -0.358,
+      "volume24h": 371763543.435358,
       "technical": {
-        "rsi": 58.0,
-        "ema9": 1559.2059553552958,
-        "ema21": 1556.123697608347,
+        "rsi": 54.7,
+        "ema9": 1563.142302004272,
+        "ema21": 1560.918880499578,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.94,
-        "score": 89
+        "volumeRatio": 0.8,
+        "score": 77
       },
       "newsScore": 42,
       "newsCount": 5,
@@ -122,25 +122,25 @@
           "text": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
         }
       ],
-      "marketSentiment": -39,
-      "combinedScore": 72,
+      "marketSentiment": -38,
+      "combinedScore": 66,
       "signal": "BUY",
-      "reason": "Technical 89/100; News +42; Market sentiment -39."
+      "reason": "Technical 77/100; News +42; Market sentiment -38."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 60.35,
-      "change24h": 4.376,
-      "volume24h": 173807529.82335,
+      "price": 59.83,
+      "change24h": 0.268,
+      "volume24h": 143723875.54955,
       "technical": {
-        "rsi": 55.4,
-        "ema9": 60.18330271472303,
-        "ema21": 60.096539641920906,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.9,
-        "score": 89
+        "rsi": 47.4,
+        "ema9": 60.130537849071835,
+        "ema21": 60.13853085320115,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.5,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 2,
@@ -160,171 +160,171 @@
           "text": "Solana co-founder eyes quantum-resistant block finality in Q1 2027 The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions."
         }
       ],
-      "marketSentiment": -39,
-      "combinedScore": 66,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -39."
+      "marketSentiment": -38,
+      "combinedScore": 33,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -38."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99973,
-      "change24h": 0.012,
-      "volume24h": 75443707.23933,
+      "price": 0.99962,
+      "change24h": 0.001,
+      "volume24h": 67554010.32459,
       "technical": {
-        "rsi": 65.0,
-        "ema9": 0.9996605130277465,
-        "ema21": 0.9996204262585624,
-        "macdBull": true,
+        "rsi": 52.3,
+        "ema9": 0.9996641641032703,
+        "ema21": 0.9996548501537318,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.66,
-        "score": 89
+        "volumeRatio": 1.62,
+        "score": 58
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -39,
-      "combinedScore": 66,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -39."
+      "marketSentiment": -38,
+      "combinedScore": 50,
+      "signal": "WAIT",
+      "reason": "Technical 58/100; News +0; Market sentiment -38."
     },
     {
-      "symbol": "XRPUSDT",
-      "coin": "XRP",
-      "price": 0.794,
-      "change24h": 2.916,
-      "volume24h": 66011453.66988,
+      "symbol": "MMTUSDT",
+      "coin": "MMT",
+      "price": 0.1806,
+      "change24h": 14.015,
+      "volume24h": 57887220.96192,
       "technical": {
-        "rsi": 51.6,
-        "ema9": 0.7936541590407151,
-        "ema21": 0.7929997286343128,
+        "rsi": 55.0,
+        "ema9": 0.1705873574260739,
+        "ema21": 0.17047483982155487,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 1.46,
+        "volumeRatio": 0.82,
         "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -39,
+      "marketSentiment": -38,
       "combinedScore": 60,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -39."
+      "reason": "Technical 77/100; News +0; Market sentiment -38."
     },
     {
-      "symbol": "MMTUSDT",
-      "coin": "MMT",
-      "price": 0.1683,
-      "change24h": 10.144,
-      "volume24h": 57646715.93376,
+      "symbol": "XRPUSDT",
+      "coin": "XRP",
+      "price": 0.7852,
+      "change24h": -0.846,
+      "volume24h": 54528852.90666,
       "technical": {
-        "rsi": 38.7,
-        "ema9": 0.16664323964309172,
-        "ema21": 0.1719336843540357,
+        "rsi": 37.6,
+        "ema9": 0.7902244384317695,
+        "ema21": 0.7914442221373785,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.1,
+        "volumeRatio": 0.53,
         "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -39,
+      "marketSentiment": -38,
       "combinedScore": 27,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -39."
-    },
-    {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 680.6,
-      "change24h": 0.904,
-      "volume24h": 50684701.42523,
-      "technical": {
-        "rsi": 56.1,
-        "ema9": 681.4546891050561,
-        "ema21": 678.6919636898356,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.83,
-        "score": 89
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -39,
-      "combinedScore": 66,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -39."
+      "reason": "Technical 11/100; News +0; Market sentiment -38."
     },
     {
       "symbol": "ENAUSDT",
       "coin": "ENA",
-      "price": 0.135,
-      "change24h": 12.688,
-      "volume24h": 44435137.134216,
+      "price": 0.1309,
+      "change24h": 5.992,
+      "volume24h": 46372815.157138,
       "technical": {
-        "rsi": 63.1,
-        "ema9": 0.13495399394985966,
-        "ema21": 0.13219714460121892,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.37,
-        "score": 89
+        "rsi": 47.7,
+        "ema9": 0.13231125297662533,
+        "ema21": 0.13232889696701772,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.12,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -39,
-      "combinedScore": 66,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -39."
+      "marketSentiment": -38,
+      "combinedScore": 33,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -38."
     },
     {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 453.8,
-      "change24h": 2.507,
-      "volume24h": 44414819.14899,
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 666.0,
+      "change24h": -2.66,
+      "volume24h": 43736521.0681,
       "technical": {
-        "rsi": 54.0,
-        "ema9": 454.1683883246547,
-        "ema21": 453.79245192144043,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.36,
-        "score": 77
+        "rsi": 38.8,
+        "ema9": 674.5183327256617,
+        "ema21": 676.3797834514662,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.79,
+        "score": 16
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -39,
-      "combinedScore": 60,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -39."
+      "marketSentiment": -38,
+      "combinedScore": 29,
+      "signal": "SELL",
+      "reason": "Technical 16/100; News +0; Market sentiment -38."
     },
     {
-      "symbol": "PEPEUSDT",
-      "coin": "PEPE",
-      "price": 4.13e-06,
-      "change24h": 5.897,
-      "volume24h": 40161700.92539651,
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "price": 66.63,
+      "change24h": -0.582,
+      "volume24h": 36155004.56287,
       "technical": {
-        "rsi": 45.9,
-        "ema9": 4.14727188836824e-06,
-        "ema21": 4.145524542980413e-06,
-        "macdBull": true,
+        "rsi": 54.9,
+        "ema9": 66.73312198705426,
+        "ema21": 66.63120379329999,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.93,
-        "score": 77
+        "volumeRatio": 0.91,
+        "score": 53
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -39,
-      "combinedScore": 60,
+      "marketSentiment": -38,
+      "combinedScore": 48,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -39."
+      "reason": "Technical 53/100; News +0; Market sentiment -38."
+    },
+    {
+      "symbol": "UUSDT",
+      "coin": "U",
+      "price": 1.00067,
+      "change24h": -0.013,
+      "volume24h": 35607090.55655,
+      "technical": {
+        "rsi": 42.9,
+        "ema9": 1.0006881419023992,
+        "ema21": 1.0006980345074428,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.06,
+        "score": 11
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -38,
+      "combinedScore": 27,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -38."
     }
   ],
   "news": [
@@ -722,22 +722,12 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "MMTUSDT",
-        "side": "SELL",
-        "entry": 0.1683,
-        "stopLoss": 0.1708245,
-        "takeProfit": 0.163251,
-        "entryTime": "2026-12-19T23:28:46.982967+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "ENAUSDT",
-        "side": "BUY",
-        "entry": 0.135,
-        "stopLoss": 0.132975,
-        "takeProfit": 0.13905,
-        "entryTime": "2026-12-19T23:28:46.982967+00:00",
+        "side": "SELL",
+        "entry": 0.1309,
+        "stopLoss": 0.1328635,
+        "takeProfit": 0.126973,
+        "entryTime": "2026-12-20T02:10:44.376072+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -5552,6 +5542,32 @@
         "exitPrice": 0.1683,
         "exitTime": "2026-12-19T23:28:46.982967+00:00",
         "pnlPercent": 8.731
+      },
+      {
+        "symbol": "MMTUSDT",
+        "side": "SELL",
+        "entry": 0.1683,
+        "stopLoss": 0.1708245,
+        "takeProfit": 0.163251,
+        "entryTime": "2026-12-19T23:28:46.982967+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 0.1806,
+        "exitTime": "2026-12-20T02:10:44.376072+00:00",
+        "pnlPercent": -7.308
+      },
+      {
+        "symbol": "ENAUSDT",
+        "side": "BUY",
+        "entry": 0.135,
+        "stopLoss": 0.132975,
+        "takeProfit": 0.13905,
+        "entryTime": "2026-12-19T23:28:46.982967+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 0.1309,
+        "exitTime": "2026-12-20T02:10:44.376072+00:00",
+        "pnlPercent": -3.037
       }
     ]
   },
