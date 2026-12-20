@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20 18:38:57 UTC",
+  "generatedAt": "2026-12-20 21:55:02 UTC",
   "interval": "15m candles",
-  "marketSentiment": -38,
-  "overallNewsScore": 30,
+  "marketSentiment": -39,
+  "overallNewsScore": 26,
   "fearGreed": {
     "value": 13,
     "label": "Extreme Fear",
@@ -12,21 +12,28 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 46771.5,
-      "change24h": -0.066,
-      "volume24h": 658567571.0930665,
+      "price": 46371.93,
+      "change24h": -1.884,
+      "volume24h": 653377670.5584784,
       "technical": {
-        "rsi": 54.7,
-        "ema9": 46714.57331261661,
-        "ema21": 46647.07104058064,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.14,
-        "score": 77
+        "rsi": 34.1,
+        "ema9": 46654.83958399771,
+        "ema21": 46696.34279175056,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 4.96,
+        "score": 6
       },
       "newsScore": -10,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+          "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Sun, 20 Dec 2026 19:00:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review."
+        },
         {
           "title": "How the fight against financial crime is helping criminals",
           "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -54,34 +61,27 @@
           "published": "Fri, 18 Dec 2026 17:40:44 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995."
-        },
-        {
-          "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-          "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 18 Dec 2026 09:54:19 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks."
         }
       ],
-      "marketSentiment": -38,
-      "combinedScore": 58,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News -10; Market sentiment -38."
+      "marketSentiment": -39,
+      "combinedScore": 23,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News -10; Market sentiment -39."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1544.45,
-      "change24h": 0.208,
-      "volume24h": 336271978.28135,
+      "price": 1536.6,
+      "change24h": -1.681,
+      "volume24h": 336937763.529778,
       "technical": {
-        "rsi": 48.6,
-        "ema9": 1545.0121922148185,
-        "ema21": 1544.6620589198342,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.22,
-        "score": 77
+        "rsi": 37.3,
+        "ema9": 1547.07401386122,
+        "ema21": 1547.675036583943,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 5.85,
+        "score": 6
       },
       "newsScore": 48,
       "newsCount": 5,
@@ -122,25 +122,25 @@
           "text": "Base forms quantum security group with Coinbase, Ledger and Uniswap The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades."
         }
       ],
-      "marketSentiment": -38,
-      "combinedScore": 67,
-      "signal": "BUY",
-      "reason": "Technical 77/100; News +48; Market sentiment -38."
+      "marketSentiment": -39,
+      "combinedScore": 31,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News +48; Market sentiment -39."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 59.99,
-      "change24h": 0.587,
-      "volume24h": 124468426.52205,
+      "price": 59.52,
+      "change24h": -1.441,
+      "volume24h": 120752373.5743,
       "technical": {
-        "rsi": 47.3,
-        "ema9": 60.14221536933597,
-        "ema21": 60.13953026174778,
+        "rsi": 34.0,
+        "ema9": 60.06282443417198,
+        "ema21": 60.15142498740946,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.2,
-        "score": 53
+        "emaBull": false,
+        "volumeRatio": 6.05,
+        "score": 6
       },
       "newsScore": 0,
       "newsCount": 1,
@@ -153,117 +153,140 @@
           "text": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
         }
       ],
-      "marketSentiment": -38,
-      "combinedScore": 48,
-      "signal": "WAIT",
-      "reason": "Technical 53/100; News +0; Market sentiment -38."
+      "marketSentiment": -39,
+      "combinedScore": 24,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News +0; Market sentiment -39."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99945,
-      "change24h": -0.019,
-      "volume24h": 60986933.06394,
+      "price": 0.99973,
+      "change24h": 0.007,
+      "volume24h": 62739445.24058,
       "technical": {
-        "rsi": 45.0,
-        "ema9": 0.9994355129100061,
-        "ema21": 0.999477356237466,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.04,
-        "score": 23
+        "rsi": 70.6,
+        "ema9": 0.9997131064139949,
+        "ema21": 0.9996404882650962,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 2.72,
+        "score": 94
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 33,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -38."
+      "marketSentiment": -39,
+      "combinedScore": 68,
+      "signal": "BUY",
+      "reason": "Technical 94/100; News +0; Market sentiment -39."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 662.3,
-      "change24h": -1.385,
-      "volume24h": 59123736.57376,
+      "price": 664.9,
+      "change24h": -3.203,
+      "volume24h": 61987270.56266,
       "technical": {
-        "rsi": 38.0,
-        "ema9": 666.8344693652666,
-        "ema21": 670.2430897516974,
+        "rsi": 39.1,
+        "ema9": 671.5419476926313,
+        "ema21": 671.6558108212434,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.28,
-        "score": 11
+        "volumeRatio": 1.82,
+        "score": 6
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 27,
+      "marketSentiment": -39,
+      "combinedScore": 24,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -38."
+      "reason": "Technical 6/100; News +0; Market sentiment -39."
     },
     {
       "symbol": "ENAUSDT",
       "coin": "ENA",
-      "price": 0.1269,
-      "change24h": 0.794,
-      "volume24h": 50869747.701369,
+      "price": 0.1259,
+      "change24h": -8.035,
+      "volume24h": 39011591.841976,
       "technical": {
-        "rsi": 51.9,
-        "ema9": 0.1268599630718061,
-        "ema21": 0.1267296067227523,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.28,
-        "score": 77
+        "rsi": 37.6,
+        "ema9": 0.12685252937500271,
+        "ema21": 0.12700061591216735,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 10.87,
+        "score": 6
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 60,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -38."
+      "marketSentiment": -39,
+      "combinedScore": 24,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News +0; Market sentiment -39."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7854,
-      "change24h": -0.279,
-      "volume24h": 39647587.58571,
+      "price": 0.7795,
+      "change24h": -1.962,
+      "volume24h": 38030920.95345,
       "technical": {
-        "rsi": 51.6,
-        "ema9": 0.7855448879924098,
-        "ema21": 0.784992264231106,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.11,
-        "score": 77
+        "rsi": 36.3,
+        "ema9": 0.7845699463965496,
+        "ema21": 0.7855005662764251,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 9.14,
+        "score": 6
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 60,
+      "marketSentiment": -39,
+      "combinedScore": 24,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News +0; Market sentiment -39."
+    },
+    {
+      "symbol": "STRKUSDT",
+      "coin": "STRK",
+      "price": 0.05252,
+      "change24h": 17.311,
+      "volume24h": 31771669.8697946,
+      "technical": {
+        "rsi": 47.8,
+        "ema9": 0.0533875534374386,
+        "ema21": 0.0530533341000725,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 0.98,
+        "score": 53
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -39,
+      "combinedScore": 48,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -38."
+      "reason": "Technical 53/100; News +0; Market sentiment -39."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.338,
-      "change24h": -1.1,
-      "volume24h": 29452932.7191,
+      "price": 2.328,
+      "change24h": -3.96,
+      "volume24h": 28455506.3064,
       "technical": {
-        "rsi": 45.5,
-        "ema9": 2.3317090270034226,
-        "ema21": 2.339230243882142,
-        "macdBull": true,
+        "rsi": 39.5,
+        "ema9": 2.339690006584377,
+        "ema21": 2.3422753317240614,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.68,
-        "score": 47
+        "volumeRatio": 4.93,
+        "score": 6
       },
       "newsScore": 0,
       "newsCount": 2,
@@ -283,59 +306,43 @@
           "text": "Japan’s megabanks near stablecoin trading approval: Report The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027."
         }
       ],
-      "marketSentiment": -38,
-      "combinedScore": 45,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -38."
+      "marketSentiment": -39,
+      "combinedScore": 24,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News +0; Market sentiment -39."
     },
     {
-      "symbol": "STRKUSDT",
-      "coin": "STRK",
-      "price": 0.05259,
-      "change24h": 16.016,
-      "volume24h": 27389372.5085761,
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 451.2,
+      "change24h": -0.857,
+      "volume24h": 27052225.9766,
       "technical": {
-        "rsi": 62.4,
-        "ema9": 0.05262912815281238,
-        "ema21": 0.05171577114461124,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.77,
-        "score": 89
+        "rsi": 40.5,
+        "ema9": 452.1344390465518,
+        "ema21": 452.2329996889111,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 3.54,
+        "score": 6
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 66,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -38."
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "coin": "HYPE",
-      "price": 66.14,
-      "change24h": 0.578,
-      "volume24h": 27212890.63686,
-      "technical": {
-        "rsi": 46.0,
-        "ema9": 66.25265764338457,
-        "ema21": 66.21089563164087,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.74,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 60,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -38."
+      "marketSentiment": -39,
+      "combinedScore": 24,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News +0; Market sentiment -39."
     }
   ],
   "news": [
+    {
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 20 Dec 2026 19:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review."
+    },
     {
       "title": "How the fight against financial crime is helping criminals",
       "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -468,13 +475,6 @@
       "published": "Fri, 18 Dec 2026 01:45:14 +0000",
       "source": "Cointelegraph",
       "text": "Coinbase joins OKX in offering retail perpetual futures in Australia The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally."
-    },
-    {
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 00:18:02 +0000",
-      "source": "Cointelegraph",
-      "text": "Block agrees to $964M penalty over Cash App anti-money laundering failures Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform."
     }
   ],
   "paper": {
@@ -736,6 +736,16 @@
         "stopLoss": 0.05180115,
         "takeProfit": 0.0541677,
         "entryTime": "2026-12-20T18:38:57.898979+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "SELL",
+        "entry": 59.52,
+        "stopLoss": 60.4128,
+        "takeProfit": 57.7344,
+        "entryTime": "2026-12-20T21:55:02.180617+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }

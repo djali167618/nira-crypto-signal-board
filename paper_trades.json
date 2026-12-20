@@ -259,6 +259,16 @@
       "entryTime": "2026-12-20T18:38:57.898979+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry": 59.52,
+      "stopLoss": 60.4128,
+      "takeProfit": 57.7344,
+      "entryTime": "2026-12-20T21:55:02.180617+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
     }
   ],
   "closed": [
