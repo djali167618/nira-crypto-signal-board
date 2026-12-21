@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21 00:51:27 UTC",
+  "generatedAt": "2026-12-21 06:30:00 UTC",
   "interval": "15m candles",
   "marketSentiment": -38,
   "overallNewsScore": 26,
@@ -12,21 +12,35 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 46100.14,
-      "change24h": -1.911,
-      "volume24h": 717813601.4688822,
+      "price": 45925.02,
+      "change24h": -1.602,
+      "volume24h": 761995453.6929972,
       "technical": {
-        "rsi": 38.3,
-        "ema9": 46283.54482671002,
-        "ema21": 46402.730557173694,
-        "macdBull": false,
+        "rsi": 43.9,
+        "ema9": 45686.93032031707,
+        "ema21": 45796.075091197374,
+        "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 1.66,
-        "score": 6
+        "volumeRatio": 0.7,
+        "score": 35
       },
       "newsScore": -10,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 21 Dec 2026 06:00:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
+          "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+          "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 21 Dec 2026 03:52:03 +0000",
+          "source": "Cointelegraph",
+          "text": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily."
+        },
         {
           "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
           "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -42,48 +56,34 @@
           "text": "How the fight against financial crime is helping criminals A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk."
         },
         {
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Sun, 20 Dec 2026 12:15:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-        },
-        {
           "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
           "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "published": "Fri, 18 Dec 2026 21:09:22 +0000",
           "source": "Cointelegraph",
           "text": "Texas adopts new power grid fees for Bitcoin miners, AI data centers The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin."
-        },
-        {
-          "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-          "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 18 Dec 2026 17:40:44 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995."
         }
       ],
       "marketSentiment": -38,
-      "combinedScore": 23,
-      "signal": "SELL",
-      "reason": "Technical 6/100; News -10; Market sentiment -38."
+      "combinedScore": 37,
+      "signal": "WAIT",
+      "reason": "Technical 35/100; News -10; Market sentiment -38."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1527.72,
-      "change24h": -2.32,
-      "volume24h": 357884900.665496,
+      "price": 1519.79,
+      "change24h": -2.17,
+      "volume24h": 408535549.184738,
       "technical": {
-        "rsi": 37.5,
-        "ema9": 1534.8888001494097,
-        "ema21": 1538.5880674994764,
-        "macdBull": false,
+        "rsi": 45.7,
+        "ema9": 1510.203715463347,
+        "ema21": 1513.313316504422,
+        "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 2.4,
-        "score": 6
+        "volumeRatio": 0.4,
+        "score": 47
       },
-      "newsScore": 48,
+      "newsScore": 42,
       "newsCount": 5,
       "news": [
         {
@@ -123,24 +123,24 @@
         }
       ],
       "marketSentiment": -38,
-      "combinedScore": 31,
-      "signal": "SELL",
-      "reason": "Technical 6/100; News +48; Market sentiment -38."
+      "combinedScore": 51,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +42; Market sentiment -38."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 58.93,
-      "change24h": -2.158,
-      "volume24h": 140182336.82792,
+      "price": 59.35,
+      "change24h": -0.336,
+      "volume24h": 138921417.80667,
       "technical": {
-        "rsi": 37.2,
-        "ema9": 59.272980435914675,
-        "ema21": 59.52069435883776,
-        "macdBull": false,
+        "rsi": 50.6,
+        "ema9": 59.140350940062035,
+        "ema21": 59.144007409985086,
+        "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 2.43,
-        "score": 6
+        "volumeRatio": 0.49,
+        "score": 47
       },
       "newsScore": 0,
       "newsCount": 1,
@@ -154,46 +154,46 @@
         }
       ],
       "marketSentiment": -38,
-      "combinedScore": 24,
-      "signal": "SELL",
-      "reason": "Technical 6/100; News +0; Market sentiment -38."
+      "combinedScore": 45,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +0; Market sentiment -38."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99951,
-      "change24h": -0.019,
-      "volume24h": 72033411.8134,
+      "price": 0.99997,
+      "change24h": 0.06,
+      "volume24h": 78433303.51169,
       "technical": {
-        "rsi": 40.3,
-        "ema9": 0.9996524570483564,
-        "ema21": 0.9996667117236329,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.51,
-        "score": 11
+        "rsi": 67.3,
+        "ema9": 0.9997800057885714,
+        "ema21": 0.9996936928553865,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.47,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -38,
-      "combinedScore": 27,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -38."
+      "combinedScore": 66,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -38."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 660.7,
-      "change24h": -2.176,
-      "volume24h": 63815610.74676,
+      "price": 653.9,
+      "change24h": -2.505,
+      "volume24h": 63424710.69776,
       "technical": {
-        "rsi": 41.1,
-        "ema9": 663.0602727738622,
-        "ema21": 665.4604889495274,
+        "rsi": 36.4,
+        "ema9": 656.2181585111215,
+        "ema21": 658.8150613351268,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.29,
+        "volumeRatio": 0.79,
         "score": 11
       },
       "newsScore": 0,
@@ -207,16 +207,39 @@
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7719,
-      "change24h": -2.489,
-      "volume24h": 44074357.09986,
+      "price": 0.771,
+      "change24h": -1.646,
+      "volume24h": 49181816.19921,
+      "technical": {
+        "rsi": 45.0,
+        "ema9": 0.7681662056263623,
+        "ema21": 0.7694072965734317,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.52,
+        "score": 47
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -38,
+      "combinedScore": 45,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +0; Market sentiment -38."
+    },
+    {
+      "symbol": "STRKUSDT",
+      "coin": "STRK",
+      "price": 0.05187,
+      "change24h": 6.487,
+      "volume24h": 37850047.5700933,
       "technical": {
         "rsi": 35.3,
-        "ema9": 0.775716777980737,
-        "ema21": 0.7786649178698578,
+        "ema9": 0.05350497359600532,
+        "ema21": 0.05382648449209865,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 2.01,
+        "volumeRatio": 2.67,
         "score": 6
       },
       "newsScore": 0,
@@ -228,65 +251,50 @@
       "reason": "Technical 6/100; News +0; Market sentiment -38."
     },
     {
-      "symbol": "STRKUSDT",
-      "coin": "STRK",
-      "price": 0.0541,
-      "change24h": 21.355,
-      "volume24h": 33559715.6256728,
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 447.3,
+      "change24h": -1.04,
+      "volume24h": 30045758.4732,
       "technical": {
-        "rsi": 60.4,
-        "ema9": 0.05382103872393287,
-        "ema21": 0.05345193726711418,
+        "rsi": 43.6,
+        "ema9": 445.43752688839066,
+        "ema21": 446.2451675001536,
         "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.29,
-        "score": 89
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 66,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -38."
-    },
-    {
-      "symbol": "ENAUSDT",
-      "coin": "ENA",
-      "price": 0.1238,
-      "change24h": -6.847,
-      "volume24h": 32481590.000671,
-      "technical": {
-        "rsi": 37.7,
-        "ema9": 0.12466714465558602,
-        "ema21": 0.1252896591896683,
-        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.39,
-        "score": 11
+        "volumeRatio": 0.94,
+        "score": 35
       },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
+      "newsScore": -100,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+          "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+          "published": "Mon, 21 Dec 2026 05:34:26 +0000",
+          "source": "CoinDesk",
+          "text": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE An attacker created vast quantities of unbacked DOGE on Ethereum and BNB Chain, exchanging a tiny fraction for $2.9 million in cryptocurrency. Another $2 million in real DOGE left the bridge's reserves."
+        }
+      ],
       "marketSentiment": -38,
-      "combinedScore": 27,
+      "combinedScore": 24,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -38."
+      "reason": "Technical 35/100; News -100; Market sentiment -38."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.276,
-      "change24h": -6.683,
-      "volume24h": 30279695.8973,
+      "price": 2.317,
+      "change24h": -3.135,
+      "volume24h": 29635244.1037,
       "technical": {
-        "rsi": 37.7,
-        "ema9": 2.3018454360691263,
-        "ema21": 2.314460856764681,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.75,
-        "score": 11
+        "rsi": 48.3,
+        "ema9": 2.3116697966738995,
+        "ema21": 2.310004407598659,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.34,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 2,
@@ -307,35 +315,56 @@
         }
       ],
       "marketSentiment": -38,
-      "combinedScore": 27,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -38."
+      "combinedScore": 60,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -38."
     },
     {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 449.0,
-      "change24h": -1.014,
-      "volume24h": 28024512.1229,
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "price": 67.07,
+      "change24h": 1.055,
+      "volume24h": 29114165.77259,
       "technical": {
-        "rsi": 42.2,
-        "ema9": 450.15141134477915,
-        "ema21": 450.70632034270056,
+        "rsi": 48.5,
+        "ema9": 67.11315188025816,
+        "ema21": 67.14646210414519,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 1.11,
-        "score": 11
+        "volumeRatio": 0.82,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -38,
-      "combinedScore": 27,
+      "combinedScore": 33,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -38."
+      "reason": "Technical 23/100; News +0; Market sentiment -38."
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 06:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 03:52:03 +0000",
+      "source": "Cointelegraph",
+      "text": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily."
+    },
+    {
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 01:32:03 +0000",
+      "source": "Cointelegraph",
+      "text": "Microsoft CEO warns AI risks tipping the scales in favor of hackers Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model."
+    },
     {
       "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
       "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -349,13 +378,6 @@
       "published": "Sun, 20 Dec 2026 14:00:00 +0000",
       "source": "Cointelegraph",
       "text": "How the fight against financial crime is helping criminals A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 12:15:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Microsoft accelerates post-quantum encryption development: Reuters",
@@ -461,20 +483,6 @@
       "published": "Fri, 18 Dec 2026 07:24:15 +0000",
       "source": "Cointelegraph",
       "text": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
-    },
-    {
-      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 04:43:46 +0000",
-      "source": "Cointelegraph",
-      "text": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications."
-    },
-    {
-      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 01:45:14 +0000",
-      "source": "Cointelegraph",
-      "text": "Coinbase joins OKX in offering retail perpetual futures in Australia The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally."
     }
   ],
   "paper": {
@@ -640,16 +648,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "HYPEUSDT",
-        "side": "SELL",
-        "entry": 65.97,
-        "stopLoss": 66.95955,
-        "takeProfit": 63.9909,
-        "entryTime": "2026-12-19T07:43:18.921442+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "BTCUSDT",
         "side": "SELL",
         "entry": 46833.91,
@@ -740,12 +738,12 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "NEARUSDT",
+        "symbol": "HYPEUSDT",
         "side": "SELL",
-        "entry": 2.276,
-        "stopLoss": 2.31014,
-        "takeProfit": 2.20772,
-        "entryTime": "2026-12-21T00:51:27.154220+00:00",
+        "entry": 67.07,
+        "stopLoss": 68.07605,
+        "takeProfit": 65.0579,
+        "entryTime": "2026-12-21T06:30:00.920817+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -5677,6 +5675,32 @@
         "exitPrice": 2.276,
         "exitTime": "2026-12-21T00:51:27.154220+00:00",
         "pnlPercent": -1.685
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "side": "SELL",
+        "entry": 65.97,
+        "stopLoss": 66.95955,
+        "takeProfit": 63.9909,
+        "entryTime": "2026-12-19T07:43:18.921442+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 67.07,
+        "exitTime": "2026-12-21T06:30:00.920817+00:00",
+        "pnlPercent": -1.667
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "SELL",
+        "entry": 2.276,
+        "stopLoss": 2.31014,
+        "takeProfit": 2.20772,
+        "entryTime": "2026-12-21T00:51:27.154220+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 2.317,
+        "exitTime": "2026-12-21T06:30:00.920817+00:00",
+        "pnlPercent": -1.801
       }
     ]
   },
