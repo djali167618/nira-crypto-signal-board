@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21 15:59:36 UTC",
+  "generatedAt": "2026-12-21 22:53:23 UTC",
   "interval": "15m candles",
-  "marketSentiment": -32,
-  "overallNewsScore": 43,
+  "marketSentiment": -50,
+  "overallNewsScore": -9,
   "fearGreed": {
     "value": 14,
     "label": "Extreme Fear",
@@ -12,17 +12,17 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 45203.07,
-      "change24h": -2.548,
-      "volume24h": 837147822.4343041,
+      "price": 45138.09,
+      "change24h": -1.758,
+      "volume24h": 945014598.1244001,
       "technical": {
-        "rsi": 47.5,
-        "ema9": 45069.68001474064,
-        "ema21": 45135.28518502388,
+        "rsi": 59.8,
+        "ema9": 44934.04369639344,
+        "ema21": 44912.183684384865,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 2.32,
-        "score": 52
+        "emaBull": true,
+        "volumeRatio": 1.07,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 5,
@@ -30,9 +30,16 @@
         {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 21 Dec 2026 14:08:40 +0000",
+          "published": "Mon, 21 Dec 2026 22:20:25 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
+          "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+          "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 21 Dec 2026 17:42:56 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin falls toward $45K as Iran vows to break US naval blockade Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January."
         },
         {
           "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
@@ -54,38 +61,38 @@
           "published": "Mon, 21 Dec 2026 03:52:03 +0000",
           "source": "Cointelegraph",
           "text": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily."
-        },
-        {
-          "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-          "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Sun, 20 Dec 2026 19:00:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review."
         }
       ],
-      "marketSentiment": -32,
-      "combinedScore": 48,
+      "marketSentiment": -50,
+      "combinedScore": 64,
       "signal": "WAIT",
-      "reason": "Technical 52/100; News +0; Market sentiment -32."
+      "reason": "Technical 89/100; News +0; Market sentiment -50."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1482.74,
-      "change24h": -3.347,
-      "volume24h": 447045234.850028,
+      "price": 1486.72,
+      "change24h": -2.425,
+      "volume24h": 459080405.688295,
       "technical": {
-        "rsi": 38.5,
-        "ema9": 1481.418799847281,
-        "ema21": 1487.0074449092376,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.88,
-        "score": 11
+        "rsi": 60.1,
+        "ema9": 1479.396246413307,
+        "ema21": 1478.470449378858,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.98,
+        "score": 94
       },
-      "newsScore": 4,
+      "newsScore": -33,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+          "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 21 Dec 2026 18:26:41 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitmine reaches 5% of Ether supply despite $11B in paper losses Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025."
+        },
         {
           "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
           "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -101,184 +108,223 @@
           "text": "Ethereum wallets should be quantum-safe without moving funds in 2027 Developers have scheduled two upgrades for the Hegótá fork next year"
         },
         {
-          "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-          "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 18 Dec 2026 12:00:07 +0000",
-          "source": "Cointelegraph",
-          "text": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum."
+          "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+          "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+          "published": "Mon, 21 Dec 2026 16:45:59 +0000",
+          "source": "CoinDesk",
+          "text": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply The Ethereum treasury's 76-week ether buying spree is over, Lee confirmed to CoinDesk."
         },
         {
-          "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-          "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 18 Dec 2026 07:24:15 +0000",
-          "source": "Cointelegraph",
-          "text": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
-        },
-        {
-          "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-          "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 18 Dec 2026 04:43:46 +0000",
-          "source": "Cointelegraph",
-          "text": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications."
+          "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+          "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+          "published": "Mon, 21 Dec 2026 12:49:28 +0000",
+          "source": "CoinDesk",
+          "text": "Ethereum plans to suspend security penalty over quantum attack concerns Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators penalized at once."
         }
       ],
-      "marketSentiment": -32,
-      "combinedScore": 28,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +4; Market sentiment -32."
+      "marketSentiment": -50,
+      "combinedScore": 62,
+      "signal": "WAIT",
+      "reason": "Technical 94/100; News -33; Market sentiment -50."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 57.81,
-      "change24h": -3.602,
-      "volume24h": 121288213.15306,
+      "price": 58.04,
+      "change24h": -0.989,
+      "volume24h": 141344202.2054,
       "technical": {
-        "rsi": 43.0,
-        "ema9": 57.668952151012846,
-        "ema21": 57.8079954886388,
+        "rsi": 66.3,
+        "ema9": 57.575367885620224,
+        "ema21": 57.46385665367792,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.92,
-        "score": 35
+        "emaBull": true,
+        "volumeRatio": 1.94,
+        "score": 94
       },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -32,
-      "combinedScore": 39,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -32."
+      "newsScore": 100,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+          "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 21 Dec 2026 19:25:26 +0000",
+          "source": "Cointelegraph",
+          "text": "BlackRock, VanEck funds rank highest in Solana token risk assessment All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization."
+        }
+      ],
+      "marketSentiment": -50,
+      "combinedScore": 82,
+      "signal": "BUY",
+      "reason": "Technical 94/100; News +100; Market sentiment -50."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.9998,
-      "change24h": 0.026,
-      "volume24h": 104382316.34404,
+      "price": 0.99957,
+      "change24h": -0.02,
+      "volume24h": 108640995.34004,
       "technical": {
-        "rsi": 50.3,
-        "ema9": 0.9998511472352107,
-        "ema21": 0.9998501129477295,
+        "rsi": 37.6,
+        "ema9": 0.9996732762642441,
+        "ema21": 0.9996908540011656,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 1.7,
-        "score": 58
+        "emaBull": false,
+        "volumeRatio": 5.04,
+        "score": 6
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -32,
-      "combinedScore": 51,
-      "signal": "WAIT",
-      "reason": "Technical 58/100; News +0; Market sentiment -32."
+      "marketSentiment": -50,
+      "combinedScore": 23,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News +0; Market sentiment -50."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7501,
-      "change24h": -3.981,
-      "volume24h": 58491789.26577,
+      "price": 0.7559,
+      "change24h": -1.844,
+      "volume24h": 58492779.3301,
       "technical": {
-        "rsi": 32.7,
-        "ema9": 0.7504601473488907,
-        "ema21": 0.7540573147017727,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.02,
-        "score": 11
+        "rsi": 60.7,
+        "ema9": 0.7519377490919366,
+        "ema21": 0.7510965875072092,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.78,
+        "score": 94
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -32,
-      "combinedScore": 27,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -32."
+      "marketSentiment": -50,
+      "combinedScore": 67,
+      "signal": "BUY",
+      "reason": "Technical 94/100; News +0; Market sentiment -50."
     },
     {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 626.7,
-      "change24h": -6.588,
-      "volume24h": 50915659.06926,
+      "symbol": "UUSDT",
+      "coin": "U",
+      "price": 1.00067,
+      "change24h": -0.001,
+      "volume24h": 54701252.35816,
       "technical": {
-        "rsi": 23.6,
-        "ema9": 636.9408192567963,
-        "ema21": 641.9443312159144,
+        "rsi": 62.7,
+        "ema9": 1.0005572684662005,
+        "ema21": 1.0005460525567675,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 3.27,
+        "score": 94
+      },
+      "newsScore": -50,
+      "newsCount": 2,
+      "news": [
+        {
+          "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+          "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+          "published": "Mon, 21 Dec 2026 20:52:58 +0000",
+          "source": "CoinDesk",
+          "text": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban The legislation is on its way to President Trump's desk, but it doesn't address popular sports betting, focusing only on death, war, terrorism and assassination."
+        },
+        {
+          "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+          "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+          "published": "Sun, 20 Dec 2026 22:21:27 +0000",
+          "source": "CoinDesk",
+          "text": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors."
+        }
+      ],
+      "marketSentiment": -50,
+      "combinedScore": 60,
+      "signal": "WAIT",
+      "reason": "Technical 94/100; News -50; Market sentiment -50."
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "coin": "HOME",
+      "price": 0.00679,
+      "change24h": 124.092,
+      "volume24h": 52123410.66816,
+      "technical": {
+        "rsi": 48.0,
+        "ema9": 0.006826110759403392,
+        "ema21": 0.006911099075803615,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 6.54,
+        "volumeRatio": 0.31,
         "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -32,
-      "combinedScore": 33,
+      "marketSentiment": -50,
+      "combinedScore": 32,
       "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -32."
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "coin": "HOME",
-      "price": 0.00721,
-      "change24h": 134.853,
-      "volume24h": 40883545.34458,
-      "technical": {
-        "rsi": 72.3,
-        "ema9": 0.00724565297074126,
-        "ema21": 0.006552550785289058,
-        "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.31,
-        "score": 48
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -32,
-      "combinedScore": 46,
-      "signal": "WAIT",
-      "reason": "Technical 48/100; News +0; Market sentiment -32."
+      "reason": "Technical 23/100; News +0; Market sentiment -50."
     },
     {
       "symbol": "SOXLBUSDT",
       "coin": "SOXLB",
-      "price": 42.72,
-      "change24h": -3.37,
-      "volume24h": 40389962.78584,
+      "price": 43.25,
+      "change24h": 0.185,
+      "volume24h": 46547032.11191,
       "technical": {
-        "rsi": 36.8,
-        "ema9": 43.130744103390434,
-        "ema21": 43.897758325249605,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.29,
-        "score": 11
+        "rsi": 51.0,
+        "ema9": 43.18530420200379,
+        "ema21": 43.055790323054126,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.14,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -32,
-      "combinedScore": 27,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -32."
+      "marketSentiment": -50,
+      "combinedScore": 58,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -50."
+    },
+    {
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 619.5,
+      "change24h": -5.693,
+      "volume24h": 43539661.47263,
+      "technical": {
+        "rsi": 42.5,
+        "ema9": 618.0389140639616,
+        "ema21": 620.3791218110227,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 1.3,
+        "score": 35
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -50,
+      "combinedScore": 38,
+      "signal": "WAIT",
+      "reason": "Technical 35/100; News +0; Market sentiment -50."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 440.7,
-      "change24h": -2.023,
-      "volume24h": 35802828.2859,
+      "price": 442.0,
+      "change24h": -1.096,
+      "volume24h": 38527129.0573,
       "technical": {
-        "rsi": 46.8,
-        "ema9": 439.1819226711375,
-        "ema21": 440.0355084688725,
+        "rsi": 63.8,
+        "ema9": 439.76747342313854,
+        "ema21": 439.3195283209161,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 1.73,
-        "score": 52
+        "emaBull": true,
+        "volumeRatio": 1.03,
+        "score": 89
       },
       "newsScore": -100,
       "newsCount": 1,
@@ -291,50 +337,68 @@
           "text": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE An attacker created vast quantities of unbacked DOGE on Ethereum and BNB Chain, exchanging a tiny fraction for $2.9 million in cryptocurrency. Another $2 million in real DOGE left the bridge's reserves."
         }
       ],
-      "marketSentiment": -32,
-      "combinedScore": 33,
+      "marketSentiment": -50,
+      "combinedScore": 50,
       "signal": "WAIT",
-      "reason": "Technical 52/100; News -100; Market sentiment -32."
-    },
-    {
-      "symbol": "ONDOUSDT",
-      "coin": "ONDO",
-      "price": 0.1565,
-      "change24h": -23.209,
-      "volume24h": 34778202.08953,
-      "technical": {
-        "rsi": 23.6,
-        "ema9": 0.16099666421275866,
-        "ema21": 0.16779109551470084,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.68,
-        "score": 28
-      },
-      "newsScore": 0,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
-          "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 21 Dec 2026 10:22:30 +0000",
-          "source": "Cointelegraph",
-          "text": "Late Ondo founder’s mother wins key ruling in battle for control: Report A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order."
-        }
-      ],
-      "marketSentiment": -32,
-      "combinedScore": 36,
-      "signal": "WAIT",
-      "reason": "Technical 28/100; News +0; Market sentiment -32."
+      "reason": "Technical 89/100; News -100; Market sentiment -50."
     }
   ],
   "news": [
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 14:08:40 +0000",
+      "published": "Mon, 21 Dec 2026 22:20:25 +0000",
       "source": "Cointelegraph",
       "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 21:40:33 +0000",
+      "source": "Cointelegraph",
+      "text": "US Congress passes bill to ban prediction market bets on war, death The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting."
+    },
+    {
+      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+      "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 21:00:29 +0000",
+      "source": "Cointelegraph",
+      "text": "AI models cast doubt on agentic payments gaining traction in 2027 Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments."
+    },
+    {
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+      "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 20:38:35 +0000",
+      "source": "Cointelegraph",
+      "text": "JPMorgan extends blockchain deposit services to Japanese lenders: Report The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients."
+    },
+    {
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 19:25:26 +0000",
+      "source": "Cointelegraph",
+      "text": "BlackRock, VanEck funds rank highest in Solana token risk assessment All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization."
+    },
+    {
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 18:26:41 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitmine reaches 5% of Ether supply despite $11B in paper losses Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025."
+    },
+    {
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 17:42:56 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin falls toward $45K as Iran vows to break US naval blockade Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January."
+    },
+    {
+      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+      "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 16:48:15 +0000",
+      "source": "Cointelegraph",
+      "text": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88% An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures."
     },
     {
       "title": "Aptos community approves post-quantum signatures with 100% support",
@@ -419,55 +483,6 @@
       "published": "Sun, 20 Dec 2026 14:00:00 +0000",
       "source": "Cointelegraph",
       "text": "How the fight against financial crime is helping criminals A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk."
-    },
-    {
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 11:53:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Microsoft accelerates post-quantum encryption development: Reuters Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029."
-    },
-    {
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 09:05:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Ethereum wallets should be quantum-safe without moving funds in 2027 Developers have scheduled two upgrades for the Hegótá fork next year"
-    },
-    {
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 07:43:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Korean crypto investors feeling quantum anxiety as they near retirement: Report Investors 40 and above make up about 80 percent of crypto holdings in Korea."
-    },
-    {
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 22:05:48 +0000",
-      "source": "Cointelegraph",
-      "text": "Binance restricts KuCoin transactions following EU sanctions The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions."
-    },
-    {
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 21:31:21 +0000",
-      "source": "Cointelegraph",
-      "text": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’ The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets."
-    },
-    {
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 21:09:22 +0000",
-      "source": "Cointelegraph",
-      "text": "Texas adopts new power grid fees for Bitcoin miners, AI data centers The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin."
-    },
-    {
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 20:49:01 +0000",
-      "source": "Cointelegraph",
-      "text": "French Parliament passes 2027 budget without stablecoin swap tax A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros."
     }
   ],
   "paper": {
@@ -709,6 +724,16 @@
         "stopLoss": 43.3608,
         "takeProfit": 41.4384,
         "entryTime": "2026-12-21T15:59:36.435680+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "HOMEUSDT",
+        "side": "SELL",
+        "entry": 0.00679,
+        "stopLoss": 0.00689185,
+        "takeProfit": 0.0065863,
+        "entryTime": "2026-12-21T22:53:23.840330+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }

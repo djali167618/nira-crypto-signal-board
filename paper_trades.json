@@ -239,6 +239,16 @@
       "entryTime": "2026-12-21T15:59:36.435680+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "side": "SELL",
+      "entry": 0.00679,
+      "stopLoss": 0.00689185,
+      "takeProfit": 0.0065863,
+      "entryTime": "2026-12-21T22:53:23.840330+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
     }
   ],
   "closed": [
