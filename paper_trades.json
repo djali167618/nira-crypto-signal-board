@@ -131,16 +131,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "NEARUSDT",
-      "side": "BUY",
-      "entry": 2.315,
-      "stopLoss": 2.280275,
-      "takeProfit": 2.38445,
-      "entryTime": "2026-12-17T08:50:21.047281+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "NVDABUSDT",
       "side": "BUY",
       "entry": 139.39,
@@ -267,6 +257,16 @@
       "stopLoss": 60.4128,
       "takeProfit": 57.7344,
       "entryTime": "2026-12-20T21:55:02.180617+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SELL",
+      "entry": 2.276,
+      "stopLoss": 2.31014,
+      "takeProfit": 2.20772,
+      "entryTime": "2026-12-21T00:51:27.154220+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -5185,6 +5185,19 @@
       "exitPrice": 662.3,
       "exitTime": "2026-12-20T18:38:57.898979+00:00",
       "pnlPercent": -1.692
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "BUY",
+      "entry": 2.315,
+      "stopLoss": 2.280275,
+      "takeProfit": 2.38445,
+      "entryTime": "2026-12-17T08:50:21.047281+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 2.276,
+      "exitTime": "2026-12-21T00:51:27.154220+00:00",
+      "pnlPercent": -1.685
     }
   ]
 }
