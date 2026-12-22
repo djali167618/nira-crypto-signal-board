@@ -201,16 +201,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "ETHUSDT",
-      "side": "SELL",
-      "entry": 1482.74,
-      "stopLoss": 1504.9811,
-      "takeProfit": 1438.2578,
-      "entryTime": "2026-12-21T15:59:36.435680+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "XRPUSDT",
       "side": "SELL",
       "entry": 0.7501,
@@ -237,16 +227,6 @@
       "stopLoss": 43.3608,
       "takeProfit": 41.4384,
       "entryTime": "2026-12-21T15:59:36.435680+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "side": "SELL",
-      "entry": 0.00679,
-      "stopLoss": 0.00689185,
-      "takeProfit": 0.0065863,
-      "entryTime": "2026-12-21T22:53:23.840330+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -5282,6 +5262,32 @@
       "exitPrice": 626.7,
       "exitTime": "2026-12-21T15:59:36.435680+00:00",
       "pnlPercent": 5.375
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "entry": 1482.74,
+      "stopLoss": 1504.9811,
+      "takeProfit": 1438.2578,
+      "entryTime": "2026-12-21T15:59:36.435680+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 1506.13,
+      "exitTime": "2026-12-22T03:36:15.581208+00:00",
+      "pnlPercent": -1.577
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "side": "SELL",
+      "entry": 0.00679,
+      "stopLoss": 0.00689185,
+      "takeProfit": 0.0065863,
+      "entryTime": "2026-12-21T22:53:23.840330+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.00693,
+      "exitTime": "2026-12-22T03:36:15.581208+00:00",
+      "pnlPercent": -2.062
     }
   ]
 }
