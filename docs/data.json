@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22 03:36:15 UTC",
+  "generatedAt": "2026-12-22 10:44:33 UTC",
   "interval": "15m candles",
-  "marketSentiment": -56,
-  "overallNewsScore": -20,
+  "marketSentiment": -53,
+  "overallNewsScore": -9,
   "fearGreed": {
     "value": 12,
     "label": "Extreme Fear",
@@ -12,21 +12,42 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 45648.55,
-      "change24h": -0.034,
-      "volume24h": 992164395.587655,
+      "price": 45615.96,
+      "change24h": 0.882,
+      "volume24h": 1077560143.7996676,
       "technical": {
-        "rsi": 68.7,
-        "ema9": 45392.39353802521,
-        "ema21": 45198.49659347894,
+        "rsi": 58.5,
+        "ema9": 45390.285863860336,
+        "ema21": 45295.58163899403,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 2.03,
-        "score": 84
+        "volumeRatio": 1.54,
+        "score": 94
       },
-      "newsScore": -10,
+      "newsScore": -20,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+          "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 22 Dec 2026 10:14:15 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak."
+        },
+        {
+          "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+          "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 22 Dec 2026 09:27:56 +0000",
+          "source": "Cointelegraph",
+          "text": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion."
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 22 Dec 2026 06:00:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
         {
           "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
           "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -35,57 +56,43 @@
           "text": "Bitcoin wallet provider Casa warns of phishing after customer data breach Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses."
         },
         {
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 21 Dec 2026 22:20:25 +0000",
-          "source": "Cointelegraph",
-          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-        },
-        {
           "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
           "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "published": "Mon, 21 Dec 2026 17:42:56 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin falls toward $45K as Iran vows to break US naval blockade Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January."
-        },
-        {
-          "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-          "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 21 Dec 2026 13:28:07 +0000",
-          "source": "Cointelegraph",
-          "text": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks."
-        },
-        {
-          "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-          "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 21 Dec 2026 10:08:20 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin slips below $46k after $900M in weekly ETF outflows Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day."
         }
       ],
-      "marketSentiment": -56,
-      "combinedScore": 60,
+      "marketSentiment": -53,
+      "combinedScore": 64,
       "signal": "WAIT",
-      "reason": "Technical 84/100; News -10; Market sentiment -56."
+      "reason": "Technical 94/100; News -20; Market sentiment -53."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1506.13,
-      "change24h": -0.021,
-      "volume24h": 421695932.738714,
+      "price": 1477.42,
+      "change24h": -1.055,
+      "volume24h": 482733767.218178,
       "technical": {
-        "rsi": 66.8,
-        "ema9": 1498.9118848291607,
-        "ema21": 1491.320130932966,
+        "rsi": 53.0,
+        "ema9": 1468.7887953680997,
+        "ema21": 1469.6162375212855,
         "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.21,
-        "score": 89
+        "emaBull": false,
+        "volumeRatio": 0.47,
+        "score": 47
       },
-      "newsScore": -33,
+      "newsScore": -14,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+          "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 22 Dec 2026 09:27:56 +0000",
+          "source": "Cointelegraph",
+          "text": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion."
+        },
         {
           "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
           "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -108,39 +115,32 @@
           "text": "Ethereum wallets should be quantum-safe without moving funds in 2027 Developers have scheduled two upgrades for the Hegótá fork next year"
         },
         {
-          "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-          "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
-          "published": "Mon, 21 Dec 2026 16:45:59 +0000",
+          "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+          "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+          "published": "Tue, 22 Dec 2026 05:28:05 +0000",
           "source": "CoinDesk",
-          "text": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply The Ethereum treasury's 76-week ether buying spree is over, Lee confirmed to CoinDesk."
-        },
-        {
-          "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-          "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-          "published": "Mon, 21 Dec 2026 12:49:28 +0000",
-          "source": "CoinDesk",
-          "text": "Ethereum plans to suspend security penalty over quantum attack concerns Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators penalized at once."
+          "text": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet."
         }
       ],
-      "marketSentiment": -56,
-      "combinedScore": 59,
+      "marketSentiment": -53,
+      "combinedScore": 41,
       "signal": "WAIT",
-      "reason": "Technical 89/100; News -33; Market sentiment -56."
+      "reason": "Technical 47/100; News -14; Market sentiment -53."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 57.95,
-      "change24h": -2.012,
-      "volume24h": 136762894.56384,
+      "price": 57.8,
+      "change24h": -0.224,
+      "volume24h": 146107067.30125,
       "technical": {
-        "rsi": 55.5,
-        "ema9": 57.91972889968946,
-        "ema21": 57.814026676103836,
+        "rsi": 54.6,
+        "ema9": 57.38675032672821,
+        "ema21": 57.345280332940156,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 1.02,
-        "score": 89
+        "volumeRatio": 0.7,
+        "score": 77
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -153,189 +153,239 @@
           "text": "BlackRock, VanEck funds rank highest in Solana token risk assessment All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization."
         }
       ],
-      "marketSentiment": -56,
-      "combinedScore": 79,
+      "marketSentiment": -53,
+      "combinedScore": 73,
       "signal": "BUY",
-      "reason": "Technical 89/100; News +100; Market sentiment -56."
+      "reason": "Technical 77/100; News +100; Market sentiment -53."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.9999,
-      "change24h": 0.038,
-      "volume24h": 106060803.74992,
+      "price": 1.00014,
+      "change24h": 0.026,
+      "volume24h": 114810669.92674,
       "technical": {
-        "rsi": 60.8,
-        "ema9": 0.9998145842388535,
-        "ema21": 0.9997594313158396,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.3,
-        "score": 89
+        "rsi": 55.4,
+        "ema9": 0.9998553365825178,
+        "ema21": 0.9998564927778368,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.15,
+        "score": 35
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -56,
-      "combinedScore": 64,
+      "marketSentiment": -53,
+      "combinedScore": 37,
       "signal": "WAIT",
-      "reason": "Technical 89/100; News +0; Market sentiment -56."
+      "reason": "Technical 35/100; News +0; Market sentiment -53."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 620.2,
-      "change24h": -5.831,
-      "volume24h": 60276499.41147,
+      "price": 616.6,
+      "change24h": -4.919,
+      "volume24h": 71430753.03779,
       "technical": {
-        "rsi": 54.2,
-        "ema9": 616.8961033906826,
-        "ema21": 615.4106817485974,
+        "rsi": 59.8,
+        "ema9": 611.7297475815178,
+        "ema21": 609.4348915091383,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.7,
-        "score": 77
+        "volumeRatio": 1.63,
+        "score": 94
       },
       "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -56,
-      "combinedScore": 58,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -56."
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "coin": "HOME",
-      "price": 0.00693,
-      "change24h": 125.0,
-      "volume24h": 57815463.04621,
-      "technical": {
-        "rsi": 61.0,
-        "ema9": 0.006586106671405155,
-        "ema21": 0.006559246588331412,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.94,
-        "score": 84
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -56,
-      "combinedScore": 61,
-      "signal": "WAIT",
-      "reason": "Technical 84/100; News +0; Market sentiment -56."
-    },
-    {
-      "symbol": "XRPUSDT",
-      "coin": "XRP",
-      "price": 0.7556,
-      "change24h": -1.473,
-      "volume24h": 56075567.18435,
-      "technical": {
-        "rsi": 57.5,
-        "ema9": 0.7544980175719826,
-        "ema21": 0.7533694596214568,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.24,
-        "score": 89
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -56,
-      "combinedScore": 64,
-      "signal": "WAIT",
-      "reason": "Technical 89/100; News +0; Market sentiment -56."
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+          "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+          "published": "Tue, 22 Dec 2026 05:21:53 +0000",
+          "source": "CoinDesk",
+          "text": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop."
+        }
+      ],
+      "marketSentiment": -53,
+      "combinedScore": 67,
+      "signal": "BUY",
+      "reason": "Technical 94/100; News +0; Market sentiment -53."
     },
     {
       "symbol": "UUSDT",
       "coin": "U",
-      "price": 1.00058,
-      "change24h": 0.002,
-      "volume24h": 54705898.7955,
+      "price": 1.00051,
+      "change24h": -0.008,
+      "volume24h": 68749872.39239,
       "technical": {
-        "rsi": 52.7,
-        "ema9": 1.0005929453718903,
-        "ema21": 1.0005810157444295,
+        "rsi": 50.0,
+        "ema9": 1.0004760076348944,
+        "ema21": 1.0004923266877486,
         "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.4,
-        "score": 77
+        "emaBull": false,
+        "volumeRatio": 0.21,
+        "score": 47
       },
-      "newsScore": -50,
-      "newsCount": 2,
+      "newsScore": -33,
+      "newsCount": 3,
       "news": [
+        {
+          "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+          "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+          "published": "Tue, 22 Dec 2026 08:10:47 +0000",
+          "source": "CoinDesk",
+          "text": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak The U.S. Department of Justice's Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak."
+        },
+        {
+          "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+          "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+          "published": "Tue, 22 Dec 2026 05:21:53 +0000",
+          "source": "CoinDesk",
+          "text": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop."
+        },
         {
           "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
           "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
           "published": "Mon, 21 Dec 2026 20:52:58 +0000",
           "source": "CoinDesk",
           "text": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban The legislation is on its way to President Trump's desk, but it doesn't address popular sports betting, focusing only on death, war, terrorism and assassination."
-        },
-        {
-          "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-          "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-          "published": "Sun, 20 Dec 2026 22:21:27 +0000",
-          "source": "CoinDesk",
-          "text": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors."
         }
       ],
-      "marketSentiment": -56,
-      "combinedScore": 50,
+      "marketSentiment": -53,
+      "combinedScore": 38,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News -50; Market sentiment -56."
+      "reason": "Technical 47/100; News -33; Market sentiment -53."
     },
     {
-      "symbol": "SOXLBUSDT",
-      "coin": "SOXLB",
-      "price": 42.43,
-      "change24h": -5.29,
-      "volume24h": 41234600.9325,
+      "symbol": "XRPUSDT",
+      "coin": "XRP",
+      "price": 0.7511,
+      "change24h": -1.08,
+      "volume24h": 61616988.60383,
       "technical": {
-        "rsi": 41.3,
-        "ema9": 42.94700151398692,
-        "ema21": 43.0842733978826,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.51,
-        "score": 11
+        "rsi": 53.3,
+        "ema9": 0.74719726143157,
+        "ema21": 0.7469007615439314,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.4,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -56,
-      "combinedScore": 25,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -56."
+      "marketSentiment": -53,
+      "combinedScore": 58,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -53."
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "coin": "HOME",
+      "price": 0.00634,
+      "change24h": 36.933,
+      "volume24h": 59413595.82368,
+      "technical": {
+        "rsi": 53.9,
+        "ema9": 0.006678068948382669,
+        "ema21": 0.006664113025414785,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.9,
+        "score": 77
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -53,
+      "combinedScore": 58,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -53."
     },
     {
       "symbol": "RLUSDUSDT",
       "coin": "RLUSD",
-      "price": 1.0012,
-      "change24h": 0.04,
-      "volume24h": 39185951.9844,
+      "price": 1.0011,
+      "change24h": 0.03,
+      "volume24h": 47865688.6912,
       "technical": {
-        "rsi": 56.2,
-        "ema9": 1.001134602262273,
-        "ema21": 1.0011020160855468,
+        "rsi": 50.4,
+        "ema9": 1.0011066077169022,
+        "ema21": 1.0010959718862043,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.02,
-        "score": 89
+        "volumeRatio": 16.04,
+        "score": 72
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -56,
-      "combinedScore": 64,
+      "marketSentiment": -53,
+      "combinedScore": 56,
       "signal": "WAIT",
-      "reason": "Technical 89/100; News +0; Market sentiment -56."
+      "reason": "Technical 72/100; News +0; Market sentiment -53."
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "coin": "SOXLB",
+      "price": 38.83,
+      "change24h": -14.977,
+      "volume24h": 39681136.65333,
+      "technical": {
+        "rsi": 28.8,
+        "ema9": 39.196739441933175,
+        "ema21": 39.84118136022219,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 1.27,
+        "score": 35
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -53,
+      "combinedScore": 37,
+      "signal": "WAIT",
+      "reason": "Technical 35/100; News +0; Market sentiment -53."
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 22 Dec 2026 10:14:15 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak."
+    },
+    {
+      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 22 Dec 2026 09:27:56 +0000",
+      "source": "Cointelegraph",
+      "text": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion."
+    },
+    {
+      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+      "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 22 Dec 2026 07:55:40 +0000",
+      "source": "Cointelegraph",
+      "text": "Ondo founder’s mother plans to hire new CEO after court victory Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 22 Dec 2026 06:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 22 Dec 2026 03:36:21 +0000",
+      "source": "Cointelegraph",
+      "text": "BitGo wins $100M ruling against Galaxy Digital over failed merger A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance."
+    },
     {
       "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
       "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -356,13 +406,6 @@
       "published": "Mon, 21 Dec 2026 23:08:15 +0000",
       "source": "Cointelegraph",
       "text": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 22:20:25 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "US Congress passes bill to ban prediction market bets on war, death",
@@ -447,34 +490,6 @@
       "published": "Mon, 21 Dec 2026 10:32:11 +0000",
       "source": "Cointelegraph",
       "text": "US Senate confirms four new SEC, CFTC commissioners The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner."
-    },
-    {
-      "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
-      "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 10:22:30 +0000",
-      "source": "Cointelegraph",
-      "text": "Late Ondo founder’s mother wins key ruling in battle for control: Report A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order."
-    },
-    {
-      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 10:08:20 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin slips below $46k after $900M in weekly ETF outflows Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day."
-    },
-    {
-      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
-      "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 09:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitget secures MiCA license in Austria, eyes European expansion Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting."
-    },
-    {
-      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-      "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 03:52:03 +0000",
-      "source": "Cointelegraph",
-      "text": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily."
     }
   ],
   "paper": {
@@ -695,16 +710,6 @@
         "entry": 626.7,
         "stopLoss": 636.1005,
         "takeProfit": 607.899,
-        "entryTime": "2026-12-21T15:59:36.435680+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "SOXLBUSDT",
-        "side": "SELL",
-        "entry": 42.72,
-        "stopLoss": 43.3608,
-        "takeProfit": 41.4384,
         "entryTime": "2026-12-21T15:59:36.435680+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
@@ -5767,6 +5772,19 @@
         "exitPrice": 0.00693,
         "exitTime": "2026-12-22T03:36:15.581208+00:00",
         "pnlPercent": -2.062
+      },
+      {
+        "symbol": "SOXLBUSDT",
+        "side": "SELL",
+        "entry": 42.72,
+        "stopLoss": 43.3608,
+        "takeProfit": 41.4384,
+        "entryTime": "2026-12-21T15:59:36.435680+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 38.83,
+        "exitTime": "2026-12-22T10:44:33.757023+00:00",
+        "pnlPercent": 9.106
       }
     ]
   },
