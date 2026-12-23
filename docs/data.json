@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 09:10:20 UTC",
+  "generatedAt": "2026-12-23 16:34:50 UTC",
   "interval": "15m candles",
   "marketSentiment": -48,
   "overallNewsScore": 12,
@@ -12,21 +12,35 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 47382.6,
-      "change24h": 3.888,
-      "volume24h": 1538437932.9706593,
+      "price": 46834.06,
+      "change24h": 2.832,
+      "volume24h": 1601217569.33715,
       "technical": {
-        "rsi": 51.7,
-        "ema9": 47299.84714817177,
-        "ema21": 47272.13375305007,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.36,
-        "score": 77
+        "rsi": 47.4,
+        "ema9": 46698.09686622113,
+        "ema21": 46853.46902360801,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.76,
+        "score": 23
       },
       "newsScore": -10,
       "newsCount": 5,
       "news": [
+        {
+          "title": "How to survive a merry little crypto interrogation this Christmas",
+          "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 23 Dec 2026 11:00:00 +0000",
+          "source": "Cointelegraph",
+          "text": "How to survive a merry little crypto interrogation this Christmas Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling."
+        },
+        {
+          "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+          "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 23 Dec 2026 09:38:14 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets."
+        },
         {
           "title": "China takes another swing at Bitcoin mining, this time targets rig production",
           "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -47,45 +61,38 @@
           "published": "Tue, 22 Dec 2026 17:15:35 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion."
-        },
-        {
-          "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-          "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 22 Dec 2026 13:00:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins."
-        },
-        {
-          "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-          "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 22 Dec 2026 11:40:44 +0000",
-          "source": "Cointelegraph",
-          "text": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery."
         }
       ],
       "marketSentiment": -48,
-      "combinedScore": 57,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News -10; Market sentiment -48."
+      "combinedScore": 30,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News -10; Market sentiment -48."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1523.61,
-      "change24h": 3.163,
-      "volume24h": 702412651.823916,
+      "price": 1502.37,
+      "change24h": 1.76,
+      "volume24h": 693452695.360708,
       "technical": {
-        "rsi": 47.5,
-        "ema9": 1523.2880617644996,
-        "ema21": 1523.4291414149823,
+        "rsi": 44.0,
+        "ema9": 1500.9537896187019,
+        "ema21": 1506.5771417390972,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.51,
-        "score": 23
+        "volumeRatio": 0.43,
+        "score": 11
       },
-      "newsScore": 33,
+      "newsScore": 60,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+          "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 23 Dec 2026 12:30:44 +0000",
+          "source": "Cointelegraph",
+          "text": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards."
+        },
         {
           "title": "Eclipse announces wind-down 2 years after mainnet launch",
           "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -99,13 +106,6 @@
           "published": "Tue, 22 Dec 2026 09:27:56 +0000",
           "source": "Cointelegraph",
           "text": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion."
-        },
-        {
-          "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-          "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 21 Dec 2026 18:26:41 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitmine reaches 5% of Ether supply despite $11B in paper losses Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025."
         },
         {
           "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
@@ -123,78 +123,70 @@
         }
       ],
       "marketSentiment": -48,
-      "combinedScore": 37,
-      "signal": "WAIT",
-      "reason": "Technical 23/100; News +33; Market sentiment -48."
+      "combinedScore": 35,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +60; Market sentiment -48."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 719.1,
-      "change24h": 17.022,
-      "volume24h": 332192352.52482,
+      "price": 703.3,
+      "change24h": 16.056,
+      "volume24h": 370930063.91162,
       "technical": {
-        "rsi": 45.0,
-        "ema9": 713.4966367389297,
-        "ema21": 716.9442520838901,
-        "macdBull": true,
+        "rsi": 46.9,
+        "ema9": 699.5397415912801,
+        "ema21": 705.9274036107482,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.37,
-        "score": 35
+        "volumeRatio": 0.7,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -48,
-      "combinedScore": 38,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -48."
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -48."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 59.17,
-      "change24h": 2.726,
-      "volume24h": 257583016.86026,
+      "price": 58.69,
+      "change24h": 1.892,
+      "volume24h": 239777412.95011,
       "technical": {
-        "rsi": 55.2,
-        "ema9": 58.987883672876144,
-        "ema21": 58.8884872894733,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.84,
-        "score": 89
+        "rsi": 49.3,
+        "ema9": 58.57877975588585,
+        "ema21": 58.69969382791384,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.62,
+        "score": 23
       },
-      "newsScore": 100,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-          "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 21 Dec 2026 19:25:26 +0000",
-          "source": "Cointelegraph",
-          "text": "BlackRock, VanEck funds rank highest in Solana token risk assessment All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization."
-        }
-      ],
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
       "marketSentiment": -48,
-      "combinedScore": 80,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +100; Market sentiment -48."
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -48."
     },
     {
       "symbol": "UUSDT",
       "coin": "U",
-      "price": 0.99998,
-      "change24h": -0.046,
-      "volume24h": 169370839.14551,
+      "price": 1.00064,
+      "change24h": 0.037,
+      "volume24h": 117320888.95944,
       "technical": {
-        "rsi": 53.5,
-        "ema9": 0.9999370210879494,
-        "ema21": 0.9999503694491272,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.26,
-        "score": 47
+        "rsi": 74.8,
+        "ema9": 1.0005676321458647,
+        "ema21": 1.0004758912733107,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 0.42,
+        "score": 48
       },
       "newsScore": 50,
       "newsCount": 2,
@@ -215,92 +207,54 @@
         }
       ],
       "marketSentiment": -48,
-      "combinedScore": 51,
+      "combinedScore": 52,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +50; Market sentiment -48."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 0.99969,
-      "change24h": -0.015,
-      "volume24h": 118389881.80417,
-      "technical": {
-        "rsi": 37.7,
-        "ema9": 0.9998090832396818,
-        "ema21": 0.9998528535810387,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.31,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -48,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -48."
+      "reason": "Technical 48/100; News +50; Market sentiment -48."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7728,
-      "change24h": 3.26,
-      "volume24h": 103811108.21378,
+      "price": 0.7619,
+      "change24h": 2.64,
+      "volume24h": 112456487.68813,
       "technical": {
-        "rsi": 53.8,
-        "ema9": 0.7707548992981825,
-        "ema21": 0.7690288226028695,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.92,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -48,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -48."
-    },
-    {
-      "symbol": "RLUSDUSDT",
-      "coin": "RLUSD",
-      "price": 1.0011,
-      "change24h": 0.01,
-      "volume24h": 64685234.9413,
-      "technical": {
-        "rsi": 47.8,
-        "ema9": 1.0011479776380219,
-        "ema21": 1.0011376100733516,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.12,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -48,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -48."
-    },
-    {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 452.6,
-      "change24h": 1.868,
-      "volume24h": 64632057.82909,
-      "technical": {
-        "rsi": 51.0,
-        "ema9": 451.0139678879568,
-        "ema21": 451.06373784390433,
+        "rsi": 48.1,
+        "ema9": 0.7605876815239944,
+        "ema21": 0.7622049663886159,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.74,
+        "volumeRatio": 0.31,
+        "score": 47
+      },
+      "newsScore": 0,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+          "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+          "published": "Wed, 23 Dec 2026 12:09:01 +0000",
+          "source": "CoinDesk",
+          "text": "XRP falls 19% in a month as sellers keep the upper hand on Binance Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second."
+        }
+      ],
+      "marketSentiment": -48,
+      "combinedScore": 44,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +0; Market sentiment -48."
+    },
+    {
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 0.99964,
+      "change24h": -0.058,
+      "volume24h": 109244357.6682,
+      "technical": {
+        "rsi": 47.6,
+        "ema9": 0.999645449897864,
+        "ema21": 0.9996626389576408,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.08,
         "score": 47
       },
       "newsScore": 0,
@@ -312,18 +266,41 @@
       "reason": "Technical 47/100; News +0; Market sentiment -48."
     },
     {
-      "symbol": "SOXLBUSDT",
-      "coin": "SOXLB",
-      "price": 37.26,
-      "change24h": -6.217,
-      "volume24h": 52820875.63484,
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 449.6,
+      "change24h": 1.307,
+      "volume24h": 64205092.83319,
       "technical": {
-        "rsi": 50.3,
-        "ema9": 37.270176895340335,
-        "ema21": 37.12773509529455,
+        "rsi": 52.3,
+        "ema9": 449.05853657749327,
+        "ema21": 449.5430016855651,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.53,
+        "score": 47
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -48,
+      "combinedScore": 44,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +0; Market sentiment -48."
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "coin": "RLUSD",
+      "price": 1.0011,
+      "change24h": 0.01,
+      "volume24h": 49542698.7359,
+      "technical": {
+        "rsi": 49.7,
+        "ema9": 1.001108242165705,
+        "ema21": 1.0011042952608036,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.43,
+        "volumeRatio": 0.02,
         "score": 77
       },
       "newsScore": 0,
@@ -333,9 +310,82 @@
       "combinedScore": 59,
       "signal": "WAIT",
       "reason": "Technical 77/100; News +0; Market sentiment -48."
+    },
+    {
+      "symbol": "NEARUSDT",
+      "coin": "NEAR",
+      "price": 2.161,
+      "change24h": 4.044,
+      "volume24h": 47392318.3239,
+      "technical": {
+        "rsi": 50.4,
+        "ema9": 2.147221344085909,
+        "ema21": 2.1531980362483294,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.84,
+        "score": 23
+      },
+      "newsScore": -100,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+          "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 22 Dec 2026 17:15:35 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion."
+        }
+      ],
+      "marketSentiment": -48,
+      "combinedScore": 17,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News -100; Market sentiment -48."
     }
   ],
   "news": [
+    {
+      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 12:54:54 +0000",
+      "source": "Cointelegraph",
+      "text": "UAE investor exits 49% WLFI stake ahead of US probes: Report A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025."
+    },
+    {
+      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 12:30:44 +0000",
+      "source": "Cointelegraph",
+      "text": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards."
+    },
+    {
+      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+      "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 11:46:08 +0000",
+      "source": "Cointelegraph",
+      "text": "Paribu puts hot wallet theft at $13.6M as withdrawals resume Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests."
+    },
+    {
+      "title": "How to survive a merry little crypto interrogation this Christmas",
+      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 11:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "How to survive a merry little crypto interrogation this Christmas Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling."
+    },
+    {
+      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+      "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 10:44:56 +0000",
+      "source": "Cointelegraph",
+      "text": "French working group wants Paris to become a tokenized stock hub by 2030 The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain."
+    },
+    {
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 09:38:14 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets."
+    },
     {
       "title": "China takes another swing at Bitcoin mining, this time targets rig production",
       "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -433,48 +483,6 @@
       "published": "Tue, 22 Dec 2026 12:21:50 +0000",
       "source": "Cointelegraph",
       "text": "Russia passes bill with up to 5 years in prison for illegal crypto mining Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense."
-    },
-    {
-      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-      "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 12:01:57 +0000",
-      "source": "Cointelegraph",
-      "text": "Banks vs crypto: Who is more resilient to AI and quantum threats? Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack."
-    },
-    {
-      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 11:40:44 +0000",
-      "source": "Cointelegraph",
-      "text": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery."
-    },
-    {
-      "title": "Eclipse announces wind-down 2 years after mainnet launch",
-      "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 10:53:12 +0000",
-      "source": "Cointelegraph",
-      "text": "Eclipse announces wind-down 2 years after mainnet launch Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown."
-    },
-    {
-      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-      "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 10:14:15 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak."
-    },
-    {
-      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-      "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 09:27:56 +0000",
-      "source": "Cointelegraph",
-      "text": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion."
-    },
-    {
-      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
-      "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 07:55:40 +0000",
-      "source": "Cointelegraph",
-      "text": "Ondo founder’s mother plans to hire new CEO after court victory Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control."
     }
   ],
   "paper": {
@@ -726,6 +734,16 @@
         "stopLoss": 58.28245,
         "takeProfit": 60.9451,
         "entryTime": "2026-12-23T09:10:20.140940+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "SELL",
+        "entry": 2.161,
+        "stopLoss": 2.193415,
+        "takeProfit": 2.09617,
+        "entryTime": "2026-12-23T16:34:50.043745+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }

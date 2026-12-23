@@ -249,6 +249,16 @@
       "entryTime": "2026-12-23T09:10:20.140940+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SELL",
+      "entry": 2.161,
+      "stopLoss": 2.193415,
+      "takeProfit": 2.09617,
+      "entryTime": "2026-12-23T16:34:50.043745+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
     }
   ],
   "closed": [
