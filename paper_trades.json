@@ -241,12 +241,12 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "SOXLBUSDT",
-      "side": "SELL",
-      "entry": 36.54,
-      "stopLoss": 37.0881,
-      "takeProfit": 35.4438,
-      "entryTime": "2026-12-23T02:45:22.333845+00:00",
+      "symbol": "SOLUSDT",
+      "side": "BUY",
+      "entry": 59.17,
+      "stopLoss": 58.28245,
+      "takeProfit": 60.9451,
+      "entryTime": "2026-12-23T09:10:20.140940+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -5451,6 +5451,19 @@
       "exitPrice": 36.54,
       "exitTime": "2026-12-23T02:45:22.333845+00:00",
       "pnlPercent": -5.752
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "side": "SELL",
+      "entry": 36.54,
+      "stopLoss": 37.0881,
+      "takeProfit": 35.4438,
+      "entryTime": "2026-12-23T02:45:22.333845+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 37.26,
+      "exitTime": "2026-12-23T09:10:20.140940+00:00",
+      "pnlPercent": -1.97
     }
   ]
 }
