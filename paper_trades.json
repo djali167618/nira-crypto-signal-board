@@ -249,16 +249,6 @@
       "entryTime": "2026-12-23T09:10:20.140940+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "NEARUSDT",
-      "side": "SELL",
-      "entry": 2.161,
-      "stopLoss": 2.193415,
-      "takeProfit": 2.09617,
-      "entryTime": "2026-12-23T16:34:50.043745+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
     }
   ],
   "closed": [
@@ -5474,6 +5464,19 @@
       "exitPrice": 37.26,
       "exitTime": "2026-12-23T09:10:20.140940+00:00",
       "pnlPercent": -1.97
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SELL",
+      "entry": 2.161,
+      "stopLoss": 2.193415,
+      "takeProfit": 2.09617,
+      "entryTime": "2026-12-23T16:34:50.043745+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 2.201,
+      "exitTime": "2026-12-23T21:30:24.452103+00:00",
+      "pnlPercent": -1.851
     }
   ]
 }

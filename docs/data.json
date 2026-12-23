@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23 16:34:50 UTC",
+  "generatedAt": "2026-12-23 21:30:24 UTC",
   "interval": "15m candles",
-  "marketSentiment": -48,
-  "overallNewsScore": 12,
+  "marketSentiment": -45,
+  "overallNewsScore": 20,
   "fearGreed": {
     "value": 10,
     "label": "Extreme Fear",
@@ -12,21 +12,35 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 46834.06,
-      "change24h": 2.832,
-      "volume24h": 1601217569.33715,
+      "price": 46946.05,
+      "change24h": -1.986,
+      "volume24h": 1348296518.5326161,
       "technical": {
-        "rsi": 47.4,
-        "ema9": 46698.09686622113,
-        "ema21": 46853.46902360801,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.76,
-        "score": 23
+        "rsi": 47.8,
+        "ema9": 47060.05530741844,
+        "ema21": 47015.6494050879,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.24,
+        "score": 77
       },
       "newsScore": -10,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 23 Dec 2026 21:19:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
+          "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+          "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 23 Dec 2026 17:40:18 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin trades near $47K as US inflation fuels rate hike expectations Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
+        },
         {
           "title": "How to survive a merry little crypto interrogation this Christmas",
           "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -47,41 +61,27 @@
           "published": "Wed, 23 Dec 2026 09:00:17 +0000",
           "source": "Cointelegraph",
           "text": "China takes another swing at Bitcoin mining, this time targets rig production China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations."
-        },
-        {
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 23 Dec 2026 05:57:22 +0000",
-          "source": "Cointelegraph",
-          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-        },
-        {
-          "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-          "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 22 Dec 2026 17:15:35 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion."
         }
       ],
-      "marketSentiment": -48,
-      "combinedScore": 30,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News -10; Market sentiment -48."
+      "marketSentiment": -45,
+      "combinedScore": 58,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News -10; Market sentiment -45."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1502.37,
-      "change24h": 1.76,
-      "volume24h": 693452695.360708,
+      "price": 1517.92,
+      "change24h": -1.338,
+      "volume24h": 632947718.259237,
       "technical": {
-        "rsi": 44.0,
-        "ema9": 1500.9537896187019,
-        "ema21": 1506.5771417390972,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.43,
-        "score": 11
+        "rsi": 55.9,
+        "ema9": 1517.427320790165,
+        "ema21": 1514.5844860585933,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.03,
+        "score": 89
       },
       "newsScore": 60,
       "newsCount": 5,
@@ -122,71 +122,71 @@
           "text": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars."
         }
       ],
-      "marketSentiment": -48,
-      "combinedScore": 35,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +60; Market sentiment -48."
+      "marketSentiment": -45,
+      "combinedScore": 74,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +60; Market sentiment -45."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 703.3,
-      "change24h": 16.056,
-      "volume24h": 370930063.91162,
+      "price": 718.6,
+      "change24h": -4.48,
+      "volume24h": 274301030.34205,
       "technical": {
-        "rsi": 46.9,
-        "ema9": 699.5397415912801,
-        "ema21": 705.9274036107482,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.7,
-        "score": 23
+        "rsi": 53.2,
+        "ema9": 721.0962008908123,
+        "ema21": 716.0060760952406,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.1,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -48,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -48."
+      "marketSentiment": -45,
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 58.69,
-      "change24h": 1.892,
-      "volume24h": 239777412.95011,
+      "price": 58.8,
+      "change24h": -3.098,
+      "volume24h": 221378138.02164,
       "technical": {
-        "rsi": 49.3,
-        "ema9": 58.57877975588585,
-        "ema21": 58.69969382791384,
+        "rsi": 42.3,
+        "ema9": 59.173137293861274,
+        "ema21": 59.14477508452207,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.62,
-        "score": 23
+        "emaBull": true,
+        "volumeRatio": 1.67,
+        "score": 36
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -48,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -48."
+      "marketSentiment": -45,
+      "combinedScore": 38,
+      "signal": "WAIT",
+      "reason": "Technical 36/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "UUSDT",
       "coin": "U",
-      "price": 1.00064,
-      "change24h": 0.037,
-      "volume24h": 117320888.95944,
+      "price": 1.0005,
+      "change24h": 0.024,
+      "volume24h": 132415870.18349,
       "technical": {
-        "rsi": 74.8,
-        "ema9": 1.0005676321458647,
-        "ema21": 1.0004758912733107,
+        "rsi": 45.9,
+        "ema9": 1.000517354892868,
+        "ema21": 1.0005295658070161,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.42,
-        "score": 48
+        "emaBull": false,
+        "volumeRatio": 0.19,
+        "score": 23
       },
       "newsScore": 50,
       "newsCount": 2,
@@ -206,25 +206,48 @@
           "text": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak The U.S. Department of Justice's Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak."
         }
       ],
-      "marketSentiment": -48,
-      "combinedScore": 52,
+      "marketSentiment": -45,
+      "combinedScore": 40,
       "signal": "WAIT",
-      "reason": "Technical 48/100; News +50; Market sentiment -48."
+      "reason": "Technical 23/100; News +50; Market sentiment -45."
+    },
+    {
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 0.99989,
+      "change24h": -0.006,
+      "volume24h": 105622008.40576,
+      "technical": {
+        "rsi": 61.1,
+        "ema9": 0.9998317608679839,
+        "ema21": 0.9997857746129346,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.41,
+        "score": 89
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -45,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7619,
-      "change24h": 2.64,
-      "volume24h": 112456487.68813,
+      "price": 0.7696,
+      "change24h": -1.257,
+      "volume24h": 102677204.70084,
       "technical": {
-        "rsi": 48.1,
-        "ema9": 0.7605876815239944,
-        "ema21": 0.7622049663886159,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.31,
-        "score": 47
+        "rsi": 53.1,
+        "ema9": 0.7711159010990689,
+        "ema21": 0.769404094205718,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 0.44,
+        "score": 53
       },
       "newsScore": 0,
       "newsCount": 1,
@@ -237,98 +260,82 @@
           "text": "XRP falls 19% in a month as sellers keep the upper hand on Binance Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second."
         }
       ],
-      "marketSentiment": -48,
-      "combinedScore": 44,
+      "marketSentiment": -45,
+      "combinedScore": 47,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -48."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 0.99964,
-      "change24h": -0.058,
-      "volume24h": 109244357.6682,
-      "technical": {
-        "rsi": 47.6,
-        "ema9": 0.999645449897864,
-        "ema21": 0.9996626389576408,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.08,
-        "score": 47
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -48,
-      "combinedScore": 44,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -48."
+      "reason": "Technical 53/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 449.6,
-      "change24h": 1.307,
-      "volume24h": 64205092.83319,
+      "price": 453.6,
+      "change24h": -1.241,
+      "volume24h": 55621796.15683,
       "technical": {
-        "rsi": 52.3,
-        "ema9": 449.05853657749327,
-        "ema21": 449.5430016855651,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.53,
-        "score": 47
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -48,
-      "combinedScore": 44,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -48."
-    },
-    {
-      "symbol": "RLUSDUSDT",
-      "coin": "RLUSD",
-      "price": 1.0011,
-      "change24h": 0.01,
-      "volume24h": 49542698.7359,
-      "technical": {
-        "rsi": 49.7,
-        "ema9": 1.001108242165705,
-        "ema21": 1.0011042952608036,
+        "rsi": 57.7,
+        "ema9": 453.6355722948487,
+        "ema21": 452.59378977340555,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.02,
-        "score": 77
+        "volumeRatio": 0.75,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -48,
-      "combinedScore": 59,
+      "marketSentiment": -45,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -45."
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "price": 67.83,
+      "change24h": -1.338,
+      "volume24h": 49605915.56123,
+      "technical": {
+        "rsi": 49.3,
+        "ema9": 68.20560072267493,
+        "ema21": 67.98735404488066,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 0.63,
+        "score": 53
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -45,
+      "combinedScore": 47,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -48."
+      "reason": "Technical 53/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.161,
-      "change24h": 4.044,
-      "volume24h": 47392318.3239,
+      "price": 2.201,
+      "change24h": -0.945,
+      "volume24h": 40638745.6801,
       "technical": {
-        "rsi": 50.4,
-        "ema9": 2.147221344085909,
-        "ema21": 2.1531980362483294,
+        "rsi": 53.4,
+        "ema9": 2.2096753048441946,
+        "ema21": 2.197645969697351,
         "macdBull": false,
-        "emaBull": false,
+        "emaBull": true,
         "volumeRatio": 0.84,
-        "score": 23
+        "score": 53
       },
       "newsScore": -100,
-      "newsCount": 1,
+      "newsCount": 2,
       "news": [
+        {
+          "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+          "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 23 Dec 2026 17:40:18 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin trades near $47K as US inflation fuels rate hike expectations Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
+        },
         {
           "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
           "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -337,13 +344,48 @@
           "text": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion."
         }
       ],
-      "marketSentiment": -48,
-      "combinedScore": 17,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News -100; Market sentiment -48."
+      "marketSentiment": -45,
+      "combinedScore": 32,
+      "signal": "WAIT",
+      "reason": "Technical 53/100; News -100; Market sentiment -45."
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 21:19:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 19:00:13 +0000",
+      "source": "Cointelegraph",
+      "text": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data."
+    },
+    {
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 18:08:28 +0000",
+      "source": "Cointelegraph",
+      "text": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits."
+    },
+    {
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 17:40:18 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin trades near $47K as US inflation fuels rate hike expectations Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
+    },
+    {
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 17:14:51 +0000",
+      "source": "Cointelegraph",
+      "text": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation."
+    },
     {
       "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
       "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -392,13 +434,6 @@
       "published": "Wed, 23 Dec 2026 09:00:17 +0000",
       "source": "Cointelegraph",
       "text": "China takes another swing at Bitcoin mining, this time targets rig production China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 05:57:22 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Governments take services offline as AI hackers threaten Christmas",
@@ -455,34 +490,6 @@
       "published": "Tue, 22 Dec 2026 17:15:35 +0000",
       "source": "Cointelegraph",
       "text": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion."
-    },
-    {
-      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-      "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 14:04:58 +0000",
-      "source": "Cointelegraph",
-      "text": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform."
-    },
-    {
-      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-      "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 13:32:19 +0000",
-      "source": "Cointelegraph",
-      "text": "Stacks moves up post-quantum upgrade target to Q1 2027 Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals."
-    },
-    {
-      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-      "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 13:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins."
-    },
-    {
-      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-      "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 12:21:50 +0000",
-      "source": "Cointelegraph",
-      "text": "Russia passes bill with up to 5 years in prison for illegal crypto mining Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense."
     }
   ],
   "paper": {
@@ -734,16 +741,6 @@
         "stopLoss": 58.28245,
         "takeProfit": 60.9451,
         "entryTime": "2026-12-23T09:10:20.140940+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "NEARUSDT",
-        "side": "SELL",
-        "entry": 2.161,
-        "stopLoss": 2.193415,
-        "takeProfit": 2.09617,
-        "entryTime": "2026-12-23T16:34:50.043745+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -5961,6 +5958,19 @@
         "exitPrice": 37.26,
         "exitTime": "2026-12-23T09:10:20.140940+00:00",
         "pnlPercent": -1.97
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "SELL",
+        "entry": 2.161,
+        "stopLoss": 2.193415,
+        "takeProfit": 2.09617,
+        "entryTime": "2026-12-23T16:34:50.043745+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 2.201,
+        "exitTime": "2026-12-23T21:30:24.452103+00:00",
+        "pnlPercent": -1.851
       }
     ]
   },
