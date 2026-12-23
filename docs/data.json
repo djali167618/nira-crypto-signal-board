@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22 22:28:25 UTC",
+  "generatedAt": "2026-12-23 02:45:22 UTC",
   "interval": "15m candles",
-  "marketSentiment": -42,
+  "marketSentiment": -45,
   "overallNewsScore": 20,
   "fearGreed": {
-    "value": 12,
+    "value": 10,
     "label": "Extreme Fear",
     "source": "Alternative.me"
   },
@@ -12,34 +12,34 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 49194.09,
-      "change24h": 9.364,
-      "volume24h": 1368217936.8843613,
+      "price": 47029.82,
+      "change24h": 3.22,
+      "volume24h": 1622833279.842083,
       "technical": {
-        "rsi": 89.4,
-        "ema9": 47402.61172135244,
-        "ema21": 46552.81278833034,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.83,
-        "score": 77
+        "rsi": 45.8,
+        "ema9": 47221.458913866096,
+        "ema21": 47300.762018936024,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.5,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 22 Dec 2026 22:41:22 +0000",
+          "source": "Cointelegraph",
+          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
         {
           "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
           "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "published": "Tue, 22 Dec 2026 17:15:35 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion."
-        },
-        {
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 22 Dec 2026 13:37:09 +0000",
-          "source": "Cointelegraph",
-          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
         },
         {
           "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
@@ -63,25 +63,25 @@
           "text": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak."
         }
       ],
-      "marketSentiment": -42,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -42."
+      "marketSentiment": -45,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1581.01,
-      "change24h": 6.538,
-      "volume24h": 617457671.144536,
+      "price": 1514.34,
+      "change24h": 0.553,
+      "volume24h": 734009746.886224,
       "technical": {
-        "rsi": 87.5,
-        "ema9": 1531.7257068797571,
-        "ema21": 1507.6147244788276,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 3.24,
-        "score": 77
+        "rsi": 44.3,
+        "ema9": 1521.218634902389,
+        "ema21": 1524.7188718474554,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.47,
+        "score": 11
       },
       "newsScore": 40,
       "newsCount": 5,
@@ -122,25 +122,25 @@
           "text": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet."
         }
       ],
-      "marketSentiment": -42,
-      "combinedScore": 65,
-      "signal": "BUY",
-      "reason": "Technical 77/100; News +40; Market sentiment -42."
+      "marketSentiment": -45,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +40; Market sentiment -45."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 835.0,
-      "change24h": 35.354,
-      "volume24h": 241024419.89448,
+      "price": 721.1,
+      "change24h": 15.265,
+      "volume24h": 312897349.32304,
       "technical": {
-        "rsi": 94.7,
-        "ema9": 745.3962207066322,
-        "ema21": 692.9069703216187,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.08,
-        "score": 72
+        "rsi": 42.5,
+        "ema9": 744.9504034503274,
+        "ema21": 745.0733803363153,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.78,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 1,
@@ -153,25 +153,25 @@
           "text": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop."
         }
       ],
-      "marketSentiment": -42,
-      "combinedScore": 57,
-      "signal": "WAIT",
-      "reason": "Technical 72/100; News +0; Market sentiment -42."
+      "marketSentiment": -45,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 62.16,
-      "change24h": 7.618,
-      "volume24h": 206188456.81366,
+      "price": 58.44,
+      "change24h": 0.481,
+      "volume24h": 249296829.32396,
       "technical": {
-        "rsi": 90.0,
-        "ema9": 60.26552509741686,
-        "ema21": 59.13100147809141,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 2.68,
-        "score": 77
+        "rsi": 36.1,
+        "ema9": 58.94549092190745,
+        "ema21": 59.348433754522276,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.6,
+        "score": 11
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -184,48 +184,25 @@
           "text": "BlackRock, VanEck funds rank highest in Solana token risk assessment All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization."
         }
       ],
-      "marketSentiment": -42,
-      "combinedScore": 74,
-      "signal": "BUY",
-      "reason": "Technical 77/100; News +100; Market sentiment -42."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 0.99998,
-      "change24h": 0.027,
-      "volume24h": 109225399.79472,
-      "technical": {
-        "rsi": 37.2,
-        "ema9": 0.9998853593069197,
-        "ema21": 0.9999838596668226,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.95,
-        "score": 16
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -42,
-      "combinedScore": 29,
-      "signal": "SELL",
-      "reason": "Technical 16/100; News +0; Market sentiment -42."
+      "marketSentiment": -45,
+      "combinedScore": 41,
+      "signal": "WAIT",
+      "reason": "Technical 11/100; News +100; Market sentiment -45."
     },
     {
       "symbol": "UUSDT",
       "coin": "U",
-      "price": 1.00028,
-      "change24h": -0.023,
-      "volume24h": 97448955.61301,
+      "price": 1.00006,
+      "change24h": -0.052,
+      "volume24h": 147927287.1285,
       "technical": {
-        "rsi": 47.9,
-        "ema9": 1.000232927077082,
-        "ema21": 1.0002455209003065,
+        "rsi": 47.6,
+        "ema9": 1.0000721874328335,
+        "ema21": 1.0000942516659486,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 1.6,
-        "score": 42
+        "volumeRatio": 2.21,
+        "score": 52
       },
       "newsScore": 0,
       "newsCount": 4,
@@ -259,105 +236,149 @@
           "text": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban The legislation is on its way to President Trump's desk, but it doesn't address popular sports betting, focusing only on death, war, terrorism and assassination."
         }
       ],
-      "marketSentiment": -42,
-      "combinedScore": 42,
+      "marketSentiment": -45,
+      "combinedScore": 46,
       "signal": "WAIT",
-      "reason": "Technical 42/100; News +0; Market sentiment -42."
+      "reason": "Technical 52/100; News +0; Market sentiment -45."
+    },
+    {
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 0.99979,
+      "change24h": 0.013,
+      "volume24h": 117022830.67803,
+      "technical": {
+        "rsi": 39.2,
+        "ema9": 0.9998790046594404,
+        "ema21": 0.9999421699577349,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.65,
+        "score": 11
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -45,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7971,
-      "change24h": 5.702,
-      "volume24h": 89162306.2577,
+      "price": 0.7626,
+      "change24h": 0.793,
+      "volume24h": 104176445.18298,
       "technical": {
-        "rsi": 91.1,
-        "ema9": 0.7745193958505558,
-        "ema21": 0.7613159527467095,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 2.82,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -42,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -42."
-    },
-    {
-      "symbol": "RLUSDUSDT",
-      "coin": "RLUSD",
-      "price": 1.001,
-      "change24h": -0.01,
-      "volume24h": 56998833.9715,
-      "technical": {
-        "rsi": 51.0,
-        "ema9": 1.0010835078257443,
-        "ema21": 1.0010833878980177,
+        "rsi": 42.0,
+        "ema9": 0.7670671088570731,
+        "ema21": 0.7690380100758778,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.05,
-        "score": 53
+        "emaBull": false,
+        "volumeRatio": 0.5,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -42,
-      "combinedScore": 47,
-      "signal": "WAIT",
-      "reason": "Technical 53/100; News +0; Market sentiment -42."
-    },
-    {
-      "symbol": "SOXLBUSDT",
-      "coin": "SOXLB",
-      "price": 38.77,
-      "change24h": -10.213,
-      "volume24h": 52334297.38059,
-      "technical": {
-        "rsi": 63.0,
-        "ema9": 38.325288412322905,
-        "ema21": 37.9533649157281,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.21,
-        "score": 89
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -42,
-      "combinedScore": 65,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -42."
+      "marketSentiment": -45,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -45."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 470.3,
-      "change24h": 6.814,
-      "volume24h": 50600242.55379,
+      "price": 449.7,
+      "change24h": 0.784,
+      "volume24h": 64586865.75859,
       "technical": {
-        "rsi": 90.5,
-        "ema9": 457.61769849910775,
-        "ema21": 451.62438563216773,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 2.83,
-        "score": 77
+        "rsi": 37.1,
+        "ema9": 453.17817458329307,
+        "ema21": 454.8464877597784,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.77,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -42,
-      "combinedScore": 59,
+      "marketSentiment": -45,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -45."
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "coin": "RLUSD",
+      "price": 1.0012,
+      "change24h": 0.0,
+      "volume24h": 58348057.1844,
+      "technical": {
+        "rsi": 54.6,
+        "ema9": 1.0011665707749318,
+        "ema21": 1.0011424961476945,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 3.16,
+        "score": 82
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -45,
+      "combinedScore": 62,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -42."
+      "reason": "Technical 82/100; News +0; Market sentiment -45."
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "coin": "SOXLB",
+      "price": 36.54,
+      "change24h": -14.905,
+      "volume24h": 53978712.08602,
+      "technical": {
+        "rsi": 32.4,
+        "ema9": 37.340265973163916,
+        "ema21": 37.844440248591724,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.64,
+        "score": 11
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -45,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -45."
     }
   ],
   "news": [
+    {
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 00:55:18 +0000",
+      "source": "Cointelegraph",
+      "text": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’ The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis."
+    },
+    {
+      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 22 Dec 2026 23:02:28 +0000",
+      "source": "Cointelegraph",
+      "text": "Crypto exchange Paribu halts withdrawals after hot wallet incident Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 22 Dec 2026 22:41:22 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
     {
       "title": "Gemini expands prediction market business as crypto trading slows",
       "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -399,13 +420,6 @@
       "published": "Tue, 22 Dec 2026 14:04:58 +0000",
       "source": "Cointelegraph",
       "text": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 13:37:09 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
@@ -483,20 +497,6 @@
       "published": "Tue, 22 Dec 2026 00:25:54 +0000",
       "source": "Cointelegraph",
       "text": "Bitcoin wallet provider Casa warns of phishing after customer data breach Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses."
-    },
-    {
-      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-      "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 23:56:36 +0000",
-      "source": "Cointelegraph",
-      "text": "Bangladesh banks begin restoring online services after cyberattack fears Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported."
-    },
-    {
-      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 23:08:15 +0000",
-      "source": "Cointelegraph",
-      "text": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority."
     }
   ],
   "paper": {
@@ -692,32 +692,62 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "ETHUSDT",
-        "side": "BUY",
-        "entry": 1581.01,
-        "stopLoss": 1557.29485,
-        "takeProfit": 1628.4403,
-        "entryTime": "2026-12-22T22:28:25.850851+00:00",
+        "symbol": "BTCUSDT",
+        "side": "SELL",
+        "entry": 47029.82,
+        "stopLoss": 47735.2673,
+        "takeProfit": 45618.9254,
+        "entryTime": "2026-12-23T02:45:22.333845+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "SOLUSDT",
-        "side": "BUY",
-        "entry": 62.16,
-        "stopLoss": 61.2276,
-        "takeProfit": 64.0248,
-        "entryTime": "2026-12-22T22:28:25.850851+00:00",
+        "symbol": "ETHUSDT",
+        "side": "SELL",
+        "entry": 1514.34,
+        "stopLoss": 1537.0551,
+        "takeProfit": 1468.9098,
+        "entryTime": "2026-12-23T02:45:22.333845+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "SELL",
+        "entry": 721.1,
+        "stopLoss": 731.9165,
+        "takeProfit": 699.467,
+        "entryTime": "2026-12-23T02:45:22.333845+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "side": "SELL",
+        "entry": 0.7626,
+        "stopLoss": 0.774039,
+        "takeProfit": 0.739722,
+        "entryTime": "2026-12-23T02:45:22.333845+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "SELL",
+        "entry": 449.7,
+        "stopLoss": 456.4455,
+        "takeProfit": 436.209,
+        "entryTime": "2026-12-23T02:45:22.333845+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       },
       {
         "symbol": "SOXLBUSDT",
-        "side": "BUY",
-        "entry": 38.77,
-        "stopLoss": 38.18845,
-        "takeProfit": 39.9331,
-        "entryTime": "2026-12-22T22:28:25.850851+00:00",
+        "side": "SELL",
+        "entry": 36.54,
+        "stopLoss": 37.0881,
+        "takeProfit": 35.4438,
+        "entryTime": "2026-12-23T02:45:22.333845+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -5883,6 +5913,45 @@
         "exitPrice": 470.3,
         "exitTime": "2026-12-22T22:28:25.850851+00:00",
         "pnlPercent": -6.886
+      },
+      {
+        "symbol": "ETHUSDT",
+        "side": "BUY",
+        "entry": 1581.01,
+        "stopLoss": 1557.29485,
+        "takeProfit": 1628.4403,
+        "entryTime": "2026-12-22T22:28:25.850851+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 1514.34,
+        "exitTime": "2026-12-23T02:45:22.333845+00:00",
+        "pnlPercent": -4.217
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "BUY",
+        "entry": 62.16,
+        "stopLoss": 61.2276,
+        "takeProfit": 64.0248,
+        "entryTime": "2026-12-22T22:28:25.850851+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 58.44,
+        "exitTime": "2026-12-23T02:45:22.333845+00:00",
+        "pnlPercent": -5.985
+      },
+      {
+        "symbol": "SOXLBUSDT",
+        "side": "BUY",
+        "entry": 38.77,
+        "stopLoss": 38.18845,
+        "takeProfit": 39.9331,
+        "entryTime": "2026-12-22T22:28:25.850851+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 36.54,
+        "exitTime": "2026-12-23T02:45:22.333845+00:00",
+        "pnlPercent": -5.752
       }
     ]
   },
