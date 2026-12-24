@@ -111,16 +111,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "DOGEUSDT",
-      "side": "BUY",
-      "entry": 0.05905,
-      "stopLoss": 0.05816425,
-      "takeProfit": 0.0608215,
-      "entryTime": "2026-11-15T03:12:23.757009+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "EDENUSDT",
       "side": "SELL",
       "entry": 0.05,
@@ -161,16 +151,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "STRKUSDT",
-      "side": "BUY",
-      "entry": 0.05259,
-      "stopLoss": 0.05180115,
-      "takeProfit": 0.0541677,
-      "entryTime": "2026-12-20T18:38:57.898979+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "ETHUSDT",
       "side": "BUY",
       "entry": 1552.7,
@@ -191,12 +171,52 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "SOLUSDT",
-      "side": "BUY",
-      "entry": 61.67,
-      "stopLoss": 60.74495,
-      "takeProfit": 63.5201,
-      "entryTime": "2026-12-24T15:16:25.368587+00:00",
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "entry": 48397.24,
+      "stopLoss": 49123.1986,
+      "takeProfit": 46945.3228,
+      "entryTime": "2026-12-24T20:41:33.489156+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "SELL",
+      "entry": 0.7954,
+      "stopLoss": 0.807331,
+      "takeProfit": 0.771538,
+      "entryTime": "2026-12-24T20:41:33.489156+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SELL",
+      "entry": 754.4,
+      "stopLoss": 765.716,
+      "takeProfit": 731.768,
+      "entryTime": "2026-12-24T20:41:33.489156+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "SELL",
+      "entry": 457.7,
+      "stopLoss": 464.5655,
+      "takeProfit": 443.969,
+      "entryTime": "2026-12-24T20:41:33.489156+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "side": "SELL",
+      "entry": 0.04928,
+      "stopLoss": 0.0500192,
+      "takeProfit": 0.0478016,
+      "entryTime": "2026-12-24T20:41:33.489156+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -5544,6 +5564,45 @@
       "exitPrice": 0.8149,
       "exitTime": "2026-12-24T15:16:25.368587+00:00",
       "pnlPercent": 3.217
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "side": "BUY",
+      "entry": 0.05905,
+      "stopLoss": 0.05816425,
+      "takeProfit": 0.0608215,
+      "entryTime": "2026-11-15T03:12:23.757009+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.04928,
+      "exitTime": "2026-12-24T20:41:33.489156+00:00",
+      "pnlPercent": -16.545
+    },
+    {
+      "symbol": "STRKUSDT",
+      "side": "BUY",
+      "entry": 0.05259,
+      "stopLoss": 0.05180115,
+      "takeProfit": 0.0541677,
+      "entryTime": "2026-12-20T18:38:57.898979+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.06516,
+      "exitTime": "2026-12-24T20:41:33.489156+00:00",
+      "pnlPercent": 23.902
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "BUY",
+      "entry": 61.67,
+      "stopLoss": 60.74495,
+      "takeProfit": 63.5201,
+      "entryTime": "2026-12-24T15:16:25.368587+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 60.08,
+      "exitTime": "2026-12-24T20:41:33.489156+00:00",
+      "pnlPercent": -2.578
     }
   ]
 }
