@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24 01:45:07 UTC",
+  "generatedAt": "2026-12-24 07:54:41 UTC",
   "interval": "15m candles",
-  "marketSentiment": -43,
-  "overallNewsScore": 14,
+  "marketSentiment": -46,
+  "overallNewsScore": 7,
   "fearGreed": {
     "value": 13,
     "label": "Extreme Fear",
@@ -12,25 +12,25 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 47138.62,
-      "change24h": -0.229,
-      "volume24h": 983495239.8444846,
+      "price": 47832.2,
+      "change24h": 0.992,
+      "volume24h": 909870956.2366011,
       "technical": {
-        "rsi": 53.6,
-        "ema9": 47090.8890360571,
-        "ema21": 47071.46369315904,
-        "macdBull": false,
+        "rsi": 65.8,
+        "ema9": 47706.98571448271,
+        "ema21": 47519.11414859074,
+        "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.41,
-        "score": 53
+        "volumeRatio": 1.25,
+        "score": 89
       },
-      "newsScore": -10,
+      "newsScore": -20,
       "newsCount": 5,
       "news": [
         {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 23 Dec 2026 21:19:00 +0000",
+          "published": "Thu, 24 Dec 2026 06:00:00 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
         },
@@ -63,28 +63,28 @@
           "text": "China takes another swing at Bitcoin mining, this time targets rig production China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations."
         }
       ],
-      "marketSentiment": -43,
-      "combinedScore": 46,
+      "marketSentiment": -46,
+      "combinedScore": 62,
       "signal": "WAIT",
-      "reason": "Technical 53/100; News -10; Market sentiment -43."
+      "reason": "Technical 89/100; News -20; Market sentiment -46."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1530.22,
-      "change24h": 0.573,
-      "volume24h": 479565271.030837,
+      "price": 1552.7,
+      "change24h": 1.69,
+      "volume24h": 437737588.310435,
       "technical": {
-        "rsi": 58.3,
-        "ema9": 1527.607060784171,
-        "ema21": 1524.4022838971382,
+        "rsi": 68.2,
+        "ema9": 1545.7150910063604,
+        "ema21": 1540.0982835968227,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.61,
+        "volumeRatio": 1.36,
         "score": 89
       },
-      "newsScore": 75,
-      "newsCount": 4,
+      "newsScore": 50,
+      "newsCount": 2,
       "news": [
         {
           "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
@@ -94,153 +94,86 @@
           "text": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards."
         },
         {
-          "title": "Eclipse announces wind-down 2 years after mainnet launch",
-          "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 22 Dec 2026 10:53:12 +0000",
-          "source": "Cointelegraph",
-          "text": "Eclipse announces wind-down 2 years after mainnet launch Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown."
-        },
-        {
           "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
           "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
           "published": "Wed, 23 Dec 2026 06:02:31 +0000",
           "source": "CoinDesk",
           "text": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography."
-        },
-        {
-          "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-          "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-          "published": "Tue, 22 Dec 2026 12:23:21 +0000",
-          "source": "CoinDesk",
-          "text": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars."
         }
       ],
-      "marketSentiment": -43,
-      "combinedScore": 76,
+      "marketSentiment": -46,
+      "combinedScore": 72,
       "signal": "BUY",
-      "reason": "Technical 89/100; News +75; Market sentiment -43."
+      "reason": "Technical 89/100; News +50; Market sentiment -46."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 59.1,
-      "change24h": 0.288,
-      "volume24h": 174359430.59382,
+      "price": 59.72,
+      "change24h": 1.066,
+      "volume24h": 165862536.39783,
       "technical": {
-        "rsi": 49.8,
-        "ema9": 59.089223771216766,
-        "ema21": 59.101950872605435,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.27,
-        "score": 23
+        "rsi": 61.0,
+        "ema9": 59.61982863876275,
+        "ema21": 59.455073940879466,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.15,
+        "score": 89
       },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -43."
+      "newsScore": 100,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+          "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+          "published": "Thu, 24 Dec 2026 05:28:15 +0000",
+          "source": "CoinDesk",
+          "text": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 at the end of September, and still owes a DeFi lender about $7.4 million against its tokens."
+        }
+      ],
+      "marketSentiment": -46,
+      "combinedScore": 80,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +100; Market sentiment -46."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 705.3,
-      "change24h": -5.43,
-      "volume24h": 168176912.5356,
+      "price": 726.8,
+      "change24h": 2.251,
+      "volume24h": 138126348.634,
       "technical": {
-        "rsi": 40.2,
-        "ema9": 708.1886549276319,
-        "ema21": 711.8426068866047,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.41,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -43."
-    },
-    {
-      "symbol": "UUSDT",
-      "coin": "U",
-      "price": 1.00067,
-      "change24h": 0.05,
-      "volume24h": 101538032.74517,
-      "technical": {
-        "rsi": 59.3,
-        "ema9": 1.0006490098495837,
-        "ema21": 1.000603130705138,
+        "rsi": 64.9,
+        "ema9": 723.623669368596,
+        "ema21": 718.8785860959642,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.47,
-        "score": 89
-      },
-      "newsScore": 50,
-      "newsCount": 2,
-      "news": [
-        {
-          "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-          "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-          "published": "Tue, 22 Dec 2026 12:23:21 +0000",
-          "source": "CoinDesk",
-          "text": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars."
-        },
-        {
-          "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-          "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
-          "published": "Tue, 22 Dec 2026 08:10:47 +0000",
-          "source": "CoinDesk",
-          "text": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak The U.S. Department of Justice's Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak."
-        }
-      ],
-      "marketSentiment": -43,
-      "combinedScore": 73,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +50; Market sentiment -43."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 0.99977,
-      "change24h": -0.012,
-      "volume24h": 85564852.17079,
-      "technical": {
-        "rsi": 49.6,
-        "ema9": 0.9997657172009942,
-        "ema21": 0.9997746041199643,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 2.13,
-        "score": 18
+        "volumeRatio": 1.57,
+        "score": 84
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 30,
-      "signal": "SELL",
-      "reason": "Technical 18/100; News +0; Market sentiment -43."
+      "marketSentiment": -46,
+      "combinedScore": 62,
+      "signal": "WAIT",
+      "reason": "Technical 84/100; News +0; Market sentiment -46."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7749,
-      "change24h": 0.938,
-      "volume24h": 80114322.22392,
+      "price": 0.7895,
+      "change24h": 2.042,
+      "volume24h": 84806030.38894,
       "technical": {
-        "rsi": 56.4,
-        "ema9": 0.7743602120966334,
-        "ema21": 0.7733612182455928,
-        "macdBull": false,
+        "rsi": 65.7,
+        "ema9": 0.7866054216920719,
+        "ema21": 0.7835100359207727,
+        "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.64,
-        "score": 65
+        "volumeRatio": 1.16,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 1,
@@ -253,82 +186,149 @@
           "text": "XRP falls 19% in a month as sellers keep the upper hand on Binance Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second."
         }
       ],
-      "marketSentiment": -43,
-      "combinedScore": 53,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -43."
+      "marketSentiment": -46,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -46."
     },
     {
-      "symbol": "HYPEUSDT",
-      "coin": "HYPE",
-      "price": 68.38,
-      "change24h": 2.182,
-      "volume24h": 46298062.27598,
+      "symbol": "UUSDT",
+      "coin": "U",
+      "price": 1.00108,
+      "change24h": 0.12,
+      "volume24h": 74585688.85356,
       "technical": {
-        "rsi": 55.7,
-        "ema9": 68.28700647727003,
-        "ema21": 68.19684188608483,
+        "rsi": 61.9,
+        "ema9": 1.001016314286503,
+        "ema21": 1.000932042688322,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.42,
+        "volumeRatio": 1.35,
         "score": 65
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -43,
+      "marketSentiment": -46,
       "combinedScore": 53,
       "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -43."
+      "reason": "Technical 65/100; News +0; Market sentiment -46."
     },
     {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 453.7,
-      "change24h": 0.0,
-      "volume24h": 39077816.6869,
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 0.99977,
+      "change24h": -0.014,
+      "volume24h": 62981191.6695,
       "technical": {
-        "rsi": 51.4,
-        "ema9": 453.5755412229667,
-        "ema21": 453.5367123304556,
-        "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.46,
-        "score": 53
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 47,
-      "signal": "WAIT",
-      "reason": "Technical 53/100; News +0; Market sentiment -43."
-    },
-    {
-      "symbol": "RLUSDUSDT",
-      "coin": "RLUSD",
-      "price": 1.0011,
-      "change24h": -0.01,
-      "volume24h": 38257823.5407,
-      "technical": {
-        "rsi": 54.6,
-        "ema9": 1.0010034934676475,
-        "ema21": 1.0010297818765648,
+        "rsi": 46.4,
+        "ema9": 0.9997794164016159,
+        "ema21": 0.9997964561309285,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.25,
+        "volumeRatio": 0.93,
         "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -43,
+      "marketSentiment": -46,
       "combinedScore": 32,
       "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -43."
+      "reason": "Technical 23/100; News +0; Market sentiment -46."
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "price": 69.2,
+      "change24h": 3.546,
+      "volume24h": 43829256.22338,
+      "technical": {
+        "rsi": 66.9,
+        "ema9": 69.20133788495644,
+        "ema21": 68.91981582027684,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.01,
+        "score": 89
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -46,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -46."
+    },
+    {
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 459.6,
+      "change24h": 1.929,
+      "volume24h": 34000791.6222,
+      "technical": {
+        "rsi": 73.1,
+        "ema9": 457.5761436961393,
+        "ema21": 456.1637007453726,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 2.1,
+        "score": 77
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -46,
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -46."
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "coin": "RLUSD",
+      "price": 1.001,
+      "change24h": -0.02,
+      "volume24h": 32529229.7943,
+      "technical": {
+        "rsi": 56.3,
+        "ema9": 1.001027042040268,
+        "ema21": 1.0010209172241125,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.21,
+        "score": 89
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -46,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -46."
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 06:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 04:27:05 +0000",
+      "source": "Cointelegraph",
+      "text": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges."
+    },
+    {
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 02:53:07 +0000",
+      "source": "Cointelegraph",
+      "text": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours Tether froze more than $3.7 billion in illicit assets this year."
+    },
     {
       "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
       "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -342,13 +342,6 @@
       "published": "Thu, 24 Dec 2026 00:20:48 +0000",
       "source": "Cointelegraph",
       "text": "5 unsettling ways AI could change privacy forever Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 21:19:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -454,20 +447,6 @@
       "published": "Tue, 22 Dec 2026 20:29:20 +0000",
       "source": "Cointelegraph",
       "text": "Gemini expands prediction market business as crypto trading slows Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider."
-    },
-    {
-      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-      "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 19:45:13 +0000",
-      "source": "Cointelegraph",
-      "text": "Nomura’s crypto trading freeze sends staff to padel courts: Report Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit."
-    },
-    {
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 19:22:24 +0000",
-      "source": "Cointelegraph",
-      "text": "CoinDesk sale talk surfaces 3 years after Bullish takeover The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt."
     }
   ],
   "paper": {
@@ -653,41 +632,11 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "BTCUSDT",
-        "side": "SELL",
-        "entry": 47029.82,
-        "stopLoss": 47735.2673,
-        "takeProfit": 45618.9254,
-        "entryTime": "2026-12-23T02:45:22.333845+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "ETHUSDT",
-        "side": "SELL",
-        "entry": 1514.34,
-        "stopLoss": 1537.0551,
-        "takeProfit": 1468.9098,
-        "entryTime": "2026-12-23T02:45:22.333845+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "ZECUSDT",
         "side": "SELL",
         "entry": 721.1,
         "stopLoss": 731.9165,
         "takeProfit": 699.467,
-        "entryTime": "2026-12-23T02:45:22.333845+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "BNBUSDT",
-        "side": "SELL",
-        "entry": 449.7,
-        "stopLoss": 456.4455,
-        "takeProfit": 436.209,
         "entryTime": "2026-12-23T02:45:22.333845+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
@@ -699,6 +648,36 @@
         "stopLoss": 58.28245,
         "takeProfit": 60.9451,
         "entryTime": "2026-12-23T09:10:20.140940+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "ETHUSDT",
+        "side": "BUY",
+        "entry": 1552.7,
+        "stopLoss": 1529.4095,
+        "takeProfit": 1599.281,
+        "entryTime": "2026-12-24T07:54:41.688966+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "side": "BUY",
+        "entry": 0.7895,
+        "stopLoss": 0.7776575,
+        "takeProfit": 0.813185,
+        "entryTime": "2026-12-24T07:54:41.688966+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "side": "BUY",
+        "entry": 69.2,
+        "stopLoss": 68.162,
+        "takeProfit": 71.276,
+        "entryTime": "2026-12-24T07:54:41.688966+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -5955,6 +5934,45 @@
         "exitPrice": 0.7749,
         "exitTime": "2026-12-24T01:45:07.495264+00:00",
         "pnlPercent": -1.613
+      },
+      {
+        "symbol": "BTCUSDT",
+        "side": "SELL",
+        "entry": 47029.82,
+        "stopLoss": 47735.2673,
+        "takeProfit": 45618.9254,
+        "entryTime": "2026-12-23T02:45:22.333845+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 47832.2,
+        "exitTime": "2026-12-24T07:54:41.688966+00:00",
+        "pnlPercent": -1.706
+      },
+      {
+        "symbol": "ETHUSDT",
+        "side": "SELL",
+        "entry": 1514.34,
+        "stopLoss": 1537.0551,
+        "takeProfit": 1468.9098,
+        "entryTime": "2026-12-23T02:45:22.333845+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 1552.7,
+        "exitTime": "2026-12-24T07:54:41.688966+00:00",
+        "pnlPercent": -2.533
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "SELL",
+        "entry": 449.7,
+        "stopLoss": 456.4455,
+        "takeProfit": 436.209,
+        "entryTime": "2026-12-23T02:45:22.333845+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 459.6,
+        "exitTime": "2026-12-24T07:54:41.688966+00:00",
+        "pnlPercent": -2.201
       }
     ]
   },

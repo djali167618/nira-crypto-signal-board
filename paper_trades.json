@@ -181,41 +181,11 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "BTCUSDT",
-      "side": "SELL",
-      "entry": 47029.82,
-      "stopLoss": 47735.2673,
-      "takeProfit": 45618.9254,
-      "entryTime": "2026-12-23T02:45:22.333845+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "side": "SELL",
-      "entry": 1514.34,
-      "stopLoss": 1537.0551,
-      "takeProfit": 1468.9098,
-      "entryTime": "2026-12-23T02:45:22.333845+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "ZECUSDT",
       "side": "SELL",
       "entry": 721.1,
       "stopLoss": 731.9165,
       "takeProfit": 699.467,
-      "entryTime": "2026-12-23T02:45:22.333845+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "BNBUSDT",
-      "side": "SELL",
-      "entry": 449.7,
-      "stopLoss": 456.4455,
-      "takeProfit": 436.209,
       "entryTime": "2026-12-23T02:45:22.333845+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
@@ -227,6 +197,36 @@
       "stopLoss": 58.28245,
       "takeProfit": 60.9451,
       "entryTime": "2026-12-23T09:10:20.140940+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "BUY",
+      "entry": 1552.7,
+      "stopLoss": 1529.4095,
+      "takeProfit": 1599.281,
+      "entryTime": "2026-12-24T07:54:41.688966+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "BUY",
+      "entry": 0.7895,
+      "stopLoss": 0.7776575,
+      "takeProfit": 0.813185,
+      "entryTime": "2026-12-24T07:54:41.688966+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "side": "BUY",
+      "entry": 69.2,
+      "stopLoss": 68.162,
+      "takeProfit": 71.276,
+      "entryTime": "2026-12-24T07:54:41.688966+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -5483,6 +5483,45 @@
       "exitPrice": 0.7749,
       "exitTime": "2026-12-24T01:45:07.495264+00:00",
       "pnlPercent": -1.613
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "entry": 47029.82,
+      "stopLoss": 47735.2673,
+      "takeProfit": 45618.9254,
+      "entryTime": "2026-12-23T02:45:22.333845+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 47832.2,
+      "exitTime": "2026-12-24T07:54:41.688966+00:00",
+      "pnlPercent": -1.706
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "entry": 1514.34,
+      "stopLoss": 1537.0551,
+      "takeProfit": 1468.9098,
+      "entryTime": "2026-12-23T02:45:22.333845+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 1552.7,
+      "exitTime": "2026-12-24T07:54:41.688966+00:00",
+      "pnlPercent": -2.533
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "SELL",
+      "entry": 449.7,
+      "stopLoss": 456.4455,
+      "takeProfit": 436.209,
+      "entryTime": "2026-12-23T02:45:22.333845+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 459.6,
+      "exitTime": "2026-12-24T07:54:41.688966+00:00",
+      "pnlPercent": -2.201
     }
   ]
 }
