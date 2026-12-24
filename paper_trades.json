@@ -181,16 +181,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "HYPEUSDT",
-      "side": "SELL",
-      "entry": 67.07,
-      "stopLoss": 68.07605,
-      "takeProfit": 65.0579,
-      "entryTime": "2026-12-21T06:30:00.920817+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "BTCUSDT",
       "side": "SELL",
       "entry": 47029.82,
@@ -216,16 +206,6 @@
       "entry": 721.1,
       "stopLoss": 731.9165,
       "takeProfit": 699.467,
-      "entryTime": "2026-12-23T02:45:22.333845+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "XRPUSDT",
-      "side": "SELL",
-      "entry": 0.7626,
-      "stopLoss": 0.774039,
-      "takeProfit": 0.739722,
       "entryTime": "2026-12-23T02:45:22.333845+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
@@ -5477,6 +5457,32 @@
       "exitPrice": 2.201,
       "exitTime": "2026-12-23T21:30:24.452103+00:00",
       "pnlPercent": -1.851
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "side": "SELL",
+      "entry": 67.07,
+      "stopLoss": 68.07605,
+      "takeProfit": 65.0579,
+      "entryTime": "2026-12-21T06:30:00.920817+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 68.38,
+      "exitTime": "2026-12-24T01:45:07.495264+00:00",
+      "pnlPercent": -1.953
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "SELL",
+      "entry": 0.7626,
+      "stopLoss": 0.774039,
+      "takeProfit": 0.739722,
+      "entryTime": "2026-12-23T02:45:22.333845+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.7749,
+      "exitTime": "2026-12-24T01:45:07.495264+00:00",
+      "pnlPercent": -1.613
     }
   ]
 }
