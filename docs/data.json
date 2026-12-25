@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25 07:03:41 UTC",
+  "generatedAt": "2026-12-25 14:40:14 UTC",
   "interval": "15m candles",
-  "marketSentiment": -42,
-  "overallNewsScore": 9,
+  "marketSentiment": -46,
+  "overallNewsScore": 0,
   "fearGreed": {
     "value": 15,
     "label": "Extreme Fear",
@@ -12,27 +12,41 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 49717.28,
-      "change24h": 4.173,
-      "volume24h": 1548821587.5397797,
+      "price": 49514.94,
+      "change24h": 2.274,
+      "volume24h": 1721421194.75298,
       "technical": {
-        "rsi": 63.3,
-        "ema9": 49651.2340924801,
-        "ema21": 49514.23290807042,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.72,
-        "score": 89
+        "rsi": 40.2,
+        "ema9": 49855.78457155299,
+        "ema21": 49963.44052214759,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.79,
+        "score": 11
       },
-      "newsScore": -17,
+      "newsScore": -7,
       "newsCount": 5,
       "news": [
         {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 25 Dec 2026 06:00:00 +0000",
+          "published": "Fri, 25 Dec 2026 13:33:38 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
+          "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+          "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 25 Dec 2026 09:42:25 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness."
+        },
+        {
+          "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+          "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 25 Dec 2026 08:44:07 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday."
         },
         {
           "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
@@ -47,43 +61,29 @@
           "published": "Thu, 24 Dec 2026 12:24:16 +0000",
           "source": "Cointelegraph",
           "text": "Russia’s largest bank Sberbank rolls out crypto trading Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
-        },
-        {
-          "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-          "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 24 Dec 2026 09:08:08 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes."
-        },
-        {
-          "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-          "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 23 Dec 2026 17:40:18 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin trades near $47K as US inflation fuels rate hike expectations Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
         }
       ],
-      "marketSentiment": -42,
-      "combinedScore": 63,
-      "signal": "WAIT",
-      "reason": "Technical 89/100; News -17; Market sentiment -42."
+      "marketSentiment": -46,
+      "combinedScore": 25,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News -7; Market sentiment -46."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1573.39,
-      "change24h": 1.935,
-      "volume24h": 657527255.533115,
+      "price": 1579.98,
+      "change24h": 1.017,
+      "volume24h": 709223899.1224,
       "technical": {
-        "rsi": 60.7,
-        "ema9": 1571.7869172433352,
-        "ema21": 1568.4825143240446,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.79,
-        "score": 89
+        "rsi": 43.8,
+        "ema9": 1593.6228040142,
+        "ema21": 1595.2037832224507,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.46,
+        "score": 11
       },
-      "newsScore": 33,
+      "newsScore": 8,
       "newsCount": 4,
       "news": [
         {
@@ -101,39 +101,39 @@
           "text": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards."
         },
         {
+          "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+          "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+          "published": "Fri, 25 Dec 2026 12:30:00 +0000",
+          "source": "CoinDesk",
+          "text": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027."
+        },
+        {
           "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
           "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
           "published": "Thu, 24 Dec 2026 13:17:43 +0000",
           "source": "CoinDesk",
           "text": "Live updates: Bitcoin fails to reach $50,000 after earlier push Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet."
-        },
-        {
-          "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-          "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-          "published": "Wed, 23 Dec 2026 06:02:31 +0000",
-          "source": "CoinDesk",
-          "text": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography."
         }
       ],
-      "marketSentiment": -42,
-      "combinedScore": 70,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +33; Market sentiment -42."
+      "marketSentiment": -46,
+      "combinedScore": 27,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +8; Market sentiment -46."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 61.73,
-      "change24h": 3.452,
-      "volume24h": 223370860.78046,
+      "price": 61.34,
+      "change24h": 1.539,
+      "volume24h": 226574751.92898,
       "technical": {
-        "rsi": 60.0,
-        "ema9": 61.6543931147427,
-        "ema21": 61.50978749576482,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.9,
-        "score": 89
+        "rsi": 41.9,
+        "ema9": 61.781460422582676,
+        "ema21": 61.90571467716115,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.62,
+        "score": 11
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -146,60 +146,59 @@
           "text": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 at the end of September, and still owes a DeFi lender about $7.4 million against its tokens."
         }
       ],
-      "marketSentiment": -42,
-      "combinedScore": 80,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +100; Market sentiment -42."
+      "marketSentiment": -46,
+      "combinedScore": 41,
+      "signal": "WAIT",
+      "reason": "Technical 11/100; News +100; Market sentiment -46."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 813.8,
-      "change24h": 12.017,
-      "volume24h": 172455773.5307,
+      "price": 799.6,
+      "change24h": 6.245,
+      "volume24h": 185324952.6169,
       "technical": {
-        "rsi": 58.8,
-        "ema9": 813.023432317267,
-        "ema21": 810.2948662542957,
+        "rsi": 45.3,
+        "ema9": 810.7930603436071,
+        "ema21": 813.6552957024663,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.55,
-        "score": 65
+        "emaBull": false,
+        "volumeRatio": 0.59,
+        "score": 23
       },
       "newsScore": 0,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
-          "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-          "published": "Fri, 25 Dec 2026 06:12:21 +0000",
-          "source": "CoinDesk",
-          "text": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce Bitcoin rose nearly 5% to just under $49,700, its highest level in two weeks, as falling crude prices and a rebound in tech shares lifted risk appetite. ZEC jumped 15% to lead major tokens, extending a run that began when Anthropic praised Zcash's cryptography on Tuesday."
-        }
-      ],
-      "marketSentiment": -42,
-      "combinedScore": 53,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -42."
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -46,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -46."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.8179,
-      "change24h": 3.834,
-      "volume24h": 156165916.36154,
+      "price": 0.8163,
+      "change24h": 2.332,
+      "volume24h": 140262633.91868,
       "technical": {
-        "rsi": 63.2,
-        "ema9": 0.8164556336728409,
-        "ema21": 0.8142392253835606,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 2.04,
-        "score": 84
+        "rsi": 49.8,
+        "ema9": 0.8219970275769186,
+        "ema21": 0.8224548599974885,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.6,
+        "score": 23
       },
-      "newsScore": 0,
-      "newsCount": 1,
+      "newsScore": 50,
+      "newsCount": 2,
       "news": [
+        {
+          "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+          "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+          "published": "Fri, 25 Dec 2026 11:30:00 +0000",
+          "source": "CoinDesk",
+          "text": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year."
+        },
         {
           "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
           "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
@@ -208,90 +207,90 @@
           "text": "XRP falls 19% in a month as sellers keep the upper hand on Binance Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second."
         }
       ],
-      "marketSentiment": -42,
-      "combinedScore": 63,
+      "marketSentiment": -46,
+      "combinedScore": 39,
       "signal": "WAIT",
-      "reason": "Technical 84/100; News +0; Market sentiment -42."
+      "reason": "Technical 23/100; News +50; Market sentiment -46."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 1.00009,
-      "change24h": 0.032,
-      "volume24h": 101631343.42774,
+      "price": 0.99981,
+      "change24h": 0.01,
+      "volume24h": 103545096.61723,
       "technical": {
-        "rsi": 65.0,
-        "ema9": 0.9999809891614734,
-        "ema21": 0.9998922624635493,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.51,
-        "score": 94
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -42,
-      "combinedScore": 68,
-      "signal": "BUY",
-      "reason": "Technical 94/100; News +0; Market sentiment -42."
-    },
-    {
-      "symbol": "UUSDT",
-      "coin": "U",
-      "price": 1.00052,
-      "change24h": -0.052,
-      "volume24h": 84413856.12881,
-      "technical": {
-        "rsi": 50.9,
-        "ema9": 1.0005098940571404,
-        "ema21": 1.0005109096155136,
-        "macdBull": true,
+        "rsi": 47.3,
+        "ema9": 0.9998357694217629,
+        "ema21": 0.9998761233090524,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.43,
-        "score": 47
+        "volumeRatio": 0.96,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -42,
-      "combinedScore": 44,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -42."
+      "marketSentiment": -46,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -46."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 468.2,
-      "change24h": 2.361,
-      "volume24h": 55089850.824,
+      "price": 467.1,
+      "change24h": 0.995,
+      "volume24h": 60432948.28648,
       "technical": {
-        "rsi": 67.7,
-        "ema9": 467.227552268307,
-        "ema21": 465.99915899898446,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.48,
-        "score": 89
+        "rsi": 48.0,
+        "ema9": 469.5224108295057,
+        "ema21": 469.8553535206797,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.74,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -42,
-      "combinedScore": 65,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -42."
+      "marketSentiment": -46,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -46."
+    },
+    {
+      "symbol": "UUSDT",
+      "coin": "U",
+      "price": 1.00043,
+      "change24h": -0.041,
+      "volume24h": 52112509.59691,
+      "technical": {
+        "rsi": 44.1,
+        "ema9": 1.0004379247309796,
+        "ema21": 1.0004514222477119,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.45,
+        "score": 11
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -46,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -46."
     },
     {
       "symbol": "STRKUSDT",
       "coin": "STRK",
-      "price": 0.06356,
-      "change24h": 15.333,
-      "volume24h": 42690051.2992068,
+      "price": 0.06186,
+      "change24h": 0.324,
+      "volume24h": 38680933.3736937,
       "technical": {
-        "rsi": 37.3,
-        "ema9": 0.06448112276638412,
-        "ema21": 0.06497294001525283,
+        "rsi": 37.9,
+        "ema9": 0.06269885084564712,
+        "ema21": 0.06311721208016861,
         "macdBull": false,
         "emaBull": false,
         "volumeRatio": 0.88,
@@ -300,42 +299,63 @@
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -42,
+      "marketSentiment": -46,
       "combinedScore": 26,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -42."
+      "reason": "Technical 11/100; News +0; Market sentiment -46."
     },
     {
-      "symbol": "ENAUSDT",
-      "coin": "ENA",
-      "price": 0.1342,
-      "change24h": 6.423,
-      "volume24h": 37135473.106722,
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "price": 69.05,
+      "change24h": 0.116,
+      "volume24h": 38159328.81271,
       "technical": {
-        "rsi": 59.1,
-        "ema9": 0.13412690459036808,
-        "ema21": 0.13344724564842592,
+        "rsi": 38.8,
+        "ema9": 69.4594438577615,
+        "ema21": 69.68815965111712,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 1.22,
-        "score": 65
+        "emaBull": false,
+        "volumeRatio": 0.32,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -42,
-      "combinedScore": 53,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -42."
+      "marketSentiment": -46,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -46."
     }
   ],
   "news": [
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 25 Dec 2026 06:00:00 +0000",
+      "published": "Fri, 25 Dec 2026 13:33:38 +0000",
       "source": "Cointelegraph",
       "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 13:31:41 +0000",
+      "source": "Cointelegraph",
+      "text": "Coinbase confirms exploit on Christmas, says user funds safe Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts."
+    },
+    {
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 09:42:25 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness."
+    },
+    {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 08:44:07 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday."
     },
     {
       "title": "6 of the biggest crypto security questions this year",
@@ -448,27 +468,6 @@
       "published": "Wed, 23 Dec 2026 12:54:54 +0000",
       "source": "Cointelegraph",
       "text": "UAE investor exits 49% WLFI stake ahead of US probes: Report A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025."
-    },
-    {
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 12:30:44 +0000",
-      "source": "Cointelegraph",
-      "text": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards."
-    },
-    {
-      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 11:46:08 +0000",
-      "source": "Cointelegraph",
-      "text": "Paribu puts hot wallet theft at $13.6M as withdrawals resume Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests."
-    },
-    {
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 11:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "How to survive a merry little crypto interrogation this Christmas Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling."
     }
   ],
   "paper": {
@@ -690,6 +689,16 @@
         "stopLoss": 0.0645134,
         "takeProfit": 0.0616532,
         "entryTime": "2026-12-25T07:03:41.159535+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "side": "SELL",
+        "entry": 49514.94,
+        "stopLoss": 50257.6641,
+        "takeProfit": 48029.4918,
+        "entryTime": "2026-12-25T14:40:14.012603+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }

@@ -219,6 +219,16 @@
       "entryTime": "2026-12-25T07:03:41.159535+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "entry": 49514.94,
+      "stopLoss": 50257.6641,
+      "takeProfit": 48029.4918,
+      "entryTime": "2026-12-25T14:40:14.012603+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
     }
   ],
   "closed": [
