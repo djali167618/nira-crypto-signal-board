@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25 14:40:14 UTC",
+  "generatedAt": "2026-12-25 20:07:27 UTC",
   "interval": "15m candles",
-  "marketSentiment": -46,
-  "overallNewsScore": 0,
+  "marketSentiment": -43,
+  "overallNewsScore": 8,
   "fearGreed": {
     "value": 15,
     "label": "Extreme Fear",
@@ -12,21 +12,35 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 49514.94,
-      "change24h": 2.274,
-      "volume24h": 1721421194.75298,
+      "price": 49473.57,
+      "change24h": 2.172,
+      "volume24h": 1265164712.1237583,
       "technical": {
-        "rsi": 40.2,
-        "ema9": 49855.78457155299,
-        "ema21": 49963.44052214759,
-        "macdBull": false,
+        "rsi": 46.1,
+        "ema9": 49445.10628134748,
+        "ema21": 49497.1466081484,
+        "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.79,
-        "score": 11
+        "volumeRatio": 0.45,
+        "score": 47
       },
-      "newsScore": -7,
+      "newsScore": 3,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+          "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 25 Dec 2026 18:00:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin went mainstream, but can it stay revolutionary? As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization."
+        },
+        {
+          "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+          "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 25 Dec 2026 16:04:58 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off."
+        },
         {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -47,41 +61,27 @@
           "published": "Fri, 25 Dec 2026 08:44:07 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday."
-        },
-        {
-          "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-          "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 24 Dec 2026 16:26:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk."
-        },
-        {
-          "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-          "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 24 Dec 2026 12:24:16 +0000",
-          "source": "Cointelegraph",
-          "text": "Russia’s largest bank Sberbank rolls out crypto trading Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
         }
       ],
-      "marketSentiment": -46,
-      "combinedScore": 25,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News -7; Market sentiment -46."
+      "marketSentiment": -43,
+      "combinedScore": 45,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +3; Market sentiment -43."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1579.98,
-      "change24h": 1.017,
-      "volume24h": 709223899.1224,
+      "price": 1577.6,
+      "change24h": 2.874,
+      "volume24h": 534002458.921549,
       "technical": {
-        "rsi": 43.8,
-        "ema9": 1593.6228040142,
-        "ema21": 1595.2037832224507,
-        "macdBull": false,
+        "rsi": 48.5,
+        "ema9": 1575.4825580918468,
+        "ema21": 1577.0140070567222,
+        "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.46,
-        "score": 11
+        "volumeRatio": 0.56,
+        "score": 47
       },
       "newsScore": 8,
       "newsCount": 4,
@@ -115,25 +115,25 @@
           "text": "Live updates: Bitcoin fails to reach $50,000 after earlier push Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet."
         }
       ],
-      "marketSentiment": -46,
-      "combinedScore": 27,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +8; Market sentiment -46."
+      "marketSentiment": -43,
+      "combinedScore": 45,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +8; Market sentiment -43."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 61.34,
-      "change24h": 1.539,
-      "volume24h": 226574751.92898,
+      "price": 61.0,
+      "change24h": 1.921,
+      "volume24h": 162231293.3401,
       "technical": {
-        "rsi": 41.9,
-        "ema9": 61.781460422582676,
-        "ema21": 61.90571467716115,
-        "macdBull": false,
+        "rsi": 44.0,
+        "ema9": 61.00243674809834,
+        "ema21": 61.09561042873919,
+        "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.62,
-        "score": 11
+        "volumeRatio": 0.4,
+        "score": 35
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -146,51 +146,51 @@
           "text": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 at the end of September, and still owes a DeFi lender about $7.4 million against its tokens."
         }
       ],
-      "marketSentiment": -46,
-      "combinedScore": 41,
+      "marketSentiment": -43,
+      "combinedScore": 53,
       "signal": "WAIT",
-      "reason": "Technical 11/100; News +100; Market sentiment -46."
+      "reason": "Technical 35/100; News +100; Market sentiment -43."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 799.6,
-      "change24h": 6.245,
-      "volume24h": 185324952.6169,
+      "price": 803.0,
+      "change24h": 7.224,
+      "volume24h": 142342653.6557,
       "technical": {
-        "rsi": 45.3,
-        "ema9": 810.7930603436071,
-        "ema21": 813.6552957024663,
-        "macdBull": false,
+        "rsi": 48.8,
+        "ema9": 802.2450799976332,
+        "ema21": 802.6343692008953,
+        "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.59,
-        "score": 23
+        "volumeRatio": 0.49,
+        "score": 47
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -46."
+      "marketSentiment": -43,
+      "combinedScore": 44,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.8163,
-      "change24h": 2.332,
-      "volume24h": 140262633.91868,
+      "price": 0.8152,
+      "change24h": 2.348,
+      "volume24h": 84638702.3578,
       "technical": {
-        "rsi": 49.8,
-        "ema9": 0.8219970275769186,
-        "ema21": 0.8224548599974885,
-        "macdBull": false,
+        "rsi": 51.2,
+        "ema9": 0.8140285571675281,
+        "ema21": 0.8141446551682912,
+        "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.6,
-        "score": 23
+        "volumeRatio": 0.34,
+        "score": 47
       },
-      "newsScore": 50,
-      "newsCount": 2,
+      "newsScore": 100,
+      "newsCount": 1,
       "news": [
         {
           "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
@@ -198,137 +198,144 @@
           "published": "Fri, 25 Dec 2026 11:30:00 +0000",
           "source": "CoinDesk",
           "text": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year."
-        },
-        {
-          "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-          "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-          "published": "Wed, 23 Dec 2026 12:09:01 +0000",
-          "source": "CoinDesk",
-          "text": "XRP falls 19% in a month as sellers keep the upper hand on Binance Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second."
         }
       ],
-      "marketSentiment": -46,
-      "combinedScore": 39,
+      "marketSentiment": -43,
+      "combinedScore": 59,
       "signal": "WAIT",
-      "reason": "Technical 23/100; News +50; Market sentiment -46."
+      "reason": "Technical 47/100; News +100; Market sentiment -43."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99981,
-      "change24h": 0.01,
-      "volume24h": 103545096.61723,
+      "price": 0.99987,
+      "change24h": 0.02,
+      "volume24h": 83517213.72439,
       "technical": {
-        "rsi": 47.3,
-        "ema9": 0.9998357694217629,
-        "ema21": 0.9998761233090524,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.96,
-        "score": 23
+        "rsi": 50.8,
+        "ema9": 0.999876110332398,
+        "ema21": 0.9998472243343991,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.04,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -46."
+      "marketSentiment": -43,
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 467.1,
-      "change24h": 0.995,
-      "volume24h": 60432948.28648,
+      "price": 465.0,
+      "change24h": 1.551,
+      "volume24h": 42441521.47138,
       "technical": {
-        "rsi": 48.0,
-        "ema9": 469.5224108295057,
-        "ema21": 469.8553535206797,
-        "macdBull": false,
+        "rsi": 43.3,
+        "ema9": 465.4569959831142,
+        "ema21": 466.0316875224628,
+        "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.74,
-        "score": 23
+        "volumeRatio": 0.53,
+        "score": 35
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -46."
+      "marketSentiment": -43,
+      "combinedScore": 38,
+      "signal": "WAIT",
+      "reason": "Technical 35/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "UUSDT",
       "coin": "U",
-      "price": 1.00043,
-      "change24h": -0.041,
-      "volume24h": 52112509.59691,
+      "price": 1.00051,
+      "change24h": -0.006,
+      "volume24h": 39424459.44093,
       "technical": {
-        "rsi": 44.1,
-        "ema9": 1.0004379247309796,
-        "ema21": 1.0004514222477119,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.45,
-        "score": 11
+        "rsi": 59.7,
+        "ema9": 1.000488668825194,
+        "ema21": 1.0004701203534683,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.13,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -46."
-    },
-    {
-      "symbol": "STRKUSDT",
-      "coin": "STRK",
-      "price": 0.06186,
-      "change24h": 0.324,
-      "volume24h": 38680933.3736937,
-      "technical": {
-        "rsi": 37.9,
-        "ema9": 0.06269885084564712,
-        "ema21": 0.06311721208016861,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.88,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -46."
+      "marketSentiment": -43,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "HYPEUSDT",
       "coin": "HYPE",
-      "price": 69.05,
-      "change24h": 0.116,
-      "volume24h": 38159328.81271,
+      "price": 69.18,
+      "change24h": 0.831,
+      "volume24h": 33742178.96349,
       "technical": {
-        "rsi": 38.8,
-        "ema9": 69.4594438577615,
-        "ema21": 69.68815965111712,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.32,
-        "score": 11
+        "rsi": 47.8,
+        "ema9": 69.19174037711655,
+        "ema21": 69.19009288805752,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.47,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -46."
+      "marketSentiment": -43,
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "coin": "DOGE",
+      "price": 0.04996,
+      "change24h": 1.298,
+      "volume24h": 25224226.01479,
+      "technical": {
+        "rsi": 45.5,
+        "ema9": 0.04994490994874434,
+        "ema21": 0.05003129372565334,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.64,
+        "score": 47
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 44,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +0; Market sentiment -43."
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 18:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin went mainstream, but can it stay revolutionary? As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization."
+    },
+    {
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 16:04:58 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off."
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -454,20 +461,6 @@
       "published": "Wed, 23 Dec 2026 17:40:18 +0000",
       "source": "Cointelegraph",
       "text": "Bitcoin trades near $47K as US inflation fuels rate hike expectations Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
-    },
-    {
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-      "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 17:14:51 +0000",
-      "source": "Cointelegraph",
-      "text": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation."
-    },
-    {
-      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-      "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 12:54:54 +0000",
-      "source": "Cointelegraph",
-      "text": "UAE investor exits 49% WLFI stake ahead of US probes: Report A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025."
     }
   ],
   "paper": {
