@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25 00:46:26 UTC",
+  "generatedAt": "2026-12-25 07:03:41 UTC",
   "interval": "15m candles",
   "marketSentiment": -42,
   "overallNewsScore": 9,
@@ -12,34 +12,34 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 49320.98,
-      "change24h": 4.864,
-      "volume24h": 1489160574.3781908,
+      "price": 49717.28,
+      "change24h": 4.173,
+      "volume24h": 1548821587.5397797,
       "technical": {
-        "rsi": 58.7,
-        "ema9": 49142.6479156069,
-        "ema21": 49002.745970591284,
+        "rsi": 63.3,
+        "ema9": 49651.2340924801,
+        "ema21": 49514.23290807042,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.92,
+        "volumeRatio": 0.72,
         "score": 89
       },
       "newsScore": -17,
       "newsCount": 5,
       "news": [
         {
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 25 Dec 2026 06:00:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
           "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
           "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "published": "Thu, 24 Dec 2026 16:26:00 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk."
-        },
-        {
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 24 Dec 2026 13:25:01 +0000",
-          "source": "Cointelegraph",
-          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
         },
         {
           "title": "Russia’s largest bank Sberbank rolls out crypto trading",
@@ -71,17 +71,17 @@
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1560.64,
-      "change24h": 2.149,
-      "volume24h": 667391565.195927,
+      "price": 1573.39,
+      "change24h": 1.935,
+      "volume24h": 657527255.533115,
       "technical": {
-        "rsi": 52.7,
-        "ema9": 1558.0690369035208,
-        "ema21": 1556.4748501845454,
+        "rsi": 60.7,
+        "ema9": 1571.7869172433352,
+        "ema21": 1568.4825143240446,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.56,
-        "score": 77
+        "volumeRatio": 0.79,
+        "score": 89
       },
       "newsScore": 33,
       "newsCount": 4,
@@ -116,23 +116,23 @@
         }
       ],
       "marketSentiment": -42,
-      "combinedScore": 64,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +33; Market sentiment -42."
+      "combinedScore": 70,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +33; Market sentiment -42."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 61.35,
-      "change24h": 3.983,
-      "volume24h": 224873069.04361,
+      "price": 61.73,
+      "change24h": 3.452,
+      "volume24h": 223370860.78046,
       "technical": {
-        "rsi": 60.4,
-        "ema9": 61.08557208817883,
-        "ema21": 60.87188241223236,
+        "rsi": 60.0,
+        "ema9": 61.6543931147427,
+        "ema21": 61.50978749576482,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 1.41,
+        "volumeRatio": 0.9,
         "score": 89
       },
       "newsScore": 100,
@@ -154,40 +154,48 @@
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 811.4,
-      "change24h": 14.621,
-      "volume24h": 167325386.0533,
+      "price": 813.8,
+      "change24h": 12.017,
+      "volume24h": 172455773.5307,
       "technical": {
-        "rsi": 64.3,
-        "ema9": 801.3292555647812,
-        "ema21": 788.5729308075311,
-        "macdBull": true,
+        "rsi": 58.8,
+        "ema9": 813.023432317267,
+        "ema21": 810.2948662542957,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.95,
-        "score": 89
+        "volumeRatio": 0.55,
+        "score": 65
       },
       "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
+          "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+          "published": "Fri, 25 Dec 2026 06:12:21 +0000",
+          "source": "CoinDesk",
+          "text": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce Bitcoin rose nearly 5% to just under $49,700, its highest level in two weeks, as falling crude prices and a rebound in tech shares lifted risk appetite. ZEC jumped 15% to lead major tokens, extending a run that began when Anthropic praised Zcash's cryptography on Tuesday."
+        }
+      ],
       "marketSentiment": -42,
-      "combinedScore": 65,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -42."
+      "combinedScore": 53,
+      "signal": "WAIT",
+      "reason": "Technical 65/100; News +0; Market sentiment -42."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.8116,
-      "change24h": 4.939,
-      "volume24h": 158085425.43268,
+      "price": 0.8179,
+      "change24h": 3.834,
+      "volume24h": 156165916.36154,
       "technical": {
-        "rsi": 58.1,
-        "ema9": 0.8089206236178595,
-        "ema21": 0.8066461898772646,
+        "rsi": 63.2,
+        "ema9": 0.8164556336728409,
+        "ema21": 0.8142392253835606,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 1.66,
-        "score": 94
+        "volumeRatio": 2.04,
+        "score": 84
       },
       "newsScore": 0,
       "newsCount": 1,
@@ -201,92 +209,115 @@
         }
       ],
       "marketSentiment": -42,
+      "combinedScore": 63,
+      "signal": "WAIT",
+      "reason": "Technical 84/100; News +0; Market sentiment -42."
+    },
+    {
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 1.00009,
+      "change24h": 0.032,
+      "volume24h": 101631343.42774,
+      "technical": {
+        "rsi": 65.0,
+        "ema9": 0.9999809891614734,
+        "ema21": 0.9998922624635493,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.51,
+        "score": 94
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -42,
       "combinedScore": 68,
       "signal": "BUY",
       "reason": "Technical 94/100; News +0; Market sentiment -42."
     },
     {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 0.9997,
-      "change24h": -0.002,
-      "volume24h": 95059198.2334,
-      "technical": {
-        "rsi": 53.9,
-        "ema9": 0.9996704348020848,
-        "ema21": 0.9996470336639928,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.29,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -42,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -42."
-    },
-    {
       "symbol": "UUSDT",
       "coin": "U",
-      "price": 1.00051,
-      "change24h": -0.018,
-      "volume24h": 86093812.187,
+      "price": 1.00052,
+      "change24h": -0.052,
+      "volume24h": 84413856.12881,
       "technical": {
-        "rsi": 44.6,
-        "ema9": 1.0005000526005527,
-        "ema21": 1.000536867600617,
+        "rsi": 50.9,
+        "ema9": 1.0005098940571404,
+        "ema21": 1.0005109096155136,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.91,
-        "score": 35
+        "volumeRatio": 0.43,
+        "score": 47
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -42,
-      "combinedScore": 38,
+      "combinedScore": 44,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -42."
+      "reason": "Technical 47/100; News +0; Market sentiment -42."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 463.4,
-      "change24h": 2.183,
-      "volume24h": 55978862.6469,
+      "price": 468.2,
+      "change24h": 2.361,
+      "volume24h": 55089850.824,
       "technical": {
-        "rsi": 53.5,
-        "ema9": 462.65616479272643,
-        "ema21": 462.17851147062606,
+        "rsi": 67.7,
+        "ema9": 467.227552268307,
+        "ema21": 465.99915899898446,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 1.03,
-        "score": 77
+        "volumeRatio": 0.48,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -42,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -42."
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -42."
     },
     {
       "symbol": "STRKUSDT",
       "coin": "STRK",
-      "price": 0.0664,
-      "change24h": 22.036,
-      "volume24h": 39980388.8319634,
+      "price": 0.06356,
+      "change24h": 15.333,
+      "volume24h": 42690051.2992068,
       "technical": {
-        "rsi": 58.5,
-        "ema9": 0.06595752289341275,
-        "ema21": 0.06559016520985017,
+        "rsi": 37.3,
+        "ema9": 0.06448112276638412,
+        "ema21": 0.06497294001525283,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.88,
+        "score": 11
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -42,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -42."
+    },
+    {
+      "symbol": "ENAUSDT",
+      "coin": "ENA",
+      "price": 0.1342,
+      "change24h": 6.423,
+      "volume24h": 37135473.106722,
+      "technical": {
+        "rsi": 59.1,
+        "ema9": 0.13412690459036808,
+        "ema21": 0.13344724564842592,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 1.04,
+        "volumeRatio": 1.22,
         "score": 65
       },
       "newsScore": 0,
@@ -296,32 +327,23 @@
       "combinedScore": 53,
       "signal": "WAIT",
       "reason": "Technical 65/100; News +0; Market sentiment -42."
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "coin": "DOGE",
-      "price": 0.05006,
-      "change24h": 0.948,
-      "volume24h": 37404518.27005,
-      "technical": {
-        "rsi": 50.2,
-        "ema9": 0.05001417923295419,
-        "ema21": 0.04996703538882046,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.63,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -42,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -42."
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 06:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "6 of the biggest crypto security questions this year",
+      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 01:49:00 +0000",
+      "source": "Cointelegraph",
+      "text": "6 of the biggest crypto security questions this year With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027."
+    },
     {
       "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
       "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -342,13 +364,6 @@
       "published": "Thu, 24 Dec 2026 16:26:00 +0000",
       "source": "Cointelegraph",
       "text": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 13:25:01 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Russia’s largest bank Sberbank rolls out crypto trading",
@@ -454,13 +469,6 @@
       "published": "Wed, 23 Dec 2026 11:00:00 +0000",
       "source": "Cointelegraph",
       "text": "How to survive a merry little crypto interrogation this Christmas Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling."
-    },
-    {
-      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-      "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 10:44:56 +0000",
-      "source": "Cointelegraph",
-      "text": "French working group wants Paris to become a tokenized stock hub by 2030 The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain."
     }
   ],
   "paper": {
@@ -636,16 +644,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "BNBUSDT",
-        "side": "SELL",
-        "entry": 457.7,
-        "stopLoss": 464.5655,
-        "takeProfit": 443.969,
-        "entryTime": "2026-12-24T20:41:33.489156+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "SOLUSDT",
         "side": "BUY",
         "entry": 61.35,
@@ -672,6 +670,26 @@
         "stopLoss": 0.799426,
         "takeProfit": 0.835948,
         "entryTime": "2026-12-25T00:46:26.823253+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "BUY",
+        "entry": 468.2,
+        "stopLoss": 461.177,
+        "takeProfit": 482.246,
+        "entryTime": "2026-12-25T07:03:41.159535+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "STRKUSDT",
+        "side": "SELL",
+        "entry": 0.06356,
+        "stopLoss": 0.0645134,
+        "takeProfit": 0.0616532,
+        "entryTime": "2026-12-25T07:03:41.159535+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -6110,6 +6128,19 @@
         "exitPrice": 0.05006,
         "exitTime": "2026-12-25T00:46:26.823253+00:00",
         "pnlPercent": -1.583
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "SELL",
+        "entry": 457.7,
+        "stopLoss": 464.5655,
+        "takeProfit": 443.969,
+        "entryTime": "2026-12-24T20:41:33.489156+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 468.2,
+        "exitTime": "2026-12-25T07:03:41.159535+00:00",
+        "pnlPercent": -2.294
       }
     ]
   },

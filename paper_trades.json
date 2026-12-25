@@ -171,16 +171,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "BNBUSDT",
-      "side": "SELL",
-      "entry": 457.7,
-      "stopLoss": 464.5655,
-      "takeProfit": 443.969,
-      "entryTime": "2026-12-24T20:41:33.489156+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "SOLUSDT",
       "side": "BUY",
       "entry": 61.35,
@@ -207,6 +197,26 @@
       "stopLoss": 0.799426,
       "takeProfit": 0.835948,
       "entryTime": "2026-12-25T00:46:26.823253+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "BUY",
+      "entry": 468.2,
+      "stopLoss": 461.177,
+      "takeProfit": 482.246,
+      "entryTime": "2026-12-25T07:03:41.159535+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "STRKUSDT",
+      "side": "SELL",
+      "entry": 0.06356,
+      "stopLoss": 0.0645134,
+      "takeProfit": 0.0616532,
+      "entryTime": "2026-12-25T07:03:41.159535+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -5645,6 +5655,19 @@
       "exitPrice": 0.05006,
       "exitTime": "2026-12-25T00:46:26.823253+00:00",
       "pnlPercent": -1.583
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "SELL",
+      "entry": 457.7,
+      "stopLoss": 464.5655,
+      "takeProfit": 443.969,
+      "entryTime": "2026-12-24T20:41:33.489156+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 468.2,
+      "exitTime": "2026-12-25T07:03:41.159535+00:00",
+      "pnlPercent": -2.294
     }
   ]
 }
