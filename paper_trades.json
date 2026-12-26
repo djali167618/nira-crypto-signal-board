@@ -171,16 +171,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "SOLUSDT",
-      "side": "BUY",
-      "entry": 61.35,
-      "stopLoss": 60.42975,
-      "takeProfit": 63.1905,
-      "entryTime": "2026-12-25T00:46:26.823253+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "ZECUSDT",
       "side": "BUY",
       "entry": 811.4,
@@ -5678,6 +5668,19 @@
       "exitPrice": 468.2,
       "exitTime": "2026-12-25T07:03:41.159535+00:00",
       "pnlPercent": -2.294
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "BUY",
+      "entry": 61.35,
+      "stopLoss": 60.42975,
+      "takeProfit": 63.1905,
+      "entryTime": "2026-12-25T00:46:26.823253+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 60.37,
+      "exitTime": "2026-12-26T03:52:51.429203+00:00",
+      "pnlPercent": -1.597
     }
   ]
 }
