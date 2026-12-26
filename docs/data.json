@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26 10:40:04 UTC",
+  "generatedAt": "2026-12-26 16:39:20 UTC",
   "interval": "15m candles",
-  "marketSentiment": -46,
-  "overallNewsScore": 0,
+  "marketSentiment": -43,
+  "overallNewsScore": 7,
   "fearGreed": {
     "value": 15,
     "label": "Extreme Fear",
@@ -12,17 +12,17 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 49057.66,
-      "change24h": -3.067,
-      "volume24h": 980383199.7579871,
+      "price": 49342.33,
+      "change24h": -0.088,
+      "volume24h": 767579156.702399,
       "technical": {
-        "rsi": 40.3,
-        "ema9": 49006.64121776035,
-        "ema21": 49082.579230748044,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.81,
-        "score": 35
+        "rsi": 50.9,
+        "ema9": 49355.664697671826,
+        "ema21": 49322.98317857828,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 0.98,
+        "score": 53
       },
       "newsScore": 3,
       "newsCount": 5,
@@ -63,25 +63,25 @@
           "text": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday."
         }
       ],
-      "marketSentiment": -46,
-      "combinedScore": 38,
+      "marketSentiment": -43,
+      "combinedScore": 48,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +3; Market sentiment -46."
+      "reason": "Technical 53/100; News +3; Market sentiment -43."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1567.73,
-      "change24h": -3.364,
-      "volume24h": 455863710.539424,
+      "price": 1575.76,
+      "change24h": 0.038,
+      "volume24h": 373708808.70362,
       "technical": {
-        "rsi": 47.3,
-        "ema9": 1564.776941924403,
-        "ema21": 1565.4751436200127,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.71,
-        "score": 47
+        "rsi": 53.0,
+        "ema9": 1575.8270180234927,
+        "ema21": 1574.7684428600721,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 0.34,
+        "score": 53
       },
       "newsScore": 7,
       "newsCount": 5,
@@ -122,102 +122,94 @@
           "text": "Live updates: Bitcoin fails to reach $50,000 after earlier push Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet."
         }
       ],
-      "marketSentiment": -46,
-      "combinedScore": 45,
+      "marketSentiment": -43,
+      "combinedScore": 48,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +7; Market sentiment -46."
+      "reason": "Technical 53/100; News +7; Market sentiment -43."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 59.85,
-      "change24h": -4.317,
-      "volume24h": 150959747.38129,
+      "price": 60.09,
+      "change24h": -1.379,
+      "volume24h": 118755277.98796,
       "technical": {
-        "rsi": 38.5,
-        "ema9": 59.87985944031764,
-        "ema21": 59.97401775124609,
-        "macdBull": true,
+        "rsi": 47.5,
+        "ema9": 60.076681395895136,
+        "ema21": 60.07854988765579,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.82,
-        "score": 35
+        "volumeRatio": 1.29,
+        "score": 23
       },
-      "newsScore": 100,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-          "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-          "published": "Thu, 24 Dec 2026 05:28:15 +0000",
-          "source": "CoinDesk",
-          "text": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 at the end of September, and still owes a DeFi lender about $7.4 million against its tokens."
-        }
-      ],
-      "marketSentiment": -46,
-      "combinedScore": 53,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +100; Market sentiment -46."
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 802.9,
-      "change24h": -2.62,
-      "volume24h": 90466431.3493,
+      "price": 805.0,
+      "change24h": 1.118,
+      "volume24h": 67655642.2348,
       "technical": {
-        "rsi": 49.3,
-        "ema9": 801.6827089127585,
-        "ema21": 801.3595907141081,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.07,
-        "score": 77
+        "rsi": 43.3,
+        "ema9": 806.0436491335998,
+        "ema21": 806.8223119762417,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.65,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -46."
+      "marketSentiment": -43,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.9998,
-      "change24h": -0.015,
-      "volume24h": 67347804.50444,
+      "price": 0.9999,
+      "change24h": 0.014,
+      "volume24h": 58457535.86998,
       "technical": {
-        "rsi": 42.1,
-        "ema9": 0.999831860501026,
-        "ema21": 0.9998581881792385,
+        "rsi": 47.2,
+        "ema9": 0.9999490869331329,
+        "ema21": 0.9999410752839986,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 2.91,
-        "score": 16
+        "emaBull": true,
+        "volumeRatio": 0.65,
+        "score": 53
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 28,
-      "signal": "SELL",
-      "reason": "Technical 16/100; News +0; Market sentiment -46."
+      "marketSentiment": -43,
+      "combinedScore": 47,
+      "signal": "WAIT",
+      "reason": "Technical 53/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.8018,
-      "change24h": -3.514,
-      "volume24h": 66456017.40078,
+      "price": 0.8042,
+      "change24h": -0.814,
+      "volume24h": 48707616.67673,
       "technical": {
-        "rsi": 32.4,
-        "ema9": 0.8026192421703668,
-        "ema21": 0.8040707856025907,
+        "rsi": 46.4,
+        "ema9": 0.8052359323061192,
+        "ema21": 0.8051595528971565,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.97,
-        "score": 11
+        "emaBull": true,
+        "volumeRatio": 1.14,
+        "score": 53
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -230,105 +222,120 @@
           "text": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year."
         }
       ],
-      "marketSentiment": -46,
-      "combinedScore": 41,
+      "marketSentiment": -43,
+      "combinedScore": 62,
       "signal": "WAIT",
-      "reason": "Technical 11/100; News +100; Market sentiment -46."
+      "reason": "Technical 53/100; News +100; Market sentiment -43."
     },
     {
       "symbol": "RLUSDUSDT",
       "coin": "RLUSD",
       "price": 1.0009,
-      "change24h": 0.04,
-      "volume24h": 38498534.811,
+      "change24h": 0.05,
+      "volume24h": 30597068.3078,
       "technical": {
-        "rsi": 72.0,
-        "ema9": 1.0007632746264434,
-        "ema21": 1.0007057875193803,
-        "macdBull": true,
+        "rsi": 60.6,
+        "ema9": 1.0008040759001273,
+        "ema21": 1.0007940315201167,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 6.91,
-        "score": 94
+        "volumeRatio": 0.0,
+        "score": 65
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 67,
-      "signal": "BUY",
-      "reason": "Technical 94/100; News +0; Market sentiment -46."
+      "marketSentiment": -43,
+      "combinedScore": 53,
+      "signal": "WAIT",
+      "reason": "Technical 65/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 464.4,
-      "change24h": -2.334,
-      "volume24h": 34850277.8554,
+      "price": 466.2,
+      "change24h": 0.086,
+      "volume24h": 26835016.286,
       "technical": {
-        "rsi": 50.7,
-        "ema9": 463.86191036511605,
-        "ema21": 463.8196138798442,
+        "rsi": 51.1,
+        "ema9": 466.3774793183993,
+        "ema21": 466.13481538231,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 1.65,
+        "score": 58
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 50,
+      "signal": "WAIT",
+      "reason": "Technical 58/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "coin": "DOGE",
+      "price": 0.04935,
+      "change24h": -1.339,
+      "volume24h": 18033176.05205,
+      "technical": {
+        "rsi": 49.5,
+        "ema9": 0.04931048282012891,
+        "ema21": 0.04929421871966511,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.87,
+        "volumeRatio": 1.01,
         "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
+      "marketSentiment": -43,
       "combinedScore": 59,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -46."
+      "reason": "Technical 77/100; News +0; Market sentiment -43."
     },
     {
-      "symbol": "DOGEUSDT",
-      "coin": "DOGE",
-      "price": 0.04913,
-      "change24h": -4.323,
-      "volume24h": 22947033.89508,
+      "symbol": "NEARUSDT",
+      "coin": "NEAR",
+      "price": 2.223,
+      "change24h": 0.135,
+      "volume24h": 17565875.7721,
       "technical": {
-        "rsi": 37.1,
-        "ema9": 0.049161698426788275,
-        "ema21": 0.04926704883594387,
+        "rsi": 42.4,
+        "ema9": 2.2199015903570443,
+        "ema21": 2.224494905616554,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.49,
-        "score": 35
+        "volumeRatio": 2.48,
+        "score": 40
       },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 38,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -46."
-    },
-    {
-      "symbol": "CATIUSDT",
-      "coin": "CATI",
-      "price": 0.05016,
-      "change24h": 4.045,
-      "volume24h": 21482820.122698,
-      "technical": {
-        "rsi": 39.4,
-        "ema9": 0.05041946789570719,
-        "ema21": 0.05115288698635012,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.29,
-        "score": 35
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 38,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -46."
+      "newsScore": -100,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+          "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 23 Dec 2026 17:40:18 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin trades near $47K as US inflation fuels rate hike expectations Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
+        }
+      ],
+      "marketSentiment": -43,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 40/100; News -100; Market sentiment -43."
     }
   ],
   "news": [
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 26 Dec 2026 12:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "EU’s MiCA crypto register shows cracks 2 years after rollout ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
+    },
     {
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
       "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -461,13 +468,6 @@
       "published": "Wed, 23 Dec 2026 19:00:13 +0000",
       "source": "Cointelegraph",
       "text": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data."
-    },
-    {
-      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 18:08:28 +0000",
-      "source": "Cointelegraph",
-      "text": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits."
     }
   ],
   "paper": {
@@ -689,6 +689,26 @@
         "stopLoss": 50257.6641,
         "takeProfit": 48029.4918,
         "entryTime": "2026-12-25T14:40:14.012603+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "SELL",
+        "entry": 60.09,
+        "stopLoss": 60.99135,
+        "takeProfit": 58.2873,
+        "entryTime": "2026-12-26T16:39:20.217017+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "SELL",
+        "entry": 2.223,
+        "stopLoss": 2.256345,
+        "takeProfit": 2.15631,
+        "entryTime": "2026-12-26T16:39:20.217017+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }

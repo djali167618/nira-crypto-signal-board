@@ -219,6 +219,26 @@
       "entryTime": "2026-12-25T14:40:14.012603+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry": 60.09,
+      "stopLoss": 60.99135,
+      "takeProfit": 58.2873,
+      "entryTime": "2026-12-26T16:39:20.217017+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SELL",
+      "entry": 2.223,
+      "stopLoss": 2.256345,
+      "takeProfit": 2.15631,
+      "entryTime": "2026-12-26T16:39:20.217017+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
     }
   ],
   "closed": [
