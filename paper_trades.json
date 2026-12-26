@@ -239,6 +239,16 @@
       "entryTime": "2026-12-26T16:39:20.217017+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "side": "BUY",
+      "entry": 186.8,
+      "stopLoss": 183.998,
+      "takeProfit": 192.404,
+      "entryTime": "2026-12-26T20:27:01.998552+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
     }
   ],
   "closed": [

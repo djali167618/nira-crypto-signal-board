@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26 16:39:20 UTC",
+  "generatedAt": "2026-12-26 20:27:02 UTC",
   "interval": "15m candles",
   "marketSentiment": -43,
   "overallNewsScore": 7,
@@ -12,17 +12,17 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 49342.33,
-      "change24h": -0.088,
-      "volume24h": 767579156.702399,
+      "price": 49422.21,
+      "change24h": -0.01,
+      "volume24h": 812653998.862895,
       "technical": {
-        "rsi": 50.9,
-        "ema9": 49355.664697671826,
-        "ema21": 49322.98317857828,
+        "rsi": 47.7,
+        "ema9": 49479.13497486499,
+        "ema21": 49447.98937907758,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.98,
-        "score": 53
+        "volumeRatio": 4.25,
+        "score": 48
       },
       "newsScore": 3,
       "newsCount": 5,
@@ -64,23 +64,23 @@
         }
       ],
       "marketSentiment": -43,
-      "combinedScore": 48,
+      "combinedScore": 45,
       "signal": "WAIT",
-      "reason": "Technical 53/100; News +3; Market sentiment -43."
+      "reason": "Technical 48/100; News +3; Market sentiment -43."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1575.76,
-      "change24h": 0.038,
-      "volume24h": 373708808.70362,
+      "price": 1577.75,
+      "change24h": 0.049,
+      "volume24h": 365814347.360302,
       "technical": {
-        "rsi": 53.0,
-        "ema9": 1575.8270180234927,
-        "ema21": 1574.7684428600721,
+        "rsi": 46.7,
+        "ema9": 1579.7642816544803,
+        "ema21": 1578.892025630847,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.34,
+        "volumeRatio": 0.88,
         "score": 53
       },
       "newsScore": 7,
@@ -130,62 +130,39 @@
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 60.09,
-      "change24h": -1.379,
-      "volume24h": 118755277.98796,
+      "price": 60.21,
+      "change24h": -1.214,
+      "volume24h": 117584880.54648,
       "technical": {
-        "rsi": 47.5,
-        "ema9": 60.076681395895136,
-        "ema21": 60.07854988765579,
+        "rsi": 49.8,
+        "ema9": 60.25509827026396,
+        "ema21": 60.21027314613061,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.29,
-        "score": 23
+        "emaBull": true,
+        "volumeRatio": 1.72,
+        "score": 48
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -43,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -43."
+      "combinedScore": 45,
+      "signal": "WAIT",
+      "reason": "Technical 48/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 805.0,
-      "change24h": 1.118,
-      "volume24h": 67655642.2348,
+      "price": 805.5,
+      "change24h": -0.037,
+      "volume24h": 64580066.7482,
       "technical": {
-        "rsi": 43.3,
-        "ema9": 806.0436491335998,
-        "ema21": 806.8223119762417,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.65,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -43."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 0.9999,
-      "change24h": 0.014,
-      "volume24h": 58457535.86998,
-      "technical": {
-        "rsi": 47.2,
-        "ema9": 0.9999490869331329,
-        "ema21": 0.9999410752839986,
+        "rsi": 47.4,
+        "ema9": 806.8504899917676,
+        "ema21": 806.8274672249715,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.65,
+        "volumeRatio": 0.74,
         "score": 53
       },
       "newsScore": 0,
@@ -197,19 +174,42 @@
       "reason": "Technical 53/100; News +0; Market sentiment -43."
     },
     {
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 0.99972,
+      "change24h": -0.013,
+      "volume24h": 54021151.07547,
+      "technical": {
+        "rsi": 32.5,
+        "ema9": 0.9997737839648051,
+        "ema21": 0.9998274298792285,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.42,
+        "score": 11
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -43."
+    },
+    {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.8042,
-      "change24h": -0.814,
-      "volume24h": 48707616.67673,
+      "price": 0.8067,
+      "change24h": -1.043,
+      "volume24h": 49297668.1717,
       "technical": {
-        "rsi": 46.4,
-        "ema9": 0.8052359323061192,
-        "ema21": 0.8051595528971565,
-        "macdBull": false,
+        "rsi": 50.3,
+        "ema9": 0.8065165914388086,
+        "ema21": 0.8059572099730798,
+        "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 1.14,
-        "score": 53
+        "volumeRatio": 0.63,
+        "score": 77
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -223,69 +223,69 @@
         }
       ],
       "marketSentiment": -43,
-      "combinedScore": 62,
-      "signal": "WAIT",
-      "reason": "Technical 53/100; News +100; Market sentiment -43."
+      "combinedScore": 74,
+      "signal": "BUY",
+      "reason": "Technical 77/100; News +100; Market sentiment -43."
     },
     {
       "symbol": "RLUSDUSDT",
       "coin": "RLUSD",
-      "price": 1.0009,
-      "change24h": 0.05,
-      "volume24h": 30597068.3078,
+      "price": 1.0008,
+      "change24h": 0.03,
+      "volume24h": 29032256.0048,
       "technical": {
-        "rsi": 60.6,
-        "ema9": 1.0008040759001273,
-        "ema21": 1.0007940315201167,
+        "rsi": 46.1,
+        "ema9": 1.0008678602176038,
+        "ema21": 1.0008540128672558,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.0,
-        "score": 65
+        "volumeRatio": 4.89,
+        "score": 48
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -43,
-      "combinedScore": 53,
+      "combinedScore": 45,
       "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -43."
+      "reason": "Technical 48/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 466.2,
-      "change24h": 0.086,
-      "volume24h": 26835016.286,
+      "price": 466.8,
+      "change24h": 0.474,
+      "volume24h": 25974006.577,
       "technical": {
-        "rsi": 51.1,
-        "ema9": 466.3774793183993,
-        "ema21": 466.13481538231,
+        "rsi": 49.5,
+        "ema9": 467.1761425442097,
+        "ema21": 466.9248626634543,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 1.65,
-        "score": 58
+        "volumeRatio": 0.91,
+        "score": 53
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -43,
-      "combinedScore": 50,
+      "combinedScore": 47,
       "signal": "WAIT",
-      "reason": "Technical 58/100; News +0; Market sentiment -43."
+      "reason": "Technical 53/100; News +0; Market sentiment -43."
     },
     {
-      "symbol": "DOGEUSDT",
-      "coin": "DOGE",
-      "price": 0.04935,
-      "change24h": -1.339,
-      "volume24h": 18033176.05205,
+      "symbol": "UUSDT",
+      "coin": "U",
+      "price": 1.00075,
+      "change24h": 0.026,
+      "volume24h": 18417734.26377,
       "technical": {
-        "rsi": 49.5,
-        "ema9": 0.04931048282012891,
-        "ema21": 0.04929421871966511,
+        "rsi": 52.6,
+        "ema9": 1.0007978324598117,
+        "ema21": 1.0007450284196175,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 1.01,
+        "volumeRatio": 0.72,
         "score": 77
       },
       "newsScore": 0,
@@ -297,38 +297,37 @@
       "reason": "Technical 77/100; News +0; Market sentiment -43."
     },
     {
-      "symbol": "NEARUSDT",
-      "coin": "NEAR",
-      "price": 2.223,
-      "change24h": 0.135,
-      "volume24h": 17565875.7721,
+      "symbol": "TAOUSDT",
+      "coin": "TAO",
+      "price": 186.8,
+      "change24h": 10.402,
+      "volume24h": 18266453.63016,
       "technical": {
-        "rsi": 42.4,
-        "ema9": 2.2199015903570443,
-        "ema21": 2.224494905616554,
+        "rsi": 70.8,
+        "ema9": 184.70622990957514,
+        "ema21": 181.75535589077768,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 2.48,
-        "score": 40
+        "emaBull": true,
+        "volumeRatio": 1.26,
+        "score": 89
       },
-      "newsScore": -100,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-          "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 23 Dec 2026 17:40:18 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin trades near $47K as US inflation fuels rate hike expectations Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
-        }
-      ],
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
       "marketSentiment": -43,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 40/100; News -100; Market sentiment -43."
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -43."
     }
   ],
   "news": [
+    {
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 26 Dec 2026 18:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "US crypto regulation: The year in review and what’s at stake in 2027 US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
+    },
     {
       "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
       "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -461,13 +460,6 @@
       "published": "Thu, 24 Dec 2026 00:20:48 +0000",
       "source": "Cointelegraph",
       "text": "5 unsettling ways AI could change privacy forever Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over."
-    },
-    {
-      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 19:00:13 +0000",
-      "source": "Cointelegraph",
-      "text": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data."
     }
   ],
   "paper": {
@@ -709,6 +701,16 @@
         "stopLoss": 2.256345,
         "takeProfit": 2.15631,
         "entryTime": "2026-12-26T16:39:20.217017+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "TAOUSDT",
+        "side": "BUY",
+        "entry": 186.8,
+        "stopLoss": 183.998,
+        "takeProfit": 192.404,
+        "entryTime": "2026-12-26T20:27:01.998552+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
