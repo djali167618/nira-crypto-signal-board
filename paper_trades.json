@@ -181,16 +181,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "XRPUSDT",
-      "side": "BUY",
-      "entry": 0.8116,
-      "stopLoss": 0.799426,
-      "takeProfit": 0.835948,
-      "entryTime": "2026-12-25T00:46:26.823253+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "BNBUSDT",
       "side": "BUY",
       "entry": 468.2,
@@ -5740,6 +5730,19 @@
       "exitPrice": 186.3,
       "exitTime": "2026-12-27T16:39:08.335344+00:00",
       "pnlPercent": -2.306
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "BUY",
+      "entry": 0.8116,
+      "stopLoss": 0.799426,
+      "takeProfit": 0.835948,
+      "entryTime": "2026-12-25T00:46:26.823253+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.7992,
+      "exitTime": "2026-12-27T20:59:33.231196+00:00",
+      "pnlPercent": -1.528
     }
   ]
 }
