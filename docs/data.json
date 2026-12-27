@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26 23:52:37 UTC",
+  "generatedAt": "2026-12-27 02:55:20 UTC",
   "interval": "15m candles",
-  "marketSentiment": -43,
+  "marketSentiment": -42,
   "overallNewsScore": 7,
   "fearGreed": {
-    "value": 15,
+    "value": 16,
     "label": "Extreme Fear",
     "source": "Alternative.me"
   },
@@ -12,17 +12,17 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 49283.64,
-      "change24h": -1.263,
-      "volume24h": 739534774.061898,
+      "price": 49224.62,
+      "change24h": -0.656,
+      "volume24h": 643206056.3257624,
       "technical": {
-        "rsi": 49.3,
-        "ema9": 49280.41714460016,
-        "ema21": 49322.106969271656,
+        "rsi": 44.5,
+        "ema9": 49264.830903341564,
+        "ema21": 49296.24249923277,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.28,
-        "score": 23
+        "volumeRatio": 0.73,
+        "score": 11
       },
       "newsScore": 3,
       "newsCount": 5,
@@ -63,25 +63,25 @@
           "text": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday."
         }
       ],
-      "marketSentiment": -43,
-      "combinedScore": 33,
+      "marketSentiment": -42,
+      "combinedScore": 27,
       "signal": "SELL",
-      "reason": "Technical 23/100; News +3; Market sentiment -43."
+      "reason": "Technical 11/100; News +3; Market sentiment -42."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1577.77,
-      "change24h": -0.78,
-      "volume24h": 319051499.979548,
+      "price": 1577.01,
+      "change24h": 0.288,
+      "volume24h": 270332283.861285,
       "technical": {
-        "rsi": 54.6,
-        "ema9": 1576.281852069304,
-        "ema21": 1576.5779348891876,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.79,
-        "score": 47
+        "rsi": 49.4,
+        "ema9": 1578.7072368483775,
+        "ema21": 1578.4016034383785,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 0.74,
+        "score": 53
       },
       "newsScore": 7,
       "newsCount": 5,
@@ -122,94 +122,94 @@
           "text": "Live updates: Bitcoin fails to reach $50,000 after earlier push Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet."
         }
       ],
-      "marketSentiment": -43,
-      "combinedScore": 45,
+      "marketSentiment": -42,
+      "combinedScore": 48,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +7; Market sentiment -43."
+      "reason": "Technical 53/100; News +7; Market sentiment -42."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 59.96,
-      "change24h": -2.409,
-      "volume24h": 98811250.86096,
+      "price": 59.55,
+      "change24h": -1.846,
+      "volume24h": 92315611.62954,
       "technical": {
-        "rsi": 48.2,
-        "ema9": 59.99535412101125,
-        "ema21": 60.05441771723899,
+        "rsi": 38.4,
+        "ema9": 59.7464871198443,
+        "ema21": 59.8659362567809,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.33,
-        "score": 23
+        "volumeRatio": 0.96,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 32,
+      "marketSentiment": -42,
+      "combinedScore": 26,
       "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -43."
+      "reason": "Technical 11/100; News +0; Market sentiment -42."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
       "price": 0.99978,
-      "change24h": -0.016,
-      "volume24h": 52537626.0093,
+      "change24h": -0.028,
+      "volume24h": 50361148.64704,
       "technical": {
-        "rsi": 47.3,
-        "ema9": 0.9997582782814065,
-        "ema21": 0.9997738239118262,
+        "rsi": 53.6,
+        "ema9": 0.999763632789197,
+        "ema21": 0.999766657148985,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.38,
-        "score": 47
+        "volumeRatio": 3.81,
+        "score": 52
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 44,
+      "marketSentiment": -42,
+      "combinedScore": 47,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -43."
+      "reason": "Technical 52/100; News +0; Market sentiment -42."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 804.8,
-      "change24h": -0.972,
-      "volume24h": 51541842.0875,
+      "price": 800.8,
+      "change24h": -0.694,
+      "volume24h": 47208627.171,
       "technical": {
-        "rsi": 49.3,
-        "ema9": 803.193930186025,
-        "ema21": 804.0254909061415,
-        "macdBull": true,
+        "rsi": 47.6,
+        "ema9": 801.8163398471886,
+        "ema21": 802.7543787551627,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.6,
-        "score": 47
+        "volumeRatio": 0.72,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 44,
-      "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -43."
+      "marketSentiment": -42,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -42."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.8041,
-      "change24h": -1.915,
-      "volume24h": 44155396.11672,
+      "price": 0.7995,
+      "change24h": -1.479,
+      "volume24h": 40136030.12502,
       "technical": {
-        "rsi": 49.5,
-        "ema9": 0.8038181887448292,
-        "ema21": 0.804389122803525,
+        "rsi": 38.2,
+        "ema9": 0.8011422644346116,
+        "ema21": 0.8024455398732462,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.18,
-        "score": 23
+        "volumeRatio": 1.79,
+        "score": 16
       },
       "newsScore": 100,
       "newsCount": 1,
@@ -222,102 +222,102 @@
           "text": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year."
         }
       ],
-      "marketSentiment": -43,
-      "combinedScore": 47,
+      "marketSentiment": -42,
+      "combinedScore": 44,
       "signal": "WAIT",
-      "reason": "Technical 23/100; News +100; Market sentiment -43."
+      "reason": "Technical 16/100; News +100; Market sentiment -42."
     },
     {
       "symbol": "RLUSDUSDT",
       "coin": "RLUSD",
       "price": 1.0008,
-      "change24h": 0.02,
-      "volume24h": 25513564.2827,
+      "change24h": 0.01,
+      "volume24h": 23753674.3745,
       "technical": {
-        "rsi": 51.0,
-        "ema9": 1.0007620048221777,
-        "ema21": 1.0007813465952777,
+        "rsi": 47.6,
+        "ema9": 1.0007252422582273,
+        "ema21": 1.000732210444697,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.03,
+        "score": 47
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -42,
+      "combinedScore": 44,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +0; Market sentiment -42."
+    },
+    {
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 466.1,
+      "change24h": 0.453,
+      "volume24h": 22442444.5304,
+      "technical": {
+        "rsi": 45.6,
+        "ema9": 466.435826043134,
+        "ema21": 466.5698281325818,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.02,
+        "volumeRatio": 0.88,
         "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -43,
+      "marketSentiment": -42,
       "combinedScore": 32,
       "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -43."
-    },
-    {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 466.6,
-      "change24h": -0.342,
-      "volume24h": 24033472.9866,
-      "technical": {
-        "rsi": 55.8,
-        "ema9": 466.2715269216685,
-        "ema21": 466.3491738133314,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.5,
-        "score": 59
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 50,
-      "signal": "WAIT",
-      "reason": "Technical 59/100; News +0; Market sentiment -43."
+      "reason": "Technical 23/100; News +0; Market sentiment -42."
     },
     {
       "symbol": "TAOUSDT",
       "coin": "TAO",
-      "price": 185.8,
-      "change24h": 7.213,
-      "volume24h": 20896193.58693,
+      "price": 182.1,
+      "change24h": 3.938,
+      "volume24h": 19674504.5515,
       "technical": {
-        "rsi": 58.2,
-        "ema9": 185.5179502303064,
-        "ema21": 184.51820101586094,
+        "rsi": 42.2,
+        "ema9": 183.24320410856643,
+        "ema21": 183.85270279105322,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.42,
-        "score": 65
+        "emaBull": false,
+        "volumeRatio": 0.65,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 53,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -43."
+      "marketSentiment": -42,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -42."
     },
     {
       "symbol": "UUSDT",
       "coin": "U",
-      "price": 1.0008,
-      "change24h": 0.018,
-      "volume24h": 18716758.7031,
+      "price": 1.00071,
+      "change24h": 0.002,
+      "volume24h": 18383009.83583,
       "technical": {
-        "rsi": 57.0,
-        "ema9": 1.0007852430429853,
-        "ema21": 1.0007739069691644,
+        "rsi": 38.2,
+        "ema9": 1.0006808675154177,
+        "ema21": 1.0007185606448186,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 1.68,
-        "score": 70
+        "emaBull": false,
+        "volumeRatio": 2.09,
+        "score": 16
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -43,
-      "combinedScore": 56,
-      "signal": "WAIT",
-      "reason": "Technical 70/100; News +0; Market sentiment -43."
+      "marketSentiment": -42,
+      "combinedScore": 29,
+      "signal": "SELL",
+      "reason": "Technical 16/100; News +0; Market sentiment -42."
     }
   ],
   "news": [
@@ -706,11 +706,11 @@
       },
       {
         "symbol": "TAOUSDT",
-        "side": "BUY",
-        "entry": 186.8,
-        "stopLoss": 183.998,
-        "takeProfit": 192.404,
-        "entryTime": "2026-12-26T20:27:01.998552+00:00",
+        "side": "SELL",
+        "entry": 182.1,
+        "stopLoss": 184.8315,
+        "takeProfit": 176.637,
+        "entryTime": "2026-12-27T02:55:20.884963+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -6175,6 +6175,19 @@
         "exitPrice": 60.37,
         "exitTime": "2026-12-26T03:52:51.429203+00:00",
         "pnlPercent": -1.597
+      },
+      {
+        "symbol": "TAOUSDT",
+        "side": "BUY",
+        "entry": 186.8,
+        "stopLoss": 183.998,
+        "takeProfit": 192.404,
+        "entryTime": "2026-12-26T20:27:01.998552+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 182.1,
+        "exitTime": "2026-12-27T02:55:20.884963+00:00",
+        "pnlPercent": -2.516
       }
     ]
   },
