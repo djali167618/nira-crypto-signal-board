@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28 00:47:16 UTC",
+  "generatedAt": "2026-12-28 07:29:21 UTC",
   "interval": "15m candles",
   "marketSentiment": -46,
   "overallNewsScore": 7,
@@ -12,21 +12,42 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 49100.83,
-      "change24h": -0.573,
-      "volume24h": 778516308.4666411,
+      "price": 47900.99,
+      "change24h": -3.285,
+      "volume24h": 956748223.0535264,
       "technical": {
-        "rsi": 35.9,
-        "ema9": 49260.867140083035,
-        "ema21": 49499.859050855135,
-        "macdBull": false,
+        "rsi": 26.1,
+        "ema9": 48311.1192590525,
+        "ema21": 48499.6628110914,
+        "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.58,
-        "score": 11
+        "volumeRatio": 3.8,
+        "score": 47
       },
-      "newsScore": 23,
+      "newsScore": 10,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 28 Dec 2026 06:00:00 +0000",
+          "source": "Cointelegraph",
+          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
+          "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+          "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 28 Dec 2026 03:28:24 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin slips to $48.5K as Christmas rally loses steam again Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years."
+        },
+        {
+          "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+          "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 28 Dec 2026 01:41:23 +0000",
+          "source": "Cointelegraph",
+          "text": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats."
+        },
         {
           "title": "The West is building walls. Build your plan B first",
           "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -40,52 +61,38 @@
           "published": "Sun, 27 Dec 2026 12:00:00 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin’s government adoption came with a hefty price tag in 2026 Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage."
-        },
-        {
-          "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-          "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 25 Dec 2026 18:00:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin went mainstream, but can it stay revolutionary? As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization."
-        },
-        {
-          "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-          "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 25 Dec 2026 16:04:58 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off."
-        },
-        {
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Fri, 25 Dec 2026 13:33:38 +0000",
-          "source": "Cointelegraph",
-          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
         }
       ],
       "marketSentiment": -46,
-      "combinedScore": 29,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +23; Market sentiment -46."
+      "combinedScore": 45,
+      "signal": "WAIT",
+      "reason": "Technical 47/100; News +10; Market sentiment -46."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1573.79,
-      "change24h": -0.486,
-      "volume24h": 315376480.107109,
+      "price": 1531.85,
+      "change24h": -3.423,
+      "volume24h": 400023763.942594,
       "technical": {
-        "rsi": 37.3,
-        "ema9": 1578.1801218829337,
-        "ema21": 1584.8826782315618,
+        "rsi": 22.1,
+        "ema9": 1550.8696431662613,
+        "ema21": 1557.6824198032127,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.58,
-        "score": 11
+        "volumeRatio": 3.72,
+        "score": 23
       },
-      "newsScore": 7,
-      "newsCount": 5,
+      "newsScore": -42,
+      "newsCount": 4,
       "news": [
+        {
+          "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+          "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 28 Dec 2026 01:41:23 +0000",
+          "source": "Cointelegraph",
+          "text": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats."
+        },
         {
           "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
           "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -101,119 +108,119 @@
           "text": "Russia’s largest bank Sberbank rolls out crypto trading Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
         },
         {
-          "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-          "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 23 Dec 2026 12:30:44 +0000",
-          "source": "Cointelegraph",
-          "text": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards."
-        },
-        {
           "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
           "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
           "published": "Fri, 25 Dec 2026 12:30:00 +0000",
           "source": "CoinDesk",
           "text": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027."
-        },
-        {
-          "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-          "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
-          "published": "Thu, 24 Dec 2026 13:17:43 +0000",
-          "source": "CoinDesk",
-          "text": "Live updates: Bitcoin fails to reach $50,000 after earlier push Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet."
         }
       ],
       "marketSentiment": -46,
-      "combinedScore": 27,
+      "combinedScore": 26,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +7; Market sentiment -46."
+      "reason": "Technical 23/100; News -42; Market sentiment -46."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 59.65,
-      "change24h": -0.5,
-      "volume24h": 96663530.62466,
+      "price": 58.26,
+      "change24h": -3.207,
+      "volume24h": 115026694.75675,
       "technical": {
-        "rsi": 36.3,
-        "ema9": 59.78104437662062,
-        "ema21": 60.09761721916372,
+        "rsi": 25.8,
+        "ema9": 58.97239282287898,
+        "ema21": 59.19239325298467,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.65,
-        "score": 11
+        "volumeRatio": 5.23,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -46,
-      "combinedScore": 26,
+      "combinedScore": 32,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -46."
+      "reason": "Technical 23/100; News +0; Market sentiment -46."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 788.5,
-      "change24h": -2.22,
-      "volume24h": 80400426.4416,
+      "price": 769.9,
+      "change24h": -4.939,
+      "volume24h": 97169193.1962,
       "technical": {
-        "rsi": 32.3,
-        "ema9": 795.012939148119,
-        "ema21": 801.8756619894111,
+        "rsi": 26.1,
+        "ema9": 781.2486898377957,
+        "ema21": 786.2671496552247,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.37,
-        "score": 11
+        "volumeRatio": 2.52,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -46,
-      "combinedScore": 26,
+      "combinedScore": 32,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -46."
+      "reason": "Technical 23/100; News +0; Market sentiment -46."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 0.99951,
-      "change24h": -0.027,
-      "volume24h": 46890355.80245,
+      "price": 0.99976,
+      "change24h": -0.003,
+      "volume24h": 68300428.02793,
       "technical": {
-        "rsi": 39.1,
-        "ema9": 0.9996102216658859,
-        "ema21": 0.999637814559721,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.3,
-        "score": 11
+        "rsi": 66.0,
+        "ema9": 0.9996277283710309,
+        "ema21": 0.9996008980720966,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.59,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -46,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -46."
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -46."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7878,
-      "change24h": -1.942,
-      "volume24h": 42380444.08409,
+      "price": 0.7669,
+      "change24h": -4.78,
+      "volume24h": 52712812.8905,
       "technical": {
-        "rsi": 31.7,
-        "ema9": 0.790346683016351,
-        "ema21": 0.7949800915159817,
+        "rsi": 23.9,
+        "ema9": 0.7774126847752663,
+        "ema21": 0.7805676576291063,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.51,
-        "score": 11
+        "volumeRatio": 6.87,
+        "score": 23
       },
-      "newsScore": 100,
-      "newsCount": 1,
+      "newsScore": 33,
+      "newsCount": 3,
       "news": [
+        {
+          "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+          "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+          "published": "Mon, 28 Dec 2026 05:31:28 +0000",
+          "source": "CoinDesk",
+          "text": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem Years of big XRP rallies have all run into the same old wall on the annual price chart."
+        },
+        {
+          "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+          "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+          "published": "Mon, 28 Dec 2026 04:04:25 +0000",
+          "source": "CoinDesk",
+          "text": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest of the major tokens, down nearly 3%."
+        },
         {
           "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
           "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
@@ -223,70 +230,24 @@
         }
       ],
       "marketSentiment": -46,
-      "combinedScore": 41,
+      "combinedScore": 37,
       "signal": "WAIT",
-      "reason": "Technical 11/100; News +100; Market sentiment -46."
-    },
-    {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 464.1,
-      "change24h": -0.77,
-      "volume24h": 27208391.1653,
-      "technical": {
-        "rsi": 36.9,
-        "ema9": 464.746663347664,
-        "ema21": 466.4165166888929,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.43,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -46."
-    },
-    {
-      "symbol": "STRKUSDT",
-      "coin": "STRK",
-      "price": 0.05736,
-      "change24h": -5.998,
-      "volume24h": 21873427.2813578,
-      "technical": {
-        "rsi": 24.3,
-        "ema9": 0.05849480374012781,
-        "ema21": 0.05944177263650436,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.73,
-        "score": 28
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 34,
-      "signal": "SELL",
-      "reason": "Technical 28/100; News +0; Market sentiment -46."
+      "reason": "Technical 23/100; News +33; Market sentiment -46."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.19,
-      "change24h": -2.363,
-      "volume24h": 21710192.4352,
+      "price": 2.095,
+      "change24h": -6.264,
+      "volume24h": 33991298.2756,
       "technical": {
-        "rsi": 42.4,
-        "ema9": 2.1942414788279905,
-        "ema21": 2.2030083897446846,
+        "rsi": 27.4,
+        "ema9": 2.1299116481322327,
+        "ema21": 2.152931521019898,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 1.04,
-        "score": 11
+        "volumeRatio": 2.21,
+        "score": 23
       },
       "newsScore": -50,
       "newsCount": 2,
@@ -307,35 +268,109 @@
         }
       ],
       "marketSentiment": -46,
-      "combinedScore": 18,
+      "combinedScore": 24,
       "signal": "SELL",
-      "reason": "Technical 11/100; News -50; Market sentiment -46."
+      "reason": "Technical 23/100; News -50; Market sentiment -46."
     },
     {
-      "symbol": "ENAUSDT",
-      "coin": "ENA",
-      "price": 0.1251,
-      "change24h": -3.023,
-      "volume24h": 18076745.614084,
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 453.3,
+      "change24h": -3.594,
+      "volume24h": 32483808.0534,
       "technical": {
-        "rsi": 31.3,
-        "ema9": 0.12603047386307514,
-        "ema21": 0.12742294883285452,
+        "rsi": 23.6,
+        "ema9": 457.9517244577455,
+        "ema21": 459.62144641930934,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.49,
-        "score": 11
+        "volumeRatio": 5.18,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -46,
-      "combinedScore": 26,
+      "combinedScore": 32,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -46."
+      "reason": "Technical 23/100; News +0; Market sentiment -46."
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "coin": "SOXLB",
+      "price": 35.21,
+      "change24h": -7.731,
+      "volume24h": 23829213.78145,
+      "technical": {
+        "rsi": 30.9,
+        "ema9": 36.331455789488295,
+        "ema21": 36.67085083751696,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 3.66,
+        "score": 6
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -46,
+      "combinedScore": 23,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News +0; Market sentiment -46."
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "coin": "PUMP",
+      "price": 0.003034,
+      "change24h": -3.129,
+      "volume24h": 21837086.223085,
+      "technical": {
+        "rsi": 14.7,
+        "ema9": 0.0031281249253961494,
+        "ema21": 0.003188810134976606,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.92,
+        "score": 23
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -46,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 23/100; News +0; Market sentiment -46."
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 06:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 04:50:19 +0000",
+      "source": "Cointelegraph",
+      "text": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services."
+    },
+    {
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 03:28:24 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin slips to $48.5K as Christmas rally loses steam again Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years."
+    },
+    {
+      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 01:41:23 +0000",
+      "source": "Cointelegraph",
+      "text": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats."
+    },
     {
       "title": "The $10B question: Where is crypto safe after 2026?",
       "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -393,13 +428,6 @@
       "text": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off."
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 25 Dec 2026 13:33:38 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
       "title": "Coinbase confirms exploit on Christmas, says user funds safe",
       "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Fri, 25 Dec 2026 13:31:41 +0000",
@@ -454,27 +482,6 @@
       "published": "Thu, 24 Dec 2026 12:24:16 +0000",
       "source": "Cointelegraph",
       "text": "Russia’s largest bank Sberbank rolls out crypto trading Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
-    },
-    {
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 10:56:22 +0000",
-      "source": "Cointelegraph",
-      "text": "US Treasury finalizes rules for state oversight of stablecoins Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks."
-    },
-    {
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 09:08:08 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes."
-    },
-    {
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 04:27:05 +0000",
-      "source": "Cointelegraph",
-      "text": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges."
     }
   ],
   "paper": {
@@ -650,46 +657,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "BNBUSDT",
-        "side": "BUY",
-        "entry": 468.2,
-        "stopLoss": 461.177,
-        "takeProfit": 482.246,
-        "entryTime": "2026-12-25T07:03:41.159535+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "BTCUSDT",
-        "side": "SELL",
-        "entry": 49514.94,
-        "stopLoss": 50257.6641,
-        "takeProfit": 48029.4918,
-        "entryTime": "2026-12-25T14:40:14.012603+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "SOLUSDT",
-        "side": "SELL",
-        "entry": 60.09,
-        "stopLoss": 60.99135,
-        "takeProfit": 58.2873,
-        "entryTime": "2026-12-26T16:39:20.217017+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "NEARUSDT",
-        "side": "SELL",
-        "entry": 2.223,
-        "stopLoss": 2.256345,
-        "takeProfit": 2.15631,
-        "entryTime": "2026-12-26T16:39:20.217017+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "ZECUSDT",
         "side": "SELL",
         "entry": 788.5,
@@ -716,6 +683,56 @@
         "stopLoss": 0.1269765,
         "takeProfit": 0.121347,
         "entryTime": "2026-12-28T00:47:16.175465+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "SELL",
+        "entry": 58.26,
+        "stopLoss": 59.1339,
+        "takeProfit": 56.5122,
+        "entryTime": "2026-12-28T07:29:21.726295+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "SELL",
+        "entry": 2.095,
+        "stopLoss": 2.126425,
+        "takeProfit": 2.03215,
+        "entryTime": "2026-12-28T07:29:21.726295+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "SELL",
+        "entry": 453.3,
+        "stopLoss": 460.0995,
+        "takeProfit": 439.701,
+        "entryTime": "2026-12-28T07:29:21.726295+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "SOXLBUSDT",
+        "side": "SELL",
+        "entry": 35.21,
+        "stopLoss": 35.73815,
+        "takeProfit": 34.1537,
+        "entryTime": "2026-12-28T07:29:21.726295+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "PUMPUSDT",
+        "side": "SELL",
+        "entry": 0.003034,
+        "stopLoss": 0.00307951,
+        "takeProfit": 0.00294298,
+        "entryTime": "2026-12-28T07:29:21.726295+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -6258,6 +6275,58 @@
         "exitPrice": 0.05736,
         "exitTime": "2026-12-28T00:47:16.175465+00:00",
         "pnlPercent": 5.502
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "BUY",
+        "entry": 468.2,
+        "stopLoss": 461.177,
+        "takeProfit": 482.246,
+        "entryTime": "2026-12-25T07:03:41.159535+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 453.3,
+        "exitTime": "2026-12-28T07:29:21.726295+00:00",
+        "pnlPercent": -3.182
+      },
+      {
+        "symbol": "BTCUSDT",
+        "side": "SELL",
+        "entry": 49514.94,
+        "stopLoss": 50257.6641,
+        "takeProfit": 48029.4918,
+        "entryTime": "2026-12-25T14:40:14.012603+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 47900.99,
+        "exitTime": "2026-12-28T07:29:21.726295+00:00",
+        "pnlPercent": 3.26
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "SELL",
+        "entry": 60.09,
+        "stopLoss": 60.99135,
+        "takeProfit": 58.2873,
+        "entryTime": "2026-12-26T16:39:20.217017+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 58.26,
+        "exitTime": "2026-12-28T07:29:21.726295+00:00",
+        "pnlPercent": 3.045
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "SELL",
+        "entry": 2.223,
+        "stopLoss": 2.256345,
+        "takeProfit": 2.15631,
+        "entryTime": "2026-12-26T16:39:20.217017+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 2.095,
+        "exitTime": "2026-12-28T07:29:21.726295+00:00",
+        "pnlPercent": 5.758
       }
     ]
   },
