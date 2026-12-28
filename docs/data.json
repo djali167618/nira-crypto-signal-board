@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28 07:29:21 UTC",
+  "generatedAt": "2026-12-28 18:04:01 UTC",
   "interval": "15m candles",
-  "marketSentiment": -46,
-  "overallNewsScore": 7,
+  "marketSentiment": -48,
+  "overallNewsScore": 0,
   "fearGreed": {
     "value": 13,
     "label": "Extreme Fear",
@@ -12,27 +12,48 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 47900.99,
-      "change24h": -3.285,
-      "volume24h": 956748223.0535264,
+      "price": 48592.84,
+      "change24h": -3.182,
+      "volume24h": 972247630.0060358,
       "technical": {
-        "rsi": 26.1,
-        "ema9": 48311.1192590525,
-        "ema21": 48499.6628110914,
+        "rsi": 54.0,
+        "ema9": 48577.83588491594,
+        "ema21": 48528.36263007989,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 3.8,
-        "score": 47
+        "emaBull": true,
+        "volumeRatio": 0.62,
+        "score": 77
       },
-      "newsScore": 10,
+      "newsScore": 0,
       "newsCount": 5,
       "news": [
         {
+          "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+          "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 28 Dec 2026 16:43:29 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets."
+        },
+        {
+          "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+          "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 28 Dec 2026 14:17:03 +0000",
+          "source": "Cointelegraph",
+          "text": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance."
+        },
+        {
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 28 Dec 2026 06:00:00 +0000",
+          "published": "Mon, 28 Dec 2026 13:30:05 +0000",
           "source": "Cointelegraph",
           "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
+          "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+          "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 28 Dec 2026 10:36:35 +0000",
+          "source": "Cointelegraph",
+          "text": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets."
         },
         {
           "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
@@ -40,51 +61,30 @@
           "published": "Mon, 28 Dec 2026 03:28:24 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin slips to $48.5K as Christmas rally loses steam again Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years."
-        },
-        {
-          "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-          "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 28 Dec 2026 01:41:23 +0000",
-          "source": "Cointelegraph",
-          "text": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats."
-        },
-        {
-          "title": "The West is building walls. Build your plan B first",
-          "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Sun, 27 Dec 2026 14:00:00 +0000",
-          "source": "Cointelegraph",
-          "text": "The West is building walls. Build your plan B first I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home."
-        },
-        {
-          "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-          "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Sun, 27 Dec 2026 12:00:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin’s government adoption came with a hefty price tag in 2026 Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage."
         }
       ],
-      "marketSentiment": -46,
-      "combinedScore": 45,
+      "marketSentiment": -48,
+      "combinedScore": 59,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +10; Market sentiment -46."
+      "reason": "Technical 77/100; News +0; Market sentiment -48."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1531.85,
-      "change24h": -3.423,
-      "volume24h": 400023763.942594,
+      "price": 1544.39,
+      "change24h": -4.017,
+      "volume24h": 405164024.065916,
       "technical": {
-        "rsi": 22.1,
-        "ema9": 1550.8696431662613,
-        "ema21": 1557.6824198032127,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 3.72,
-        "score": 23
+        "rsi": 52.9,
+        "ema9": 1543.539526478708,
+        "ema21": 1541.9492374181177,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.68,
+        "score": 77
       },
-      "newsScore": -42,
-      "newsCount": 4,
+      "newsScore": -33,
+      "newsCount": 3,
       "news": [
         {
           "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
@@ -101,111 +101,104 @@
           "text": "Lido operator Launchnodes to exit Ethereum validators following security breach An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
         },
         {
-          "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-          "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 24 Dec 2026 12:24:16 +0000",
-          "source": "Cointelegraph",
-          "text": "Russia’s largest bank Sberbank rolls out crypto trading Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
-        },
-        {
-          "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-          "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
-          "published": "Fri, 25 Dec 2026 12:30:00 +0000",
+          "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+          "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+          "published": "Mon, 28 Dec 2026 10:20:49 +0000",
           "source": "CoinDesk",
-          "text": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027."
+          "text": "Lido moves $400 million in ether after contractor breach cuts staking returns Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards."
         }
       ],
-      "marketSentiment": -46,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News -42; Market sentiment -46."
+      "marketSentiment": -48,
+      "combinedScore": 54,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News -33; Market sentiment -48."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 58.26,
-      "change24h": -3.207,
-      "volume24h": 115026694.75675,
+      "price": 59.19,
+      "change24h": -2.983,
+      "volume24h": 117381106.55272,
       "technical": {
-        "rsi": 25.8,
-        "ema9": 58.97239282287898,
-        "ema21": 59.19239325298467,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 5.23,
-        "score": 23
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -46."
-    },
-    {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 769.9,
-      "change24h": -4.939,
-      "volume24h": 97169193.1962,
-      "technical": {
-        "rsi": 26.1,
-        "ema9": 781.2486898377957,
-        "ema21": 786.2671496552247,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 2.52,
-        "score": 23
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -46."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 0.99976,
-      "change24h": -0.003,
-      "volume24h": 68300428.02793,
-      "technical": {
-        "rsi": 66.0,
-        "ema9": 0.9996277283710309,
-        "ema21": 0.9996008980720966,
+        "rsi": 55.8,
+        "ema9": 59.04574530701556,
+        "ema21": 58.98319245671482,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.59,
+        "volumeRatio": 0.57,
         "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
+      "marketSentiment": -48,
       "combinedScore": 65,
       "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -46."
+      "reason": "Technical 89/100; News +0; Market sentiment -48."
+    },
+    {
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 790.6,
+      "change24h": -4.228,
+      "volume24h": 98580695.4663,
+      "technical": {
+        "rsi": 54.7,
+        "ema9": 791.6556782623682,
+        "ema21": 788.9573014031986,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.53,
+        "score": 77
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -48,
+      "combinedScore": 59,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -48."
+    },
+    {
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 1.00022,
+      "change24h": 0.056,
+      "volume24h": 94888260.40538,
+      "technical": {
+        "rsi": 53.1,
+        "ema9": 1.0002425093679999,
+        "ema21": 1.000203937464557,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 0.75,
+        "score": 53
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -48,
+      "combinedScore": 47,
+      "signal": "WAIT",
+      "reason": "Technical 53/100; News +0; Market sentiment -48."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7669,
-      "change24h": -4.78,
-      "volume24h": 52712812.8905,
+      "price": 0.762,
+      "change24h": -5.576,
+      "volume24h": 75168150.73377,
       "technical": {
-        "rsi": 23.9,
-        "ema9": 0.7774126847752663,
-        "ema21": 0.7805676576291063,
-        "macdBull": false,
+        "rsi": 44.0,
+        "ema9": 0.7608984281462825,
+        "ema21": 0.7626941740008969,
+        "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 6.87,
-        "score": 23
+        "volumeRatio": 0.39,
+        "score": 35
       },
-      "newsScore": 33,
-      "newsCount": 3,
+      "newsScore": 0,
+      "newsCount": 2,
       "news": [
         {
           "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
@@ -220,135 +213,198 @@
           "published": "Mon, 28 Dec 2026 04:04:25 +0000",
           "source": "CoinDesk",
           "text": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest of the major tokens, down nearly 3%."
-        },
-        {
-          "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-          "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-          "published": "Fri, 25 Dec 2026 11:30:00 +0000",
-          "source": "CoinDesk",
-          "text": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year."
         }
       ],
-      "marketSentiment": -46,
-      "combinedScore": 37,
+      "marketSentiment": -48,
+      "combinedScore": 38,
       "signal": "WAIT",
-      "reason": "Technical 23/100; News +33; Market sentiment -46."
+      "reason": "Technical 35/100; News +0; Market sentiment -48."
     },
     {
-      "symbol": "NEARUSDT",
-      "coin": "NEAR",
-      "price": 2.095,
-      "change24h": -6.264,
-      "volume24h": 33991298.2756,
+      "symbol": "RLUSDUSDT",
+      "coin": "RLUSD",
+      "price": 1.0008,
+      "change24h": 0.02,
+      "volume24h": 64415401.603,
       "technical": {
-        "rsi": 27.4,
-        "ema9": 2.1299116481322327,
-        "ema21": 2.152931521019898,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 2.21,
-        "score": 23
-      },
-      "newsScore": -50,
-      "newsCount": 2,
-      "news": [
-        {
-          "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-          "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 23 Dec 2026 17:40:18 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin trades near $47K as US inflation fuels rate hike expectations Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
-        },
-        {
-          "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-          "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-          "published": "Sat, 26 Dec 2026 17:30:00 +0000",
-          "source": "CoinDesk",
-          "text": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price."
-        }
-      ],
-      "marketSentiment": -46,
-      "combinedScore": 24,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News -50; Market sentiment -46."
-    },
-    {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 453.3,
-      "change24h": -3.594,
-      "volume24h": 32483808.0534,
-      "technical": {
-        "rsi": 23.6,
-        "ema9": 457.9517244577455,
-        "ema21": 459.62144641930934,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 5.18,
-        "score": 23
+        "rsi": 57.1,
+        "ema9": 1.0008187616158728,
+        "ema21": 1.0008060920867237,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.02,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -46."
+      "marketSentiment": -48,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -48."
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "coin": "HOME",
+      "price": 0.01501,
+      "change24h": 77.005,
+      "volume24h": 49853268.94258,
+      "technical": {
+        "rsi": 87.2,
+        "ema9": 0.013563276478362144,
+        "ema21": 0.012703390136637868,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 5.94,
+        "score": 67
+      },
+      "newsScore": 0,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "The West is building walls. Build your plan B first",
+          "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Sun, 27 Dec 2026 14:00:00 +0000",
+          "source": "Cointelegraph",
+          "text": "The West is building walls. Build your plan B first I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home."
+        }
+      ],
+      "marketSentiment": -48,
+      "combinedScore": 54,
+      "signal": "WAIT",
+      "reason": "Technical 67/100; News +0; Market sentiment -48."
     },
     {
       "symbol": "SOXLBUSDT",
       "coin": "SOXLB",
-      "price": 35.21,
-      "change24h": -7.731,
-      "volume24h": 23829213.78145,
+      "price": 37.51,
+      "change24h": -2.267,
+      "volume24h": 42821647.03799,
       "technical": {
-        "rsi": 30.9,
-        "ema9": 36.331455789488295,
-        "ema21": 36.67085083751696,
+        "rsi": 54.2,
+        "ema9": 37.52867299403841,
+        "ema21": 37.25059980503094,
         "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 3.66,
-        "score": 6
+        "emaBull": true,
+        "volumeRatio": 0.11,
+        "score": 53
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 23,
-      "signal": "SELL",
-      "reason": "Technical 6/100; News +0; Market sentiment -46."
+      "marketSentiment": -48,
+      "combinedScore": 47,
+      "signal": "WAIT",
+      "reason": "Technical 53/100; News +0; Market sentiment -48."
     },
     {
-      "symbol": "PUMPUSDT",
-      "coin": "PUMP",
-      "price": 0.003034,
-      "change24h": -3.129,
-      "volume24h": 21837086.223085,
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 459.4,
+      "change24h": -2.566,
+      "volume24h": 32350658.8893,
       "technical": {
-        "rsi": 14.7,
-        "ema9": 0.0031281249253961494,
-        "ema21": 0.003188810134976606,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.92,
-        "score": 23
+        "rsi": 55.7,
+        "ema9": 458.87270737184974,
+        "ema21": 458.2826708138205,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.6,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -46,
-      "combinedScore": 32,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -46."
+      "marketSentiment": -48,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -48."
     }
   ],
   "news": [
     {
+      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 16:43:29 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets."
+    },
+    {
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 14:17:03 +0000",
+      "source": "Cointelegraph",
+      "text": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance."
+    },
+    {
+      "title": "Vietnam grants first crypto exchange license to SCEX",
+      "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 13:48:41 +0000",
+      "source": "Cointelegraph",
+      "text": "Vietnam grants first crypto exchange license to SCEX Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license."
+    },
+    {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 28 Dec 2026 06:00:00 +0000",
+      "published": "Mon, 28 Dec 2026 13:30:05 +0000",
       "source": "Cointelegraph",
       "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+      "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 13:02:24 +0000",
+      "source": "Cointelegraph",
+      "text": "South Korea plans quantum-risk checks for crypto listings in H2 2027 Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography."
+    },
+    {
+      "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
+      "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 12:16:09 +0000",
+      "source": "Cointelegraph",
+      "text": "eCash warns Cashtab breach may have exposed users’ seed phrases eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets."
+    },
+    {
+      "title": "Can crypto self-custody survive the next decade?",
+      "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 12:00:00 +0000",
+      "source": "Cointelegraph",
+      "text": "Can crypto self-custody survive the next decade? After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases."
+    },
+    {
+      "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+      "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 11:56:31 +0000",
+      "source": "Cointelegraph",
+      "text": "UK clarifies when 0.5% transfer tax applies to tokenized funds HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers."
+    },
+    {
+      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+      "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 11:39:47 +0000",
+      "source": "Cointelegraph",
+      "text": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025."
+    },
+    {
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 10:36:35 +0000",
+      "source": "Cointelegraph",
+      "text": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets."
+    },
+    {
+      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 10:02:14 +0000",
+      "source": "Cointelegraph",
+      "text": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat."
+    },
+    {
+      "title": "China warns of crypto mining malware targeting AI developers",
+      "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 08:33:45 +0000",
+      "source": "Cointelegraph",
+      "text": "China warns of crypto mining malware targeting AI developers The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor."
     },
     {
       "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
@@ -405,83 +461,6 @@
       "published": "Sat, 26 Dec 2026 12:00:00 +0000",
       "source": "Cointelegraph",
       "text": "EU’s MiCA crypto register shows cracks 2 years after rollout ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
-    },
-    {
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 25 Dec 2026 21:50:46 +0000",
-      "source": "Cointelegraph",
-      "text": "Lido operator Launchnodes to exit Ethereum validators following security breach An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
-    },
-    {
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 25 Dec 2026 18:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin went mainstream, but can it stay revolutionary? As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization."
-    },
-    {
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 25 Dec 2026 16:04:58 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off."
-    },
-    {
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 25 Dec 2026 13:31:41 +0000",
-      "source": "Cointelegraph",
-      "text": "Coinbase confirms exploit on Christmas, says user funds safe Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts."
-    },
-    {
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 25 Dec 2026 09:42:25 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness."
-    },
-    {
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 25 Dec 2026 08:44:07 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday."
-    },
-    {
-      "title": "6 of the biggest crypto security questions this year",
-      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 25 Dec 2026 01:49:00 +0000",
-      "source": "Cointelegraph",
-      "text": "6 of the biggest crypto security questions this year With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027."
-    },
-    {
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 18:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan."
-    },
-    {
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 17:31:54 +0000",
-      "source": "Cointelegraph",
-      "text": "Butter Network urges users to revoke token approvals as exploit losses top $3 million A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets."
-    },
-    {
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 16:26:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk."
-    },
-    {
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 12:24:16 +0000",
-      "source": "Cointelegraph",
-      "text": "Russia’s largest bank Sberbank rolls out crypto trading Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
     }
   ],
   "paper": {
@@ -687,16 +666,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "SOLUSDT",
-        "side": "SELL",
-        "entry": 58.26,
-        "stopLoss": 59.1339,
-        "takeProfit": 56.5122,
-        "entryTime": "2026-12-28T07:29:21.726295+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "NEARUSDT",
         "side": "SELL",
         "entry": 2.095,
@@ -717,22 +686,22 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "SOXLBUSDT",
-        "side": "SELL",
-        "entry": 35.21,
-        "stopLoss": 35.73815,
-        "takeProfit": 34.1537,
-        "entryTime": "2026-12-28T07:29:21.726295+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "PUMPUSDT",
         "side": "SELL",
         "entry": 0.003034,
         "stopLoss": 0.00307951,
         "takeProfit": 0.00294298,
         "entryTime": "2026-12-28T07:29:21.726295+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "BUY",
+        "entry": 59.19,
+        "stopLoss": 58.30215,
+        "takeProfit": 60.9657,
+        "entryTime": "2026-12-28T18:04:01.576853+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -6327,6 +6296,32 @@
         "exitPrice": 2.095,
         "exitTime": "2026-12-28T07:29:21.726295+00:00",
         "pnlPercent": 5.758
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "SELL",
+        "entry": 58.26,
+        "stopLoss": 59.1339,
+        "takeProfit": 56.5122,
+        "entryTime": "2026-12-28T07:29:21.726295+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 59.19,
+        "exitTime": "2026-12-28T18:04:01.576853+00:00",
+        "pnlPercent": -1.596
+      },
+      {
+        "symbol": "SOXLBUSDT",
+        "side": "SELL",
+        "entry": 35.21,
+        "stopLoss": 35.73815,
+        "takeProfit": 34.1537,
+        "entryTime": "2026-12-28T07:29:21.726295+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 37.51,
+        "exitTime": "2026-12-28T18:04:01.576853+00:00",
+        "pnlPercent": -6.532
       }
     ]
   },

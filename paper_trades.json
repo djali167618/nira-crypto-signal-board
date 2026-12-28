@@ -201,16 +201,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "SOLUSDT",
-      "side": "SELL",
-      "entry": 58.26,
-      "stopLoss": 59.1339,
-      "takeProfit": 56.5122,
-      "entryTime": "2026-12-28T07:29:21.726295+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "NEARUSDT",
       "side": "SELL",
       "entry": 2.095,
@@ -231,22 +221,22 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "SOXLBUSDT",
-      "side": "SELL",
-      "entry": 35.21,
-      "stopLoss": 35.73815,
-      "takeProfit": 34.1537,
-      "entryTime": "2026-12-28T07:29:21.726295+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "PUMPUSDT",
       "side": "SELL",
       "entry": 0.003034,
       "stopLoss": 0.00307951,
       "takeProfit": 0.00294298,
       "entryTime": "2026-12-28T07:29:21.726295+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "BUY",
+      "entry": 59.19,
+      "stopLoss": 58.30215,
+      "takeProfit": 60.9657,
+      "entryTime": "2026-12-28T18:04:01.576853+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -5841,6 +5831,32 @@
       "exitPrice": 2.095,
       "exitTime": "2026-12-28T07:29:21.726295+00:00",
       "pnlPercent": 5.758
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry": 58.26,
+      "stopLoss": 59.1339,
+      "takeProfit": 56.5122,
+      "entryTime": "2026-12-28T07:29:21.726295+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 59.19,
+      "exitTime": "2026-12-28T18:04:01.576853+00:00",
+      "pnlPercent": -1.596
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "side": "SELL",
+      "entry": 35.21,
+      "stopLoss": 35.73815,
+      "takeProfit": 34.1537,
+      "entryTime": "2026-12-28T07:29:21.726295+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 37.51,
+      "exitTime": "2026-12-28T18:04:01.576853+00:00",
+      "pnlPercent": -6.532
     }
   ]
 }
