@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28 18:04:01 UTC",
+  "generatedAt": "2026-12-29 01:45:51 UTC",
   "interval": "15m candles",
-  "marketSentiment": -48,
-  "overallNewsScore": 0,
+  "marketSentiment": -43,
+  "overallNewsScore": 18,
   "fearGreed": {
-    "value": 13,
+    "value": 12,
     "label": "Extreme Fear",
     "source": "Alternative.me"
   },
@@ -12,21 +12,35 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 48592.84,
-      "change24h": -3.182,
-      "volume24h": 972247630.0060358,
+      "price": 49077.2,
+      "change24h": 0.321,
+      "volume24h": 1017543789.131496,
       "technical": {
-        "rsi": 54.0,
-        "ema9": 48577.83588491594,
-        "ema21": 48528.36263007989,
+        "rsi": 60.8,
+        "ema9": 48991.38685177254,
+        "ema21": 48875.419804188845,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.62,
-        "score": 77
+        "volumeRatio": 0.46,
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 28 Dec 2026 21:59:07 +0000",
+          "source": "Cointelegraph",
+          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
+          "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+          "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 28 Dec 2026 19:17:10 +0000",
+          "source": "Cointelegraph",
+          "text": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows."
+        },
         {
           "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
           "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -42,50 +56,57 @@
           "text": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance."
         },
         {
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 28 Dec 2026 13:30:05 +0000",
-          "source": "Cointelegraph",
-          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-        },
-        {
           "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
           "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "published": "Mon, 28 Dec 2026 10:36:35 +0000",
           "source": "Cointelegraph",
           "text": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets."
-        },
-        {
-          "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-          "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Mon, 28 Dec 2026 03:28:24 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin slips to $48.5K as Christmas rally loses steam again Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years."
         }
       ],
-      "marketSentiment": -48,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -48."
+      "marketSentiment": -43,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1544.39,
-      "change24h": -4.017,
-      "volume24h": 405164024.065916,
+      "price": 1576.27,
+      "change24h": 0.622,
+      "volume24h": 407089264.375678,
       "technical": {
-        "rsi": 52.9,
-        "ema9": 1543.539526478708,
-        "ema21": 1541.9492374181177,
+        "rsi": 64.3,
+        "ema9": 1572.5553655682418,
+        "ema21": 1566.1737586562042,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.68,
-        "score": 77
+        "volumeRatio": 0.57,
+        "score": 89
       },
-      "newsScore": -33,
-      "newsCount": 3,
+      "newsScore": -8,
+      "newsCount": 5,
       "news": [
+        {
+          "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+          "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 29 Dec 2026 00:20:45 +0000",
+          "source": "Cointelegraph",
+          "text": "Aave proposal seeks to accelerate $477M leveraged ETH unwind Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit."
+        },
+        {
+          "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+          "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 28 Dec 2026 20:56:12 +0000",
+          "source": "Cointelegraph",
+          "text": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks."
+        },
+        {
+          "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+          "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Mon, 28 Dec 2026 19:40:06 +0000",
+          "source": "Cointelegraph",
+          "text": "Ethereum L2 HPP to shut down mainnet, migrate to Base The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development."
+        },
         {
           "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
           "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -99,103 +120,96 @@
           "published": "Fri, 25 Dec 2026 21:50:46 +0000",
           "source": "Cointelegraph",
           "text": "Lido operator Launchnodes to exit Ethereum validators following security breach An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
-        },
-        {
-          "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-          "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
-          "published": "Mon, 28 Dec 2026 10:20:49 +0000",
-          "source": "CoinDesk",
-          "text": "Lido moves $400 million in ether after contractor breach cuts staking returns Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards."
         }
       ],
-      "marketSentiment": -48,
-      "combinedScore": 54,
+      "marketSentiment": -43,
+      "combinedScore": 64,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News -33; Market sentiment -48."
+      "reason": "Technical 89/100; News -8; Market sentiment -43."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 59.19,
-      "change24h": -2.983,
-      "volume24h": 117381106.55272,
+      "price": 60.03,
+      "change24h": 0.874,
+      "volume24h": 110177787.41463,
       "technical": {
-        "rsi": 55.8,
-        "ema9": 59.04574530701556,
-        "ema21": 58.98319245671482,
+        "rsi": 61.5,
+        "ema9": 59.895640746587915,
+        "ema21": 59.705203531491165,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.57,
+        "volumeRatio": 0.68,
         "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -48,
+      "marketSentiment": -43,
       "combinedScore": 65,
       "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -48."
-    },
-    {
-      "symbol": "ZECUSDT",
-      "coin": "ZEC",
-      "price": 790.6,
-      "change24h": -4.228,
-      "volume24h": 98580695.4663,
-      "technical": {
-        "rsi": 54.7,
-        "ema9": 791.6556782623682,
-        "ema21": 788.9573014031986,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.53,
-        "score": 77
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -48,
-      "combinedScore": 59,
-      "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -48."
+      "reason": "Technical 89/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 1.00022,
-      "change24h": 0.056,
-      "volume24h": 94888260.40538,
+      "price": 1.00023,
+      "change24h": 0.081,
+      "volume24h": 103860530.61981,
       "technical": {
-        "rsi": 53.1,
-        "ema9": 1.0002425093679999,
-        "ema21": 1.000203937464557,
+        "rsi": 43.0,
+        "ema9": 1.0002856928529789,
+        "ema21": 1.0003049639338013,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.75,
-        "score": 53
+        "emaBull": false,
+        "volumeRatio": 1.02,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -48,
-      "combinedScore": 47,
+      "marketSentiment": -43,
+      "combinedScore": 26,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "price": 817.3,
+      "change24h": 3.534,
+      "volume24h": 96563180.5475,
+      "technical": {
+        "rsi": 60.2,
+        "ema9": 814.8788273357015,
+        "ema21": 810.9280378914793,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 0.13,
+        "score": 65
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 53,
       "signal": "WAIT",
-      "reason": "Technical 53/100; News +0; Market sentiment -48."
+      "reason": "Technical 65/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.762,
-      "change24h": -5.576,
-      "volume24h": 75168150.73377,
+      "price": 0.771,
+      "change24h": -1.771,
+      "volume24h": 71927774.97904,
       "technical": {
-        "rsi": 44.0,
-        "ema9": 0.7608984281462825,
-        "ema21": 0.7626941740008969,
+        "rsi": 57.9,
+        "ema9": 0.7702915323133089,
+        "ema21": 0.7687681809813717,
         "macdBull": true,
-        "emaBull": false,
+        "emaBull": true,
         "volumeRatio": 0.39,
-        "score": 35
+        "score": 89
       },
       "newsScore": 0,
       "newsCount": 2,
@@ -215,48 +229,25 @@
           "text": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest of the major tokens, down nearly 3%."
         }
       ],
-      "marketSentiment": -48,
-      "combinedScore": 38,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -48."
-    },
-    {
-      "symbol": "RLUSDUSDT",
-      "coin": "RLUSD",
-      "price": 1.0008,
-      "change24h": 0.02,
-      "volume24h": 64415401.603,
-      "technical": {
-        "rsi": 57.1,
-        "ema9": 1.0008187616158728,
-        "ema21": 1.0008060920867237,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.02,
-        "score": 89
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -48,
+      "marketSentiment": -43,
       "combinedScore": 65,
       "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -48."
+      "reason": "Technical 89/100; News +0; Market sentiment -43."
     },
     {
       "symbol": "HOMEUSDT",
       "coin": "HOME",
-      "price": 0.01501,
-      "change24h": 77.005,
-      "volume24h": 49853268.94258,
+      "price": 0.0137,
+      "change24h": 45.745,
+      "volume24h": 67197803.50447,
       "technical": {
-        "rsi": 87.2,
-        "ema9": 0.013563276478362144,
-        "ema21": 0.012703390136637868,
-        "macdBull": true,
+        "rsi": 48.3,
+        "ema9": 0.01400176337596199,
+        "ema21": 0.013946147639938514,
+        "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 5.94,
-        "score": 67
+        "volumeRatio": 1.45,
+        "score": 53
       },
       "newsScore": 0,
       "newsCount": 1,
@@ -269,59 +260,124 @@
           "text": "The West is building walls. Build your plan B first I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home."
         }
       ],
-      "marketSentiment": -48,
-      "combinedScore": 54,
-      "signal": "WAIT",
-      "reason": "Technical 67/100; News +0; Market sentiment -48."
-    },
-    {
-      "symbol": "SOXLBUSDT",
-      "coin": "SOXLB",
-      "price": 37.51,
-      "change24h": -2.267,
-      "volume24h": 42821647.03799,
-      "technical": {
-        "rsi": 54.2,
-        "ema9": 37.52867299403841,
-        "ema21": 37.25059980503094,
-        "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.11,
-        "score": 53
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -48,
+      "marketSentiment": -43,
       "combinedScore": 47,
       "signal": "WAIT",
-      "reason": "Technical 53/100; News +0; Market sentiment -48."
+      "reason": "Technical 53/100; News +0; Market sentiment -43."
     },
     {
-      "symbol": "BNBUSDT",
-      "coin": "BNB",
-      "price": 459.4,
-      "change24h": -2.566,
-      "volume24h": 32350658.8893,
+      "symbol": "RLUSDUSDT",
+      "coin": "RLUSD",
+      "price": 1.001,
+      "change24h": 0.05,
+      "volume24h": 65316671.3717,
       "technical": {
-        "rsi": 55.7,
-        "ema9": 458.87270737184974,
-        "ema21": 458.2826708138205,
+        "rsi": 58.2,
+        "ema9": 1.0009656504434445,
+        "ema21": 1.0009238740391184,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.6,
+        "volumeRatio": 0.02,
         "score": 89
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -48,
+      "marketSentiment": -43,
       "combinedScore": 65,
       "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -48."
+      "reason": "Technical 89/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "coin": "SOXLB",
+      "price": 39.65,
+      "change24h": 9.379,
+      "volume24h": 54561850.50211,
+      "technical": {
+        "rsi": 59.7,
+        "ema9": 39.62198668029248,
+        "ema21": 39.39780596987068,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 0.19,
+        "score": 65
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 53,
+      "signal": "WAIT",
+      "reason": "Technical 65/100; News +0; Market sentiment -43."
+    },
+    {
+      "symbol": "BNBUSDT",
+      "coin": "BNB",
+      "price": 462.3,
+      "change24h": -0.086,
+      "volume24h": 29787164.8863,
+      "technical": {
+        "rsi": 57.5,
+        "ema9": 462.02671540511767,
+        "ema21": 461.40129270243284,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 1.25,
+        "score": 65
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -43,
+      "combinedScore": 53,
+      "signal": "WAIT",
+      "reason": "Technical 65/100; News +0; Market sentiment -43."
     }
   ],
   "news": [
+    {
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 29 Dec 2026 00:20:45 +0000",
+      "source": "Cointelegraph",
+      "text": "Aave proposal seeks to accelerate $477M leveraged ETH unwind Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 21:59:07 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 21:14:45 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitget Wallet denies breach after discovery of fake AI agent tools Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers."
+    },
+    {
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 20:56:12 +0000",
+      "source": "Cointelegraph",
+      "text": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks."
+    },
+    {
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 19:40:06 +0000",
+      "source": "Cointelegraph",
+      "text": "Ethereum L2 HPP to shut down mainnet, migrate to Base The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development."
+    },
+    {
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 19:17:10 +0000",
+      "source": "Cointelegraph",
+      "text": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows."
+    },
     {
       "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
       "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -342,13 +398,6 @@
       "published": "Mon, 28 Dec 2026 13:48:41 +0000",
       "source": "Cointelegraph",
       "text": "Vietnam grants first crypto exchange license to SCEX Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 28 Dec 2026 13:30:05 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
@@ -426,41 +475,6 @@
       "published": "Mon, 28 Dec 2026 01:41:23 +0000",
       "source": "Cointelegraph",
       "text": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats."
-    },
-    {
-      "title": "The $10B question: Where is crypto safe after 2026?",
-      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 27 Dec 2026 18:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "The $10B question: Where is crypto safe after 2026? A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses."
-    },
-    {
-      "title": "The West is building walls. Build your plan B first",
-      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 27 Dec 2026 14:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "The West is building walls. Build your plan B first I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home."
-    },
-    {
-      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "Bitcoin’s government adoption came with a hefty price tag in 2026 Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage."
-    },
-    {
-      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 26 Dec 2026 18:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "US crypto regulation: The year in review and what’s at stake in 2027 US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
-    },
-    {
-      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 26 Dec 2026 12:00:00 +0000",
-      "source": "Cointelegraph",
-      "text": "EU’s MiCA crypto register shows cracks 2 years after rollout ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
     }
   ],
   "paper": {
@@ -636,16 +650,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "ZECUSDT",
-        "side": "SELL",
-        "entry": 788.5,
-        "stopLoss": 800.3275,
-        "takeProfit": 764.845,
-        "entryTime": "2026-12-28T00:47:16.175465+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "STRKUSDT",
         "side": "SELL",
         "entry": 0.05736,
@@ -676,16 +680,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "BNBUSDT",
-        "side": "SELL",
-        "entry": 453.3,
-        "stopLoss": 460.0995,
-        "takeProfit": 439.701,
-        "entryTime": "2026-12-28T07:29:21.726295+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "PUMPUSDT",
         "side": "SELL",
         "entry": 0.003034,
@@ -702,6 +696,26 @@
         "stopLoss": 58.30215,
         "takeProfit": 60.9657,
         "entryTime": "2026-12-28T18:04:01.576853+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "side": "BUY",
+        "entry": 49077.2,
+        "stopLoss": 48341.042,
+        "takeProfit": 50549.516,
+        "entryTime": "2026-12-29T01:45:51.583440+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "side": "BUY",
+        "entry": 0.771,
+        "stopLoss": 0.759435,
+        "takeProfit": 0.79413,
+        "entryTime": "2026-12-29T01:45:51.583440+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -6322,6 +6336,32 @@
         "exitPrice": 37.51,
         "exitTime": "2026-12-28T18:04:01.576853+00:00",
         "pnlPercent": -6.532
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "SELL",
+        "entry": 788.5,
+        "stopLoss": 800.3275,
+        "takeProfit": 764.845,
+        "entryTime": "2026-12-28T00:47:16.175465+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 817.3,
+        "exitTime": "2026-12-29T01:45:51.583440+00:00",
+        "pnlPercent": -3.653
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "SELL",
+        "entry": 453.3,
+        "stopLoss": 460.0995,
+        "takeProfit": 439.701,
+        "entryTime": "2026-12-28T07:29:21.726295+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 462.3,
+        "exitTime": "2026-12-29T01:45:51.583440+00:00",
+        "pnlPercent": -1.985
       }
     ]
   },
