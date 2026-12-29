@@ -239,6 +239,26 @@
       "entryTime": "2026-12-29T01:45:51.583440+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SELL",
+      "entry": 819.7,
+      "stopLoss": 831.9955,
+      "takeProfit": 795.109,
+      "entryTime": "2026-12-29T08:51:03.728423+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "side": "SELL",
+      "entry": 0.01279,
+      "stopLoss": 0.01298185,
+      "takeProfit": 0.0124063,
+      "entryTime": "2026-12-29T08:51:03.728423+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
     }
   ],
   "closed": [
