@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30 17:39:39 UTC",
+  "generatedAt": "2026-12-30 22:57:22 UTC",
   "interval": "15m candles",
-  "marketSentiment": -52,
-  "overallNewsScore": 0,
+  "marketSentiment": -50,
+  "overallNewsScore": 7,
   "fearGreed": {
     "value": 10,
     "label": "Extreme Fear",
@@ -12,21 +12,42 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 48641.1,
-      "change24h": 0.889,
-      "volume24h": 923433249.9840451,
+      "price": 49631.39,
+      "change24h": 3.155,
+      "volume24h": 984665185.244214,
       "technical": {
-        "rsi": 47.4,
-        "ema9": 48761.786941114784,
-        "ema21": 48774.14692445646,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.84,
-        "score": 23
+        "rsi": 72.4,
+        "ema9": 49163.03321633181,
+        "ema21": 48858.38108068945,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.38,
+        "score": 72
       },
       "newsScore": 10,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 30 Dec 2026 22:19:54 +0000",
+          "source": "Cointelegraph",
+          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        },
+        {
+          "title": "Fed officials float larger rate hikes as inflation progress stalls",
+          "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 30 Dec 2026 21:46:13 +0000",
+          "source": "Cointelegraph",
+          "text": "Fed officials float larger rate hikes as inflation progress stalls Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes."
+        },
+        {
+          "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+          "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 30 Dec 2026 19:09:45 +0000",
+          "source": "Cointelegraph",
+          "text": "Ethereum researcher claims AI advance that could weaken crypto wallet security Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat."
+        },
         {
           "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
           "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -40,52 +61,38 @@
           "published": "Wed, 30 Dec 2026 15:59:01 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin price tests $49K as markets brace for Fed minutes Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027."
-        },
-        {
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 30 Dec 2026 13:20:30 +0000",
-          "source": "Cointelegraph",
-          "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-        },
-        {
-          "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-          "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 30 Dec 2026 13:03:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Would Bitcoin survive a zombie apocalypse? Big Questions The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down"
-        },
-        {
-          "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-          "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 30 Dec 2026 11:44:23 +0000",
-          "source": "Cointelegraph",
-          "text": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto."
         }
       ],
-      "marketSentiment": -52,
-      "combinedScore": 33,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +10; Market sentiment -52."
+      "marketSentiment": -50,
+      "combinedScore": 58,
+      "signal": "WAIT",
+      "reason": "Technical 72/100; News +10; Market sentiment -50."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1567.87,
-      "change24h": 1.728,
-      "volume24h": 404603986.15173,
+      "price": 1580.66,
+      "change24h": 2.827,
+      "volume24h": 429073612.979193,
       "technical": {
-        "rsi": 42.9,
-        "ema9": 1573.3538456126396,
-        "ema21": 1575.6906001470768,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.72,
-        "score": 11
+        "rsi": 61.7,
+        "ema9": 1576.2783786937694,
+        "ema21": 1571.1322427931743,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.94,
+        "score": 89
       },
-      "newsScore": 25,
-      "newsCount": 4,
+      "newsScore": 0,
+      "newsCount": 5,
       "news": [
+        {
+          "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+          "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 30 Dec 2026 19:09:45 +0000",
+          "source": "Cointelegraph",
+          "text": "Ethereum researcher claims AI advance that could weaken crypto wallet security Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat."
+        },
         {
           "title": "21Shares to shutter 9 US crypto ETFs in January",
           "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -115,63 +122,63 @@
           "text": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 billion in its bitcoin fund."
         }
       ],
-      "marketSentiment": -52,
-      "combinedScore": 29,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +25; Market sentiment -52."
+      "marketSentiment": -50,
+      "combinedScore": 64,
+      "signal": "WAIT",
+      "reason": "Technical 89/100; News +0; Market sentiment -50."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 949.6,
-      "change24h": 9.288,
-      "volume24h": 233255661.54641,
+      "price": 978.4,
+      "change24h": 12.875,
+      "volume24h": 236552591.18674,
       "technical": {
-        "rsi": 52.3,
-        "ema9": 947.8459352888544,
-        "ema21": 948.52612416401,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.45,
-        "score": 23
+        "rsi": 62.9,
+        "ema9": 966.9560954020333,
+        "ema21": 958.6664554879782,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.1,
+        "score": 89
       },
       "newsScore": 50,
       "newsCount": 2,
       "news": [
+        {
+          "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+          "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 30 Dec 2026 20:04:25 +0000",
+          "source": "Cointelegraph",
+          "text": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security."
+        },
         {
           "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
           "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
           "published": "Wed, 30 Dec 2026 04:50:01 +0000",
           "source": "CoinDesk",
           "text": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC bucked the slide with a 7% gain, while HYPE dropped more than 5%."
-        },
-        {
-          "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-          "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
-          "published": "Tue, 29 Dec 2026 15:36:05 +0000",
-          "source": "CoinDesk",
-          "text": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private payments faster."
         }
       ],
-      "marketSentiment": -52,
-      "combinedScore": 39,
-      "signal": "WAIT",
-      "reason": "Technical 23/100; News +50; Market sentiment -52."
+      "marketSentiment": -50,
+      "combinedScore": 72,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +50; Market sentiment -50."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 59.31,
-      "change24h": -0.403,
-      "volume24h": 100635565.8123,
+      "price": 59.85,
+      "change24h": 0.808,
+      "volume24h": 119151503.71377,
       "technical": {
-        "rsi": 33.9,
-        "ema9": 59.70933463726967,
-        "ema21": 59.95279149193664,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.04,
-        "score": 11
+        "rsi": 61.5,
+        "ema9": 59.533086797185454,
+        "ema21": 59.36557543591682,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.94,
+        "score": 89
       },
       "newsScore": -30,
       "newsCount": 5,
@@ -212,60 +219,36 @@
           "text": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 billion in its bitcoin fund."
         }
       ],
-      "marketSentiment": -52,
-      "combinedScore": 21,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News -30; Market sentiment -52."
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "coin": "HYPE",
-      "price": 65.32,
-      "change24h": -3.558,
-      "volume24h": 86812023.48972,
-      "technical": {
-        "rsi": 52.7,
-        "ema9": 65.18741678650822,
-        "ema21": 65.22359151828144,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.96,
-        "score": 23
-      },
-      "newsScore": 0,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-          "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-          "published": "Wed, 30 Dec 2026 04:50:01 +0000",
-          "source": "CoinDesk",
-          "text": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC bucked the slide with a 7% gain, while HYPE dropped more than 5%."
-        }
-      ],
-      "marketSentiment": -52,
-      "combinedScore": 31,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -52."
+      "marketSentiment": -50,
+      "combinedScore": 60,
+      "signal": "WAIT",
+      "reason": "Technical 89/100; News -30; Market sentiment -50."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.444,
-      "change24h": 6.539,
-      "volume24h": 76770424.854,
+      "price": 2.556,
+      "change24h": 12.056,
+      "volume24h": 86410838.2154,
       "technical": {
-        "rsi": 54.1,
-        "ema9": 2.4410657492471945,
-        "ema21": 2.436987339205091,
-        "macdBull": false,
+        "rsi": 69.4,
+        "ema9": 2.539045701377831,
+        "ema21": 2.507847538031723,
+        "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.36,
-        "score": 53
+        "volumeRatio": 0.74,
+        "score": 89
       },
-      "newsScore": 50,
-      "newsCount": 2,
+      "newsScore": 33,
+      "newsCount": 3,
       "news": [
+        {
+          "title": "Fed officials float larger rate hikes as inflation progress stalls",
+          "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 30 Dec 2026 21:46:13 +0000",
+          "source": "Cointelegraph",
+          "text": "Fed officials float larger rate hikes as inflation progress stalls Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes."
+        },
         {
           "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
           "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -281,59 +264,83 @@
           "text": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode."
         }
       ],
-      "marketSentiment": -52,
-      "combinedScore": 54,
-      "signal": "WAIT",
-      "reason": "Technical 53/100; News +50; Market sentiment -52."
+      "marketSentiment": -50,
+      "combinedScore": 69,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +33; Market sentiment -50."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 1.0001,
-      "change24h": -0.005,
-      "volume24h": 65182032.4449,
+      "price": 1.00016,
+      "change24h": 0.019,
+      "volume24h": 73829106.68472,
       "technical": {
-        "rsi": 46.7,
-        "ema9": 1.0000658607482709,
-        "ema21": 1.0000697238584588,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.18,
-        "score": 23
+        "rsi": 55.1,
+        "ema9": 1.000137694332916,
+        "ema21": 1.0001213648600238,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.5,
+        "score": 84
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -52,
-      "combinedScore": 31,
-      "signal": "SELL",
-      "reason": "Technical 23/100; News +0; Market sentiment -52."
+      "marketSentiment": -50,
+      "combinedScore": 62,
+      "signal": "WAIT",
+      "reason": "Technical 84/100; News +0; Market sentiment -50."
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "price": 65.75,
+      "change24h": 1.092,
+      "volume24h": 71511356.74251,
+      "technical": {
+        "rsi": 60.4,
+        "ema9": 65.53395435620249,
+        "ema21": 65.27748209971499,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.66,
+        "score": 84
+      },
+      "newsScore": 0,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+          "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+          "published": "Wed, 30 Dec 2026 04:50:01 +0000",
+          "source": "CoinDesk",
+          "text": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC bucked the slide with a 7% gain, while HYPE dropped more than 5%."
+        }
+      ],
+      "marketSentiment": -50,
+      "combinedScore": 62,
+      "signal": "WAIT",
+      "reason": "Technical 84/100; News +0; Market sentiment -50."
     },
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7452,
-      "change24h": -0.706,
-      "volume24h": 58626633.08763,
+      "price": 0.7539,
+      "change24h": 0.453,
+      "volume24h": 66180434.77803,
       "technical": {
-        "rsi": 35.0,
-        "ema9": 0.7486348935240521,
-        "ema21": 0.751202579960713,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.02,
-        "score": 11
+        "rsi": 61.0,
+        "ema9": 0.7501515938459645,
+        "ema21": 0.7480676324458907,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 1.17,
+        "score": 89
       },
       "newsScore": 0,
-      "newsCount": 3,
+      "newsCount": 2,
       "news": [
-        {
-          "title": "Crypto’s biggest market winners and losers of 2026",
-          "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Tue, 29 Dec 2026 11:00:00 +0000",
-          "source": "Cointelegraph",
-          "text": "Crypto’s biggest market winners and losers of 2026 Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026."
-        },
         {
           "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
           "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
@@ -349,29 +356,36 @@
           "text": "Here's how bitcoin and XRP bear markets keep getting deeper Each bear-market low in bitcoin and XRP has sunk further below the 200-week average than the one before, a sign crypto's parabolic era may be over."
         }
       ],
-      "marketSentiment": -52,
-      "combinedScore": 25,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -52."
+      "marketSentiment": -50,
+      "combinedScore": 64,
+      "signal": "WAIT",
+      "reason": "Technical 89/100; News +0; Market sentiment -50."
     },
     {
       "symbol": "TAOUSDT",
       "coin": "TAO",
       "price": 156.3,
-      "change24h": -11.042,
-      "volume24h": 53452594.33006,
+      "change24h": -12.043,
+      "volume24h": 57408546.03216,
       "technical": {
-        "rsi": 39.5,
-        "ema9": 155.07279206531103,
-        "ema21": 156.47980495268027,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 1.05,
-        "score": 11
+        "rsi": 54.4,
+        "ema9": 154.02410072964,
+        "ema21": 154.00253450699594,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.58,
+        "score": 77
       },
       "newsScore": -100,
-      "newsCount": 2,
+      "newsCount": 3,
       "news": [
+        {
+          "title": "Bittensor co-founder pledges to repay users after $39M hack",
+          "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 30 Dec 2026 18:25:50 +0000",
+          "source": "Cointelegraph",
+          "text": "Bittensor co-founder pledges to repay users after $39M hack Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations."
+        },
         {
           "title": "Bittensor stops producing blocks amid suspected crypto exploit",
           "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -387,36 +401,85 @@
           "text": "Bittensor founder pledges to repay users after reported $36 million TAO hack Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether."
         }
       ],
-      "marketSentiment": -52,
-      "combinedScore": 10,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News -100; Market sentiment -52."
+      "marketSentiment": -50,
+      "combinedScore": 44,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News -100; Market sentiment -50."
     },
     {
       "symbol": "STRKUSDT",
       "coin": "STRK",
-      "price": 0.07195,
-      "change24h": 18.144,
-      "volume24h": 47879014.2204899,
+      "price": 0.07407,
+      "change24h": 26.789,
+      "volume24h": 53821588.2150805,
       "technical": {
-        "rsi": 56.6,
-        "ema9": 0.07130623350234588,
-        "ema21": 0.07032214784692337,
+        "rsi": 55.3,
+        "ema9": 0.07276787584482347,
+        "ema21": 0.07227870344569925,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 0.51,
+        "volumeRatio": 0.74,
         "score": 65
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -52,
+      "marketSentiment": -50,
       "combinedScore": 52,
       "signal": "WAIT",
-      "reason": "Technical 65/100; News +0; Market sentiment -52."
+      "reason": "Technical 65/100; News +0; Market sentiment -50."
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 22:19:54 +0000",
+      "source": "Cointelegraph",
+      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 22:11:27 +0000",
+      "source": "Cointelegraph",
+      "text": "Trump signs law banning war, death bets on US prediction markets: Report Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach."
+    },
+    {
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 21:46:13 +0000",
+      "source": "Cointelegraph",
+      "text": "Fed officials float larger rate hikes as inflation progress stalls Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes."
+    },
+    {
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 20:04:25 +0000",
+      "source": "Cointelegraph",
+      "text": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security."
+    },
+    {
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 19:38:27 +0000",
+      "source": "Cointelegraph",
+      "text": "New York overhauls stablecoin rules ahead of GENIUS Act rollout The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers."
+    },
+    {
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 19:09:45 +0000",
+      "source": "Cointelegraph",
+      "text": "Ethereum researcher claims AI advance that could weaken crypto wallet security Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat."
+    },
+    {
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 18:25:50 +0000",
+      "source": "Cointelegraph",
+      "text": "Bittensor co-founder pledges to repay users after $39M hack Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations."
+    },
     {
       "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
       "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -437,13 +500,6 @@
       "published": "Wed, 30 Dec 2026 13:48:57 +0000",
       "source": "Cointelegraph",
       "text": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 13:20:30 +0000",
-      "source": "Cointelegraph",
-      "text": "Here’s what happened in crypto today Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
@@ -514,48 +570,6 @@
       "published": "Wed, 30 Dec 2026 01:54:18 +0000",
       "source": "Cointelegraph",
       "text": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running."
-    },
-    {
-      "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 23:02:40 +0000",
-      "source": "Cointelegraph",
-      "text": "21Shares to shutter 9 US crypto ETFs in January The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup."
-    },
-    {
-      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 22:12:43 +0000",
-      "source": "Cointelegraph",
-      "text": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5% Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin."
-    },
-    {
-      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-      "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 22:09:54 +0000",
-      "source": "Cointelegraph",
-      "text": "Polygon’s $1T stablecoin year follows shift toward payments Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue."
-    },
-    {
-      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 21:59:45 +0000",
-      "source": "Cointelegraph",
-      "text": "Solana lender Save to shut down after exploit, citing AI security risks Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools."
-    },
-    {
-      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-      "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 21:25:13 +0000",
-      "source": "Cointelegraph",
-      "text": "BitMart liquidators, founder clash over unauthorized crypto transfers With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing."
-    },
-    {
-      "title": "Ethereum to pause attester slashing amid AI security concerns",
-      "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 20:35:54 +0000",
-      "source": "Cointelegraph",
-      "text": "Ethereum to pause attester slashing amid AI security concerns The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures."
     }
   ],
   "paper": {
@@ -751,32 +765,12 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "BTCUSDT",
-        "side": "SELL",
-        "entry": 48220.13,
-        "stopLoss": 48943.43195,
-        "takeProfit": 46773.5261,
-        "entryTime": "2026-12-29T16:49:42.521156+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "BNBUSDT",
         "side": "SELL",
         "entry": 458.8,
         "stopLoss": 465.682,
         "takeProfit": 445.036,
         "entryTime": "2026-12-29T16:49:42.521156+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "HYPEUSDT",
-        "side": "SELL",
-        "entry": 64.77,
-        "stopLoss": 65.74155,
-        "takeProfit": 62.8269,
-        "entryTime": "2026-12-30T10:10:26.103927+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       },
@@ -807,6 +801,26 @@
         "stopLoss": 158.6445,
         "takeProfit": 151.611,
         "entryTime": "2026-12-30T17:39:39.046039+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "BUY",
+        "entry": 978.4,
+        "stopLoss": 963.724,
+        "takeProfit": 1007.752,
+        "entryTime": "2026-12-30T22:57:22.944607+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "BUY",
+        "entry": 2.556,
+        "stopLoss": 2.51766,
+        "takeProfit": 2.63268,
+        "entryTime": "2026-12-30T22:57:22.944607+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -6570,6 +6584,32 @@
         "exitPrice": 0.07195,
         "exitTime": "2026-12-30T17:39:39.046039+00:00",
         "pnlPercent": -25.436
+      },
+      {
+        "symbol": "BTCUSDT",
+        "side": "SELL",
+        "entry": 48220.13,
+        "stopLoss": 48943.43195,
+        "takeProfit": 46773.5261,
+        "entryTime": "2026-12-29T16:49:42.521156+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 49631.39,
+        "exitTime": "2026-12-30T22:57:22.944607+00:00",
+        "pnlPercent": -2.927
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "side": "SELL",
+        "entry": 64.77,
+        "stopLoss": 65.74155,
+        "takeProfit": 62.8269,
+        "entryTime": "2026-12-30T10:10:26.103927+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 65.75,
+        "exitTime": "2026-12-30T22:57:22.944607+00:00",
+        "pnlPercent": -1.513
       }
     ]
   },

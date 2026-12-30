@@ -191,32 +191,12 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "BTCUSDT",
-      "side": "SELL",
-      "entry": 48220.13,
-      "stopLoss": 48943.43195,
-      "takeProfit": 46773.5261,
-      "entryTime": "2026-12-29T16:49:42.521156+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "BNBUSDT",
       "side": "SELL",
       "entry": 458.8,
       "stopLoss": 465.682,
       "takeProfit": 445.036,
       "entryTime": "2026-12-29T16:49:42.521156+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "side": "SELL",
-      "entry": 64.77,
-      "stopLoss": 65.74155,
-      "takeProfit": 62.8269,
-      "entryTime": "2026-12-30T10:10:26.103927+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     },
@@ -247,6 +227,26 @@
       "stopLoss": 158.6445,
       "takeProfit": 151.611,
       "entryTime": "2026-12-30T17:39:39.046039+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "BUY",
+      "entry": 978.4,
+      "stopLoss": 963.724,
+      "takeProfit": 1007.752,
+      "entryTime": "2026-12-30T22:57:22.944607+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "BUY",
+      "entry": 2.556,
+      "stopLoss": 2.51766,
+      "takeProfit": 2.63268,
+      "entryTime": "2026-12-30T22:57:22.944607+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -6010,6 +6010,32 @@
       "exitPrice": 0.07195,
       "exitTime": "2026-12-30T17:39:39.046039+00:00",
       "pnlPercent": -25.436
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "entry": 48220.13,
+      "stopLoss": 48943.43195,
+      "takeProfit": 46773.5261,
+      "entryTime": "2026-12-29T16:49:42.521156+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 49631.39,
+      "exitTime": "2026-12-30T22:57:22.944607+00:00",
+      "pnlPercent": -2.927
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "side": "SELL",
+      "entry": 64.77,
+      "stopLoss": 65.74155,
+      "takeProfit": 62.8269,
+      "entryTime": "2026-12-30T10:10:26.103927+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 65.75,
+      "exitTime": "2026-12-30T22:57:22.944607+00:00",
+      "pnlPercent": -1.513
     }
   ]
 }
