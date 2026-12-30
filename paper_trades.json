@@ -161,16 +161,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "STRKUSDT",
-      "side": "SELL",
-      "entry": 0.05736,
-      "stopLoss": 0.0582204,
-      "takeProfit": 0.0556392,
-      "entryTime": "2026-12-28T00:47:16.175465+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "ENAUSDT",
       "side": "SELL",
       "entry": 0.1251,
@@ -237,6 +227,26 @@
       "stopLoss": 0.0153874,
       "takeProfit": 0.0147052,
       "entryTime": "2026-12-30T10:10:26.103927+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "SELL",
+      "entry": 0.7452,
+      "stopLoss": 0.756378,
+      "takeProfit": 0.722844,
+      "entryTime": "2026-12-30T17:39:39.046039+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "side": "SELL",
+      "entry": 156.3,
+      "stopLoss": 158.6445,
+      "takeProfit": 151.611,
+      "entryTime": "2026-12-30T17:39:39.046039+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -5987,6 +5997,19 @@
       "exitPrice": 0.01516,
       "exitTime": "2026-12-30T10:10:26.103927+00:00",
       "pnlPercent": -5.191
+    },
+    {
+      "symbol": "STRKUSDT",
+      "side": "SELL",
+      "entry": 0.05736,
+      "stopLoss": 0.0582204,
+      "takeProfit": 0.0556392,
+      "entryTime": "2026-12-28T00:47:16.175465+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.07195,
+      "exitTime": "2026-12-30T17:39:39.046039+00:00",
+      "pnlPercent": -25.436
     }
   ]
 }
