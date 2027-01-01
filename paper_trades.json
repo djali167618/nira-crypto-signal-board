@@ -241,22 +241,32 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "NEARUSDT",
-      "side": "BUY",
-      "entry": 2.704,
-      "stopLoss": 2.66344,
-      "takeProfit": 2.78512,
-      "entryTime": "2027-01-01T13:49:44.849829+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "HYPEUSDT",
       "side": "BUY",
       "entry": 72.45,
       "stopLoss": 71.36325,
       "takeProfit": 74.6235,
       "entryTime": "2027-01-01T13:49:44.849829+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "SELL",
+      "entry": 1603.5,
+      "stopLoss": 1627.5525,
+      "takeProfit": 1555.395,
+      "entryTime": "2027-01-01T21:02:40.346203+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SELL",
+      "entry": 2.647,
+      "stopLoss": 2.686705,
+      "takeProfit": 2.56759,
+      "entryTime": "2027-01-01T21:02:40.346203+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -6228,6 +6238,19 @@
       "exitPrice": 2.704,
       "exitTime": "2027-01-01T13:49:44.849829+00:00",
       "pnlPercent": -6.835
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "BUY",
+      "entry": 2.704,
+      "stopLoss": 2.66344,
+      "takeProfit": 2.78512,
+      "entryTime": "2027-01-01T13:49:44.849829+00:00",
+      "status": "STOP_LOSS",
+      "mode": "PAPER ONLY",
+      "exitPrice": 2.647,
+      "exitTime": "2027-01-01T21:02:40.346203+00:00",
+      "pnlPercent": -2.108
     }
   ]
 }

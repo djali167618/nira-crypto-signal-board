@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01 13:49:44 UTC",
+  "generatedAt": "2027-01-01 21:02:40 UTC",
   "interval": "15m candles",
-  "marketSentiment": -38,
-  "overallNewsScore": 7,
+  "marketSentiment": -35,
+  "overallNewsScore": 14,
   "fearGreed": {
     "value": 19,
     "label": "Extreme Fear",
@@ -12,21 +12,28 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 49568.16,
-      "change24h": -2.781,
-      "volume24h": 901170497.3043832,
+      "price": 48812.55,
+      "change24h": -0.95,
+      "volume24h": 646203463.6203572,
       "technical": {
-        "rsi": 57.3,
-        "ema9": 49497.70378323579,
-        "ema21": 49474.707285302575,
+        "rsi": 36.1,
+        "ema9": 49000.083238442276,
+        "ema21": 49083.96903059681,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 0.83,
-        "score": 65
+        "emaBull": false,
+        "volumeRatio": 3.33,
+        "score": 6
       },
-      "newsScore": -17,
+      "newsScore": -7,
       "newsCount": 5,
       "news": [
+        {
+          "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+          "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 01 Jan 2027 16:14:13 +0000",
+          "source": "Cointelegraph",
+          "text": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging."
+        },
         {
           "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
           "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -54,34 +61,27 @@
           "published": "Thu, 31 Dec 2026 17:32:01 +0000",
           "source": "Cointelegraph",
           "text": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session."
-        },
-        {
-          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-          "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Thu, 31 Dec 2026 10:25:50 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin active addresses fall 11% in a week to lowest since 2019 Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week."
         }
       ],
-      "marketSentiment": -38,
-      "combinedScore": 51,
-      "signal": "WAIT",
-      "reason": "Technical 65/100; News -17; Market sentiment -38."
+      "marketSentiment": -35,
+      "combinedScore": 23,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News -7; Market sentiment -35."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1623.78,
-      "change24h": -1.037,
-      "volume24h": 355642912.039457,
+      "price": 1603.5,
+      "change24h": 0.982,
+      "volume24h": 255264033.875905,
       "technical": {
-        "rsi": 70.8,
-        "ema9": 1619.0709449022347,
-        "ema21": 1614.439300888895,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.71,
-        "score": 89
+        "rsi": 39.0,
+        "ema9": 1610.227796128077,
+        "ema21": 1612.977827364265,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.75,
+        "score": 6
       },
       "newsScore": -50,
       "newsCount": 4,
@@ -115,25 +115,25 @@
           "text": "Bittensor founder pledges to repay users after reported $36 million TAO hack Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether."
         }
       ],
-      "marketSentiment": -38,
-      "combinedScore": 58,
-      "signal": "WAIT",
-      "reason": "Technical 89/100; News -50; Market sentiment -38."
+      "marketSentiment": -35,
+      "combinedScore": 17,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News -50; Market sentiment -35."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 1025.3,
-      "change24h": -3.737,
-      "volume24h": 164985961.8245,
+      "price": 1022.1,
+      "change24h": -1.017,
+      "volume24h": 122552489.5594,
       "technical": {
-        "rsi": 53.1,
-        "ema9": 1025.6044392760937,
-        "ema21": 1024.6663826419674,
+        "rsi": 43.0,
+        "ema9": 1028.046194040425,
+        "ema21": 1029.910190675464,
         "macdBull": false,
-        "emaBull": true,
-        "volumeRatio": 1.02,
-        "score": 53
+        "emaBull": false,
+        "volumeRatio": 0.4,
+        "score": 11
       },
       "newsScore": 50,
       "newsCount": 2,
@@ -153,25 +153,25 @@
           "text": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar."
         }
       ],
-      "marketSentiment": -38,
-      "combinedScore": 55,
-      "signal": "WAIT",
-      "reason": "Technical 53/100; News +50; Market sentiment -38."
+      "marketSentiment": -35,
+      "combinedScore": 34,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +50; Market sentiment -35."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 61.1,
-      "change24h": -2.303,
-      "volume24h": 135792743.24449,
+      "price": 60.46,
+      "change24h": 1.528,
+      "volume24h": 96614792.19407,
       "technical": {
-        "rsi": 68.2,
-        "ema9": 60.89491123108043,
-        "ema21": 60.71323047285476,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 2.19,
-        "score": 94
+        "rsi": 42.9,
+        "ema9": 60.655208136588676,
+        "ema21": 60.72078544852771,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.81,
+        "score": 6
       },
       "newsScore": -50,
       "newsCount": 1,
@@ -184,25 +184,25 @@
           "text": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months."
         }
       ],
-      "marketSentiment": -38,
-      "combinedScore": 61,
-      "signal": "WAIT",
-      "reason": "Technical 94/100; News -50; Market sentiment -38."
+      "marketSentiment": -35,
+      "combinedScore": 17,
+      "signal": "SELL",
+      "reason": "Technical 6/100; News -50; Market sentiment -35."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.704,
-      "change24h": 2.038,
-      "volume24h": 60329945.1934,
+      "price": 2.647,
+      "change24h": 4.832,
+      "volume24h": 51749630.0408,
       "technical": {
-        "rsi": 67.8,
-        "ema9": 2.6963877667097726,
-        "ema21": 2.6637792137411567,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.79,
-        "score": 89
+        "rsi": 42.3,
+        "ema9": 2.6744516639581155,
+        "ema21": 2.6806458333314858,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.13,
+        "score": 11
       },
       "newsScore": 33,
       "newsCount": 3,
@@ -229,136 +229,142 @@
           "text": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode."
         }
       ],
-      "marketSentiment": -38,
-      "combinedScore": 71,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +33; Market sentiment -38."
-    },
-    {
-      "symbol": "XRPUSDT",
-      "coin": "XRP",
-      "price": 0.7525,
-      "change24h": -1.026,
-      "volume24h": 58816950.46233,
-      "technical": {
-        "rsi": 67.4,
-        "ema9": 0.7499696365322577,
-        "ema21": 0.7483629005262964,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.67,
-        "score": 89
-      },
-      "newsScore": 0,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
-          "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
-          "published": "Wed, 30 Dec 2026 09:18:02 +0000",
-          "source": "CoinDesk",
-          "text": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators A contributor has asked the XRP Ledger Foundation's board to review a core validator over his ties to xrp.cafe and First Ledger."
-        }
-      ],
-      "marketSentiment": -38,
-      "combinedScore": 66,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -38."
+      "marketSentiment": -35,
+      "combinedScore": 32,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +33; Market sentiment -35."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 1.0003,
-      "change24h": 0.014,
-      "volume24h": 58740574.68592,
+      "price": 1.00015,
+      "change24h": -0.011,
+      "volume24h": 42356624.49661,
       "technical": {
-        "rsi": 57.1,
-        "ema9": 1.0002690360055024,
-        "ema21": 1.0002644688624676,
+        "rsi": 46.2,
+        "ema9": 1.0001560295753562,
+        "ema21": 1.0001815409462298,
         "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.32,
-        "score": 89
+        "emaBull": false,
+        "volumeRatio": 2.21,
+        "score": 52
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 66,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -38."
+      "marketSentiment": -35,
+      "combinedScore": 48,
+      "signal": "WAIT",
+      "reason": "Technical 52/100; News +0; Market sentiment -35."
     },
     {
-      "symbol": "HYPEUSDT",
-      "coin": "HYPE",
-      "price": 72.45,
-      "change24h": 1.627,
-      "volume24h": 50194413.79822,
+      "symbol": "XRPUSDT",
+      "coin": "XRP",
+      "price": 0.7473,
+      "change24h": 1.014,
+      "volume24h": 39348651.86165,
       "technical": {
-        "rsi": 66.5,
-        "ema9": 72.10057755417479,
-        "ema21": 71.62351971689789,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.39,
-        "score": 89
+        "rsi": 43.4,
+        "ema9": 0.7497897921620229,
+        "ema21": 0.7501443695373313,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 1.46,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 66,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -38."
+      "marketSentiment": -35,
+      "combinedScore": 27,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -35."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 465.6,
-      "change24h": -1.689,
-      "volume24h": 43640523.6337,
+      "price": 462.1,
+      "change24h": 0.369,
+      "volume24h": 35247894.5023,
       "technical": {
-        "rsi": 63.3,
-        "ema9": 464.36670594715207,
-        "ema21": 463.94973699117213,
-        "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 1.28,
-        "score": 89
+        "rsi": 43.4,
+        "ema9": 463.3842686550387,
+        "ema21": 463.68164397671603,
+        "macdBull": false,
+        "emaBull": false,
+        "volumeRatio": 0.97,
+        "score": 11
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -38,
-      "combinedScore": 66,
-      "signal": "BUY",
-      "reason": "Technical 89/100; News +0; Market sentiment -38."
+      "marketSentiment": -35,
+      "combinedScore": 27,
+      "signal": "SELL",
+      "reason": "Technical 11/100; News +0; Market sentiment -35."
     },
     {
       "symbol": "STRKUSDT",
       "coin": "STRK",
-      "price": 0.07963,
-      "change24h": -3.103,
-      "volume24h": 31463088.2159116,
+      "price": 0.07896,
+      "change24h": 4.486,
+      "volume24h": 31799624.3799261,
       "technical": {
-        "rsi": 48.4,
-        "ema9": 0.08098422413064019,
-        "ema21": 0.08054523797549495,
+        "rsi": 48.3,
+        "ema9": 0.07925597135314386,
+        "ema21": 0.07925564017700544,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.55,
+        "score": 77
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -35,
+      "combinedScore": 60,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -35."
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "price": 72.59,
+      "change24h": 1.909,
+      "volume24h": 24659579.17674,
+      "technical": {
+        "rsi": 49.5,
+        "ema9": 72.83737440587564,
+        "ema21": 72.79423564585126,
         "macdBull": false,
         "emaBull": true,
-        "volumeRatio": 1.03,
+        "volumeRatio": 0.34,
         "score": 53
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -38,
+      "marketSentiment": -35,
       "combinedScore": 48,
       "signal": "WAIT",
-      "reason": "Technical 53/100; News +0; Market sentiment -38."
+      "reason": "Technical 53/100; News +0; Market sentiment -35."
     }
   ],
   "news": [
+    {
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 01 Jan 2027 17:13:39 +0000",
+      "source": "Cointelegraph",
+      "text": "Where crypto’s biggest predictions went wrong in 2026 Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts."
+    },
+    {
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 01 Jan 2027 16:14:13 +0000",
+      "source": "Cointelegraph",
+      "text": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging."
+    },
     {
       "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
       "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -484,20 +490,6 @@
       "published": "Wed, 30 Dec 2026 19:38:27 +0000",
       "source": "Cointelegraph",
       "text": "New York overhauls stablecoin rules ahead of GENIUS Act rollout The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers."
-    },
-    {
-      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 19:09:45 +0000",
-      "source": "Cointelegraph",
-      "text": "Ethereum researcher claims AI advance that could weaken crypto wallet security Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat."
-    },
-    {
-      "title": "Bittensor co-founder pledges to repay users after $39M hack",
-      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 18:25:50 +0000",
-      "source": "Cointelegraph",
-      "text": "Bittensor co-founder pledges to repay users after $39M hack Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations."
     }
   ],
   "paper": {
@@ -743,22 +735,32 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "NEARUSDT",
-        "side": "BUY",
-        "entry": 2.704,
-        "stopLoss": 2.66344,
-        "takeProfit": 2.78512,
-        "entryTime": "2027-01-01T13:49:44.849829+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "HYPEUSDT",
         "side": "BUY",
         "entry": 72.45,
         "stopLoss": 71.36325,
         "takeProfit": 74.6235,
         "entryTime": "2027-01-01T13:49:44.849829+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "ETHUSDT",
+        "side": "SELL",
+        "entry": 1603.5,
+        "stopLoss": 1627.5525,
+        "takeProfit": 1555.395,
+        "entryTime": "2027-01-01T21:02:40.346203+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "SELL",
+        "entry": 2.647,
+        "stopLoss": 2.686705,
+        "takeProfit": 2.56759,
+        "entryTime": "2027-01-01T21:02:40.346203+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -6730,6 +6732,19 @@
         "exitPrice": 2.704,
         "exitTime": "2027-01-01T13:49:44.849829+00:00",
         "pnlPercent": -6.835
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "BUY",
+        "entry": 2.704,
+        "stopLoss": 2.66344,
+        "takeProfit": 2.78512,
+        "entryTime": "2027-01-01T13:49:44.849829+00:00",
+        "status": "STOP_LOSS",
+        "mode": "PAPER ONLY",
+        "exitPrice": 2.647,
+        "exitTime": "2027-01-01T21:02:40.346203+00:00",
+        "pnlPercent": -2.108
       }
     ]
   },
