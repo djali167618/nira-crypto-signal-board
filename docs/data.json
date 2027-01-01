@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31 23:57:10 UTC",
+  "generatedAt": "2027-01-01 05:22:50 UTC",
   "interval": "15m candles",
   "marketSentiment": -40,
   "overallNewsScore": 0,
@@ -12,16 +12,16 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 49392.88,
-      "change24h": -1.303,
-      "volume24h": 1385999027.1883833,
+      "price": 49144.92,
+      "change24h": -4.13,
+      "volume24h": 1122968857.6197329,
       "technical": {
-        "rsi": 42.1,
-        "ema9": 49403.0097720388,
-        "ema21": 49444.396327489456,
+        "rsi": 42.4,
+        "ema9": 49214.93530170183,
+        "ema21": 49263.32620050118,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.93,
+        "volumeRatio": 0.4,
         "score": 35
       },
       "newsScore": -7,
@@ -71,17 +71,17 @@
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1599.94,
-      "change24h": 0.086,
-      "volume24h": 534194319.755278,
+      "price": 1592.31,
+      "change24h": -3.283,
+      "volume24h": 416012027.455825,
       "technical": {
-        "rsi": 47.7,
-        "ema9": 1599.0770388026328,
-        "ema21": 1597.77100861615,
+        "rsi": 48.5,
+        "ema9": 1592.1924708827855,
+        "ema21": 1593.32407024684,
         "macdBull": true,
-        "emaBull": true,
-        "volumeRatio": 0.77,
-        "score": 77
+        "emaBull": false,
+        "volumeRatio": 1.21,
+        "score": 47
       },
       "newsScore": -50,
       "newsCount": 4,
@@ -116,24 +116,24 @@
         }
       ],
       "marketSentiment": -40,
-      "combinedScore": 52,
+      "combinedScore": 37,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News -50; Market sentiment -40."
+      "reason": "Technical 47/100; News -50; Market sentiment -40."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
       "price": 1011.2,
-      "change24h": 3.681,
-      "volume24h": 246572518.78771,
+      "change24h": -3.114,
+      "volume24h": 209297129.37469,
       "technical": {
-        "rsi": 38.2,
-        "ema9": 1021.1004290791734,
-        "ema21": 1025.9329402170467,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.62,
-        "score": 11
+        "rsi": 51.4,
+        "ema9": 1007.039196715569,
+        "ema21": 1006.9800487160377,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.88,
+        "score": 77
       },
       "newsScore": 50,
       "newsCount": 2,
@@ -154,20 +154,20 @@
         }
       ],
       "marketSentiment": -40,
-      "combinedScore": 34,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +50; Market sentiment -40."
+      "combinedScore": 67,
+      "signal": "BUY",
+      "reason": "Technical 77/100; News +50; Market sentiment -40."
     },
     {
       "symbol": "SOLUSDT",
       "coin": "SOL",
-      "price": 59.87,
-      "change24h": -0.976,
-      "volume24h": 237290865.80012,
+      "price": 59.97,
+      "change24h": -2.122,
+      "volume24h": 193709778.94085,
       "technical": {
-        "rsi": 45.6,
-        "ema9": 59.88919562380526,
-        "ema21": 59.87153740711636,
+        "rsi": 53.7,
+        "ema9": 59.95860543403995,
+        "ema21": 59.9245177388581,
         "macdBull": true,
         "emaBull": true,
         "volumeRatio": 0.51,
@@ -199,17 +199,17 @@
     {
       "symbol": "XRPUSDT",
       "coin": "XRP",
-      "price": 0.7403,
-      "change24h": -2.348,
-      "volume24h": 95005653.61574,
+      "price": 0.7404,
+      "change24h": -3.594,
+      "volume24h": 76530319.52395,
       "technical": {
-        "rsi": 43.6,
-        "ema9": 0.7406616629948282,
-        "ema21": 0.7411877576082757,
-        "macdBull": true,
+        "rsi": 46.8,
+        "ema9": 0.7405956614827198,
+        "ema21": 0.7407589279167182,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.89,
-        "score": 35
+        "volumeRatio": 0.39,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 1,
@@ -223,70 +223,70 @@
         }
       ],
       "marketSentiment": -40,
-      "combinedScore": 38,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -40."
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "coin": "HYPE",
-      "price": 70.06,
-      "change24h": 5.751,
-      "volume24h": 85152375.64283,
-      "technical": {
-        "rsi": 41.9,
-        "ema9": 70.44597741331343,
-        "ema21": 70.55688894558624,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.39,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -40,
-      "combinedScore": 26,
+      "combinedScore": 32,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -40."
+      "reason": "Technical 23/100; News +0; Market sentiment -40."
     },
     {
       "symbol": "USD1USDT",
       "coin": "USD1",
-      "price": 1.00014,
-      "change24h": -0.001,
-      "volume24h": 84851342.93559,
+      "price": 1.00027,
+      "change24h": 0.036,
+      "volume24h": 76094689.01184,
       "technical": {
-        "rsi": 48.4,
-        "ema9": 1.0001780452382647,
-        "ema21": 1.000170353805807,
-        "macdBull": false,
+        "rsi": 54.6,
+        "ema9": 1.0002683886218895,
+        "ema21": 1.0002427319209504,
+        "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.39,
-        "score": 53
+        "volumeRatio": 0.73,
+        "score": 77
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -40,
-      "combinedScore": 48,
+      "combinedScore": 60,
       "signal": "WAIT",
-      "reason": "Technical 53/100; News +0; Market sentiment -40."
+      "reason": "Technical 77/100; News +0; Market sentiment -40."
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "price": 70.3,
+      "change24h": 0.3,
+      "volume24h": 62028484.39643,
+      "technical": {
+        "rsi": 50.7,
+        "ema9": 70.30172428683998,
+        "ema21": 70.27699729709491,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.58,
+        "score": 77
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -40,
+      "combinedScore": 60,
+      "signal": "WAIT",
+      "reason": "Technical 77/100; News +0; Market sentiment -40."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.504,
-      "change24h": -1.996,
-      "volume24h": 66706600.7753,
+      "price": 2.538,
+      "change24h": -4.443,
+      "volume24h": 53204561.0202,
       "technical": {
-        "rsi": 42.7,
-        "ema9": 2.5212494778221988,
-        "ema21": 2.5265393750248957,
+        "rsi": 60.1,
+        "ema9": 2.511247458213285,
+        "ema21": 2.5073866300678196,
         "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.75,
-        "score": 35
+        "emaBull": true,
+        "volumeRatio": 1.24,
+        "score": 89
       },
       "newsScore": 33,
       "newsCount": 3,
@@ -314,24 +314,24 @@
         }
       ],
       "marketSentiment": -40,
-      "combinedScore": 43,
-      "signal": "WAIT",
-      "reason": "Technical 35/100; News +33; Market sentiment -40."
+      "combinedScore": 70,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +33; Market sentiment -40."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 463.7,
-      "change24h": -0.065,
-      "volume24h": 65128642.36946,
+      "price": 462.8,
+      "change24h": -3.22,
+      "volume24h": 49297047.4569,
       "technical": {
-        "rsi": 46.7,
-        "ema9": 463.0679002053956,
-        "ema21": 463.0731814102227,
-        "macdBull": true,
-        "emaBull": false,
-        "volumeRatio": 0.21,
-        "score": 47
+        "rsi": 44.9,
+        "ema9": 464.1204345041152,
+        "ema21": 464.01143795300055,
+        "macdBull": false,
+        "emaBull": true,
+        "volumeRatio": 2.13,
+        "score": 46
       },
       "newsScore": 0,
       "newsCount": 0,
@@ -339,30 +339,30 @@
       "marketSentiment": -40,
       "combinedScore": 44,
       "signal": "WAIT",
-      "reason": "Technical 47/100; News +0; Market sentiment -40."
+      "reason": "Technical 46/100; News +0; Market sentiment -40."
     },
     {
       "symbol": "STRKUSDT",
       "coin": "STRK",
-      "price": 0.07742,
-      "change24h": 5.019,
-      "volume24h": 50688896.3883168,
+      "price": 0.07862,
+      "change24h": -4.634,
+      "volume24h": 38599351.1282315,
       "technical": {
-        "rsi": 54.1,
-        "ema9": 0.07705948918552903,
-        "ema21": 0.07676544594011821,
+        "rsi": 54.8,
+        "ema9": 0.07902152080879135,
+        "ema21": 0.0782806548280218,
         "macdBull": true,
         "emaBull": true,
-        "volumeRatio": 0.3,
-        "score": 77
+        "volumeRatio": 1.69,
+        "score": 72
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
       "marketSentiment": -40,
-      "combinedScore": 60,
+      "combinedScore": 57,
       "signal": "WAIT",
-      "reason": "Technical 77/100; News +0; Market sentiment -40."
+      "reason": "Technical 72/100; News +0; Market sentiment -40."
     }
   ],
   "news": [
