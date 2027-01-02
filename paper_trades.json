@@ -151,16 +151,6 @@
       "mode": "PAPER ONLY"
     },
     {
-      "symbol": "ENAUSDT",
-      "side": "SELL",
-      "entry": 0.1251,
-      "stopLoss": 0.1269765,
-      "takeProfit": 0.121347,
-      "entryTime": "2026-12-28T00:47:16.175465+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
       "symbol": "PUMPUSDT",
       "side": "SELL",
       "entry": 0.003034,
@@ -187,26 +177,6 @@
       "stopLoss": 158.6445,
       "takeProfit": 151.611,
       "entryTime": "2026-12-30T17:39:39.046039+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "BNBUSDT",
-      "side": "SELL",
-      "entry": 461.7,
-      "stopLoss": 468.6255,
-      "takeProfit": 447.849,
-      "entryTime": "2026-12-31T18:54:25.369824+00:00",
-      "status": "OPEN",
-      "mode": "PAPER ONLY"
-    },
-    {
-      "symbol": "ZECUSDT",
-      "side": "SELL",
-      "entry": 1011.2,
-      "stopLoss": 1026.368,
-      "takeProfit": 980.864,
-      "entryTime": "2026-12-31T23:57:10.648721+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     },
@@ -257,6 +227,16 @@
       "stopLoss": 70.5628,
       "takeProfit": 67.4344,
       "entryTime": "2027-01-02T01:55:20.640264+00:00",
+      "status": "OPEN",
+      "mode": "PAPER ONLY"
+    },
+    {
+      "symbol": "ENAUSDT",
+      "side": "SELL",
+      "entry": 0.1113,
+      "stopLoss": 0.1129695,
+      "takeProfit": 0.107961,
+      "entryTime": "2027-01-02T08:43:07.936580+00:00",
       "status": "OPEN",
       "mode": "PAPER ONLY"
     }
@@ -6319,6 +6299,45 @@
       "exitPrice": 2.565,
       "exitTime": "2027-01-02T01:55:20.640264+00:00",
       "pnlPercent": 3.098
+    },
+    {
+      "symbol": "ENAUSDT",
+      "side": "SELL",
+      "entry": 0.1251,
+      "stopLoss": 0.1269765,
+      "takeProfit": 0.121347,
+      "entryTime": "2026-12-28T00:47:16.175465+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 0.1113,
+      "exitTime": "2027-01-02T08:43:07.936580+00:00",
+      "pnlPercent": 11.031
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "SELL",
+      "entry": 461.7,
+      "stopLoss": 468.6255,
+      "takeProfit": 447.849,
+      "entryTime": "2026-12-31T18:54:25.369824+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 445.6,
+      "exitTime": "2027-01-02T08:43:07.936580+00:00",
+      "pnlPercent": 3.487
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SELL",
+      "entry": 1011.2,
+      "stopLoss": 1026.368,
+      "takeProfit": 980.864,
+      "entryTime": "2026-12-31T23:57:10.648721+00:00",
+      "status": "TAKE_PROFIT",
+      "mode": "PAPER ONLY",
+      "exitPrice": 885.5,
+      "exitTime": "2027-01-02T08:43:07.936580+00:00",
+      "pnlPercent": 12.431
     }
   ]
 }

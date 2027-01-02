@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-02 01:55:20 UTC",
+  "generatedAt": "2027-01-02 08:43:07 UTC",
   "interval": "15m candles",
-  "marketSentiment": -44,
-  "overallNewsScore": 14,
+  "marketSentiment": -42,
+  "overallNewsScore": 20,
   "fearGreed": {
     "value": 12,
     "label": "Extreme Fear",
@@ -12,16 +12,16 @@
     {
       "symbol": "BTCUSDT",
       "coin": "BTC",
-      "price": 47199.99,
-      "change24h": -4.051,
-      "volume24h": 909677676.2142885,
+      "price": 46827.79,
+      "change24h": -5.203,
+      "volume24h": 975757463.9746258,
       "technical": {
-        "rsi": 38.2,
-        "ema9": 47117.87091312636,
-        "ema21": 47514.79139993387,
+        "rsi": 41.9,
+        "ema9": 46906.64471376842,
+        "ema21": 47005.08922703116,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.66,
+        "volumeRatio": 0.73,
         "score": 35
       },
       "newsScore": -7,
@@ -63,24 +63,24 @@
           "text": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session."
         }
       ],
-      "marketSentiment": -44,
+      "marketSentiment": -42,
       "combinedScore": 37,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News -7; Market sentiment -44."
+      "reason": "Technical 35/100; News -7; Market sentiment -42."
     },
     {
       "symbol": "ETHUSDT",
       "coin": "ETH",
-      "price": 1548.34,
-      "change24h": -2.541,
-      "volume24h": 370454689.227502,
+      "price": 1521.83,
+      "change24h": -5.024,
+      "volume24h": 418823439.669345,
       "technical": {
         "rsi": 37.1,
-        "ema9": 1545.7494433606746,
-        "ema21": 1559.3282987628897,
+        "ema9": 1525.0156063378104,
+        "ema21": 1530.798027301422,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.58,
+        "volumeRatio": 0.46,
         "score": 35
       },
       "newsScore": -50,
@@ -115,56 +115,25 @@
           "text": "Bittensor founder pledges to repay users after reported $36 million TAO hack Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether."
         }
       ],
-      "marketSentiment": -44,
+      "marketSentiment": -42,
       "combinedScore": 31,
       "signal": "SELL",
-      "reason": "Technical 35/100; News -50; Market sentiment -44."
-    },
-    {
-      "symbol": "SOLUSDT",
-      "coin": "SOL",
-      "price": 58.16,
-      "change24h": -2.449,
-      "volume24h": 140458564.302,
-      "technical": {
-        "rsi": 36.9,
-        "ema9": 58.10790538393552,
-        "ema21": 58.699408973048,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.34,
-        "score": 11
-      },
-      "newsScore": -50,
-      "newsCount": 1,
-      "news": [
-        {
-          "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-          "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
-          "published": "Wed, 30 Dec 2026 15:11:40 +0000",
-          "source": "CoinDesk",
-          "text": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months."
-        }
-      ],
-      "marketSentiment": -44,
-      "combinedScore": 19,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News -50; Market sentiment -44."
+      "reason": "Technical 35/100; News -50; Market sentiment -42."
     },
     {
       "symbol": "ZECUSDT",
       "coin": "ZEC",
-      "price": 984.5,
-      "change24h": -0.455,
-      "volume24h": 120937362.1766,
+      "price": 885.5,
+      "change24h": -13.61,
+      "volume24h": 167992752.6414,
       "technical": {
-        "rsi": 31.3,
-        "ema9": 988.483394615206,
-        "ema21": 997.6511443931367,
+        "rsi": 27.7,
+        "ema9": 897.8482575422041,
+        "ema21": 917.3275035219639,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.79,
-        "score": 11
+        "volumeRatio": 0.72,
+        "score": 28
       },
       "newsScore": 50,
       "newsCount": 2,
@@ -184,28 +153,105 @@
           "text": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar."
         }
       ],
-      "marketSentiment": -44,
-      "combinedScore": 34,
+      "marketSentiment": -42,
+      "combinedScore": 42,
+      "signal": "WAIT",
+      "reason": "Technical 28/100; News +50; Market sentiment -42."
+    },
+    {
+      "symbol": "SOLUSDT",
+      "coin": "SOL",
+      "price": 57.39,
+      "change24h": -4.857,
+      "volume24h": 164188174.34198,
+      "technical": {
+        "rsi": 42.1,
+        "ema9": 57.459255294358634,
+        "ema21": 57.636134342333754,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 2.21,
+        "score": 40
+      },
+      "newsScore": -50,
+      "newsCount": 1,
+      "news": [
+        {
+          "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+          "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+          "published": "Wed, 30 Dec 2026 15:11:40 +0000",
+          "source": "CoinDesk",
+          "text": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months."
+        }
+      ],
+      "marketSentiment": -42,
+      "combinedScore": 33,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +50; Market sentiment -44."
+      "reason": "Technical 40/100; News -50; Market sentiment -42."
+    },
+    {
+      "symbol": "XRPUSDT",
+      "coin": "XRP",
+      "price": 0.7157,
+      "change24h": -3.739,
+      "volume24h": 69461218.67891,
+      "technical": {
+        "rsi": 36.8,
+        "ema9": 0.7172214876520598,
+        "ema21": 0.7193736974232521,
+        "macdBull": true,
+        "emaBull": false,
+        "volumeRatio": 0.78,
+        "score": 35
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -42,
+      "combinedScore": 38,
+      "signal": "WAIT",
+      "reason": "Technical 35/100; News +0; Market sentiment -42."
+    },
+    {
+      "symbol": "USD1USDT",
+      "coin": "USD1",
+      "price": 1.00028,
+      "change24h": -0.004,
+      "volume24h": 63485903.86568,
+      "technical": {
+        "rsi": 61.7,
+        "ema9": 1.0002221777210645,
+        "ema21": 1.000161594832214,
+        "macdBull": true,
+        "emaBull": true,
+        "volumeRatio": 0.97,
+        "score": 89
+      },
+      "newsScore": 0,
+      "newsCount": 0,
+      "news": [],
+      "marketSentiment": -42,
+      "combinedScore": 65,
+      "signal": "BUY",
+      "reason": "Technical 89/100; News +0; Market sentiment -42."
     },
     {
       "symbol": "NEARUSDT",
       "coin": "NEAR",
-      "price": 2.565,
-      "change24h": 3.469,
-      "volume24h": 59181664.3449,
+      "price": 2.418,
+      "change24h": -6.964,
+      "volume24h": 62731196.8277,
       "technical": {
-        "rsi": 41.7,
-        "ema9": 2.578919735942825,
-        "ema21": 2.5954035938885798,
-        "macdBull": true,
+        "rsi": 26.0,
+        "ema9": 2.457103511985233,
+        "ema21": 2.4879927482522386,
+        "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 0.64,
-        "score": 35
+        "volumeRatio": 1.1,
+        "score": 28
       },
-      "newsScore": 33,
-      "newsCount": 3,
+      "newsScore": 50,
+      "newsCount": 2,
       "news": [
         {
           "title": "Fed officials float larger rate hikes as inflation progress stalls",
@@ -220,137 +266,91 @@
           "published": "Wed, 30 Dec 2026 13:03:00 +0000",
           "source": "Cointelegraph",
           "text": "Would Bitcoin survive a zombie apocalypse? Big Questions The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down"
-        },
-        {
-          "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
-          "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "published": "Wed, 30 Dec 2026 10:25:56 +0000",
-          "source": "Cointelegraph",
-          "text": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode."
         }
       ],
-      "marketSentiment": -44,
-      "combinedScore": 43,
+      "marketSentiment": -42,
+      "combinedScore": 42,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +33; Market sentiment -44."
-    },
-    {
-      "symbol": "XRPUSDT",
-      "coin": "XRP",
-      "price": 0.7212,
-      "change24h": -2.514,
-      "volume24h": 56312693.66513,
-      "technical": {
-        "rsi": 29.8,
-        "ema9": 0.7230566059019738,
-        "ema21": 0.7295931042855737,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.32,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -44,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -44."
-    },
-    {
-      "symbol": "USD1USDT",
-      "coin": "USD1",
-      "price": 1.00007,
-      "change24h": -0.009,
-      "volume24h": 51143251.99832,
-      "technical": {
-        "rsi": 43.1,
-        "ema9": 1.0001056138977122,
-        "ema21": 1.0001341910145465,
-        "macdBull": false,
-        "emaBull": false,
-        "volumeRatio": 0.53,
-        "score": 11
-      },
-      "newsScore": 0,
-      "newsCount": 0,
-      "news": [],
-      "marketSentiment": -44,
-      "combinedScore": 26,
-      "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -44."
+      "reason": "Technical 28/100; News +50; Market sentiment -42."
     },
     {
       "symbol": "BNBUSDT",
       "coin": "BNB",
-      "price": 448.4,
-      "change24h": -3.028,
-      "volume24h": 44689877.3436,
+      "price": 445.6,
+      "change24h": -3.758,
+      "volume24h": 47269315.1611,
       "technical": {
-        "rsi": 39.7,
-        "ema9": 447.539874658938,
-        "ema21": 450.8320069146411,
+        "rsi": 42.1,
+        "ema9": 446.34650467038387,
+        "ema21": 447.06691620473634,
         "macdBull": true,
         "emaBull": false,
-        "volumeRatio": 0.63,
+        "volumeRatio": 0.75,
         "score": 35
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -44,
+      "marketSentiment": -42,
       "combinedScore": 38,
       "signal": "WAIT",
-      "reason": "Technical 35/100; News +0; Market sentiment -44."
+      "reason": "Technical 35/100; News +0; Market sentiment -42."
     },
     {
-      "symbol": "STRKUSDT",
-      "coin": "STRK",
-      "price": 0.07185,
-      "change24h": -6.64,
-      "volume24h": 35505190.7195765,
+      "symbol": "ENAUSDT",
+      "coin": "ENA",
+      "price": 0.1113,
+      "change24h": -9.659,
+      "volume24h": 43958822.726845,
       "technical": {
-        "rsi": 23.6,
-        "ema9": 0.07214787251879991,
-        "ema21": 0.0738975331034156,
+        "rsi": 18.8,
+        "ema9": 0.1139291097670059,
+        "ema21": 0.11598431928065503,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 1.08,
-        "score": 28
+        "volumeRatio": 4.28,
+        "score": 23
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -44,
-      "combinedScore": 35,
+      "marketSentiment": -42,
+      "combinedScore": 32,
       "signal": "SELL",
-      "reason": "Technical 28/100; News +0; Market sentiment -44."
+      "reason": "Technical 23/100; News +0; Market sentiment -42."
     },
     {
       "symbol": "HYPEUSDT",
       "coin": "HYPE",
-      "price": 69.52,
-      "change24h": -0.544,
-      "volume24h": 33685551.4692,
+      "price": 67.45,
+      "change24h": -4.258,
+      "volume24h": 42004014.74325,
       "technical": {
-        "rsi": 34.8,
-        "ema9": 69.70629369318137,
-        "ema21": 70.46651876191017,
+        "rsi": 28.7,
+        "ema9": 68.01509591679692,
+        "ema21": 68.44892122755452,
         "macdBull": false,
         "emaBull": false,
-        "volumeRatio": 1.1,
-        "score": 11
+        "volumeRatio": 1.78,
+        "score": 16
       },
       "newsScore": 0,
       "newsCount": 0,
       "news": [],
-      "marketSentiment": -44,
-      "combinedScore": 26,
+      "marketSentiment": -42,
+      "combinedScore": 29,
       "signal": "SELL",
-      "reason": "Technical 11/100; News +0; Market sentiment -44."
+      "reason": "Technical 16/100; News +0; Market sentiment -42."
     }
   ],
   "news": [
+    {
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 02 Jan 2027 07:31:00 +0000",
+      "source": "Cointelegraph",
+      "text": "China proposes AI law requiring companies to keep systems under control The proposed framework combines safety duties with support for AI development."
+    },
     {
       "title": "Where crypto’s biggest predictions went wrong in 2026",
       "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -483,13 +483,6 @@
       "published": "Wed, 30 Dec 2026 20:04:25 +0000",
       "source": "Cointelegraph",
       "text": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security."
-    },
-    {
-      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-      "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 19:38:27 +0000",
-      "source": "Cointelegraph",
-      "text": "New York overhauls stablecoin rules ahead of GENIUS Act rollout The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers."
     }
   ],
   "paper": {
@@ -645,16 +638,6 @@
         "mode": "PAPER ONLY"
       },
       {
-        "symbol": "ENAUSDT",
-        "side": "SELL",
-        "entry": 0.1251,
-        "stopLoss": 0.1269765,
-        "takeProfit": 0.121347,
-        "entryTime": "2026-12-28T00:47:16.175465+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
         "symbol": "PUMPUSDT",
         "side": "SELL",
         "entry": 0.003034,
@@ -681,26 +664,6 @@
         "stopLoss": 158.6445,
         "takeProfit": 151.611,
         "entryTime": "2026-12-30T17:39:39.046039+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "BNBUSDT",
-        "side": "SELL",
-        "entry": 461.7,
-        "stopLoss": 468.6255,
-        "takeProfit": 447.849,
-        "entryTime": "2026-12-31T18:54:25.369824+00:00",
-        "status": "OPEN",
-        "mode": "PAPER ONLY"
-      },
-      {
-        "symbol": "ZECUSDT",
-        "side": "SELL",
-        "entry": 1011.2,
-        "stopLoss": 1026.368,
-        "takeProfit": 980.864,
-        "entryTime": "2026-12-31T23:57:10.648721+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       },
@@ -751,6 +714,16 @@
         "stopLoss": 70.5628,
         "takeProfit": 67.4344,
         "entryTime": "2027-01-02T01:55:20.640264+00:00",
+        "status": "OPEN",
+        "mode": "PAPER ONLY"
+      },
+      {
+        "symbol": "ENAUSDT",
+        "side": "SELL",
+        "entry": 0.1113,
+        "stopLoss": 0.1129695,
+        "takeProfit": 0.107961,
+        "entryTime": "2027-01-02T08:43:07.936580+00:00",
         "status": "OPEN",
         "mode": "PAPER ONLY"
       }
@@ -6813,6 +6786,45 @@
         "exitPrice": 2.565,
         "exitTime": "2027-01-02T01:55:20.640264+00:00",
         "pnlPercent": 3.098
+      },
+      {
+        "symbol": "ENAUSDT",
+        "side": "SELL",
+        "entry": 0.1251,
+        "stopLoss": 0.1269765,
+        "takeProfit": 0.121347,
+        "entryTime": "2026-12-28T00:47:16.175465+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 0.1113,
+        "exitTime": "2027-01-02T08:43:07.936580+00:00",
+        "pnlPercent": 11.031
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "SELL",
+        "entry": 461.7,
+        "stopLoss": 468.6255,
+        "takeProfit": 447.849,
+        "entryTime": "2026-12-31T18:54:25.369824+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 445.6,
+        "exitTime": "2027-01-02T08:43:07.936580+00:00",
+        "pnlPercent": 3.487
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "SELL",
+        "entry": 1011.2,
+        "stopLoss": 1026.368,
+        "takeProfit": 980.864,
+        "entryTime": "2026-12-31T23:57:10.648721+00:00",
+        "status": "TAKE_PROFIT",
+        "mode": "PAPER ONLY",
+        "exitPrice": 885.5,
+        "exitTime": "2027-01-02T08:43:07.936580+00:00",
+        "pnlPercent": 12.431
       }
     ]
   },
